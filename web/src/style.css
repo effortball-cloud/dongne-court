@@ -110,7 +110,7 @@ h3 .n{font-size:var(--fs-sm);color:var(--tx2);font-weight:500;margin-left:6px}
 .gubox.wide select{width:100%;max-width:none}
 
 /* ── 지도 ── */
-.map-wrap{position:relative;height:calc(100dvh - var(--notice-h))}
+.map-wrap{position:relative;height:calc(100dvh - var(--notice-h) - var(--a2bar-h,0px))}
 #map{position:absolute;inset:0;background:#e6e9e4}
 .leaflet-tile-pane{filter:grayscale(1) contrast(.86) brightness(1.07)}
 .map-top{position:absolute;top:calc(10px + env(safe-area-inset-top));left:10px;right:10px;z-index:1010;display:flex;flex-direction:column;pointer-events:none}
@@ -439,3 +439,18 @@ body.map-on{overflow:hidden;overscroll-behavior:none}
 /* 검색칸: 글자 칸 안쪽 사각 테두리 대신 알약 전체에 초점 테두리 */
 .sbox input:focus-visible{outline:none}
 .sbox:focus-within{box-shadow:var(--sh-float),0 0 0 2px var(--tx)}
+
+/* 홈 화면 추가 배너 (폰·설치 가능한 PC에서만, 닫으면 30일 안 보임) */
+.a2bar{--a2-bg:var(--card);--a2-ink:var(--tx);--a2-ink-2:var(--tx2);--a2-line:var(--line);--a2-btn:var(--ac);--a2-btn-ink:var(--on-ac);position:relative;z-index:1100;background:var(--a2-bg);color:var(--a2-ink);border-bottom:1px solid var(--a2-line)}
+.a2bar[hidden]{display:none}
+.a2-in{display:flex;align-items:center;gap:10px;min-height:42px;padding:1px max(2px,env(safe-area-inset-right)) 1px max(16px,env(safe-area-inset-left))}
+.a2-i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.a2-t{flex:1 1 auto;min-width:0;margin:0;font-size:13px;font-weight:600;line-height:1.4;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.a2bar.open .a2-t{white-space:normal;padding:6px 0}
+.a2-s{width:15px;height:15px;margin:0 3px 0 1px;vertical-align:-2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.a2-go{position:relative;flex:none;height:30px;padding:0 13px;border:0;border-radius:999px;background:var(--a2-btn);color:var(--a2-btn-ink);font:inherit;font-size:13px;font-weight:650;letter-spacing:-.01em;cursor:pointer}
+.a2-go::after{content:"";position:absolute;inset:-7px -4px}
+.a2-go[hidden]{display:none}
+.a2-x{flex:none;width:40px;height:40px;display:grid;place-items:center;border:0;padding:0;background:none;color:var(--a2-ink-2);cursor:pointer;border-radius:999px}
+.a2-x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+@media print{.a2bar{display:none}}

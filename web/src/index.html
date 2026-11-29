@@ -65,6 +65,34 @@
   <symbol id="s-etc" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="M12 5.5v13"/><circle cx="12" cy="12" r="2.6"/></symbol>
 </svg>
 <div id="app">
+<div class="a2bar" id="a2bar" role="region" aria-label="홈 화면에 추가" hidden><div class="a2-in"><svg class="a2-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M12 8.3v7.4M8.3 12h7.4"/></svg><p class="a2-t"></p><button class="a2-go" type="button" hidden></button><button class="a2-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></svg></button></div></div>
+<script>(function(){
+var K="dc.a2bar",T={"label": "홈 화면에 추가", "close": "닫기", "pitch": "홈 화면에 두고 앱처럼 열기", "add": "추가", "how": "방법", "pc": "PC에 앱으로 설치하기", "install": "설치", "ios": "<svg class=\"a2-s\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 14.5V3.5M7.5 8 12 3.5 16.5 8\"/><path d=\"M5 11.5v7A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-7\"/></svg>공유 → ‘홈 화면에 추가’<br>공유가 안 보이면 ⋯ 안에 있어요", "android": "브라우저 ⋮ 메뉴 → ‘홈 화면에 추가’", "inapp": "브라우저로 열어야 추가돼요", "open": "열기", "inappHow": "⋯ 메뉴 → ‘다른 브라우저로 열기’ 뒤 추가하세요"},el=document.getElementById("a2bar");if(!el)return;
+var t=el.querySelector(".a2-t"),go=el.querySelector(".a2-go"),x=el.querySelector(".a2-x"),ua=navigator.userAgent||"";
+function size(){document.documentElement.style.setProperty("--a2bar-h",el.hidden?"0px":el.offsetHeight+"px")}
+if((window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true)return;
+try{var d=+localStorage.getItem(K);if(d&&Date.now()-d<30*864e5)return}catch(e){}
+var ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1),
+android=/Android/.test(ua),kakao=/KAKAOTALK/i.test(ua),
+inapp=kakao||/Instagram|FBAN|FBAV|NAVER\(inapp|; wv\)|Line\/|DaumApps|everytimeApp/i.test(ua),mode="",bip=null;
+function set(m,text,btn){mode=m;t.innerHTML=text;go.hidden=!btn;if(btn)go.textContent=btn;el.hidden=false;size()}
+function hide(save){el.hidden=true;size();if(save)try{localStorage.setItem(K,String(Date.now()))}catch(e){}}
+function how(text){el.classList.add("open");set("done",text,"")}
+if(inapp)set("inapp",T.inapp,(kakao||android)?T.open:T.how);
+else if(ios)set("ios",T.pitch,T.how);
+else if(android)set("android",T.pitch,T.how);
+addEventListener("beforeinstallprompt",function(e){e.preventDefault();bip=e;if(!inapp&&mode!=="done")set("prompt",(ios||android)?T.pitch:T.pc,(ios||android)?T.add:T.install)});
+addEventListener("appinstalled",function(){hide(true)});
+go.addEventListener("click",function(){
+if(mode==="prompt"&&bip){bip.prompt();bip.userChoice.then(function(){bip=null;hide(true)});return}
+if(mode==="inapp"){var u=location.href;
+if(kakao){location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(u);return}
+if(android){location.href="intent://"+u.replace(/^https?:\/\//,"")+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(u)+";end";return}
+if(window.A2BAR_HOW){window.A2BAR_HOW();return}how(T.inappHow);return}
+if(window.A2BAR_HOW){window.A2BAR_HOW();return}how(mode==="ios"?T.ios:T.android)});
+x.addEventListener("click",function(){hide(true)});
+if(window.ResizeObserver)new ResizeObserver(size).observe(el);else addEventListener("resize",size);
+})();</script>
   <div class="notice" id="notice" role="status" hidden></div>
   <main>
     <section class="page on" id="p-map" aria-label="지도">
