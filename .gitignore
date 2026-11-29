@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.tmp
+.env
+.env.*
+web/dist/
+tests/out/
+.pages/
+
+# 공개 저장소에 안 올리는 것: 개인 할 일 메모·디자인 작업 사진(용량 큼)·수집 로그
+docs/ui/
+docs/사용자_할일.md
+*.log

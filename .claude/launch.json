@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dongne-court",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8741", "--bind", "127.0.0.1", "--directory", "web/dist"],
+      "port": 8741
+    }
+  ]
+}

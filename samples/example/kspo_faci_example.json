@@ -1,0 +1,20 @@
+{
+ "_설명": "키 없이 돌릴 때 쓰는 '전국체육시설 정보' 예시 응답(가짜). 실제 API와 같은 모양으로 만든 개발용 데이터라 화면에 '예시' 표시가 붙는다. 실제 값은 DATA_GO_KR_KEY를 넣고 collect_facilities.py로 받는다.",
+ "response": {
+  "header": {"resultCode": "00", "resultMsg": "NORMAL SERVICE"},
+  "body": {
+   "pageNo": "1", "numOfRows": "1000", "totalCount": "9",
+   "items": {"item": [
+    {"_example": true, "faci_cd": "EX0001", "faci_nm": "응봉근린공원 테니스장", "faci_gb_nm": "공공체육시설", "fcob_nm": "테니스장", "ftype_nm": "테니스장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 성동구 금호로 172-1", "faci_lat": "37.55715", "faci_lot": "127.02200", "cp_nm": "서울특별시", "cpb_nm": "성동구", "inout_gbn_nm": "실외", "fmng_type_gb_nm": "지방자치단체"},
+    {"_example": true, "faci_cd": "EX0002", "faci_nm": "뚝섬한강공원 농구장", "faci_gb_nm": "공공체육시설", "fcob_nm": "농구장", "ftype_nm": "농구장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 광진구 강변북로 139", "faci_lat": "37.52775", "faci_lot": "127.07710", "cp_nm": "서울특별시", "cpb_nm": "광진구", "inout_gbn_nm": "실외", "fmng_type_gb_nm": "지방자치단체"},
+    {"_example": true, "faci_cd": "EX0003", "faci_nm": "난지천 인조잔디 축구장", "faci_gb_nm": "공공체육시설", "fcob_nm": "축구장", "ftype_nm": "축구장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 마포구 증산로 32", "faci_lat": "37.57560", "faci_lot": "126.88420", "cp_nm": "서울특별시", "cpb_nm": "마포구", "inout_gbn_nm": "실외", "fmng_type_gb_nm": "지방자치단체"},
+    {"_example": true, "faci_cd": "EX0004", "faci_nm": "금호 배수지 운동장", "faci_gb_nm": "공공체육시설", "fcob_nm": "간이운동장", "ftype_nm": "간이운동장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 성동구 금호동1가", "faci_lat": "37.55720", "faci_lot": "127.02240", "cp_nm": "서울특별시", "cpb_nm": "성동구", "inout_gbn_nm": "실외", "fmng_type_gb_nm": "지방자치단체"},
+    {"_example": true, "faci_cd": "EX0005", "faci_nm": "[예시] 양재천 농구장", "faci_gb_nm": "공공체육시설", "fcob_nm": "농구장", "ftype_nm": "농구장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 서초구 양재동 (예시 주소)", "faci_lat": "37.48400", "faci_lot": "127.04500", "cp_nm": "서울특별시", "cpb_nm": "서초구", "inout_gbn_nm": "실외", "fmng_type_gb_nm": "지방자치단체"},
+    {"_example": true, "faci_cd": "EX0006", "faci_nm": "[예시] 구민체육센터 다목적체육관", "faci_gb_nm": "공공체육시설", "fcob_nm": "체육관", "ftype_nm": "생활체육관", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 강남구 (예시 주소)", "faci_lat": "37.49700", "faci_lot": "127.06300", "cp_nm": "서울특별시", "cpb_nm": "강남구", "inout_gbn_nm": "실내", "fmng_type_gb_nm": "지방자치단체", "faci_homepage": "https://example.com/"},
+    {"_example": true, "faci_cd": "EX0007", "faci_nm": "[예시] 근린공원 야구장", "faci_gb_nm": "공공체육시설", "fcob_nm": "야구장", "ftype_nm": "야구장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 노원구 (예시 주소)", "faci_lat": "37.64200", "faci_lot": "127.07000", "cp_nm": "서울특별시", "cpb_nm": "노원구", "inout_gbn_nm": "실외", "fmng_type_gb_nm": "지방자치단체"},
+    {"_example": true, "faci_cd": "EX0008", "faci_nm": "[예시] 구립 수영장", "faci_gb_nm": "공공체육시설", "fcob_nm": "수영장", "ftype_nm": "수영장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 강서구 (예시 주소)", "faci_lat": "37.55000", "faci_lot": "126.84900", "cp_nm": "서울특별시", "cpb_nm": "강서구", "inout_gbn_nm": "실내"},
+    {"_example": true, "faci_cd": "EX0009", "faci_nm": "[예시] 민간 풋살장", "faci_gb_nm": "신고체육시설업", "fcob_nm": "체육도장업", "ftype_nm": "풋살장", "faci_stat_nm": "정상운영", "faci_road_addr": "서울특별시 송파구 (예시 주소)", "faci_lat": "37.50500", "faci_lot": "127.11000", "cp_nm": "서울특별시", "cpb_nm": "송파구", "inout_gbn_nm": "실내"}
+   ]}
+  }
+ }
+}

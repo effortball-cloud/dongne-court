@@ -1,0 +1,5 @@
+[
+ {"n": "[예시] 교대역 근처 공원 농구코트", "ll": [37.4925, 127.0155], "gu": "서초구", "sp": ["basketball"], "hoops": 2, "light": true, "lightTo": "22:00", "floor": "우레탄", "wc": true, "park": false, "free": true, "checked": "2026-11-20", "note": "예시 메모: 평일 저녁 7~9시에 사람이 많아요"},
+ {"n": "[예시] 혜화 언덕 공원 농구코트", "ll": [37.5800, 127.0030], "gu": "종로구", "sp": ["basketball"], "hoops": 1, "light": false, "floor": "아스팔트", "wc": false, "park": false, "free": true, "checked": "2026-03-10", "note": "예시 메모: 확인한 지 6개월이 넘은 정보 표시 확인용"},
+ {"n": "[예시] 양재천 농구장", "ll": [37.4841, 127.0451], "sp": ["basketball"], "hoops": 4, "light": true, "lightTo": "21:00", "floor": "우레탄", "wc": true, "park": true, "free": true, "checked": "2026-11-15"}
+]

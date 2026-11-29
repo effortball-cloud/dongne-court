@@ -1,0 +1,100 @@
+# 동네코트 자동 갱신 (2026-11-29 켬 — 저장소 effortball-cloud/dongne-court, 키는 Secrets에만)
+# 브이월드 키는 수집(좌표 찾기)에만 쓰고 화면에는 넣지 않는다(localhost 전용 키라 공개 주소에선 지도가 깨짐 → OSM).
+# 정식 공개(2027-02-14) 전이라 화면에 noindex를 단다. 공개 때 'noindex' 단계를 지운다.
+# 시각은 UTC. 한국 시간 = UTC + 9
+#   예약 정보  매일 06:00 · 18:00 KST  → 21:00 · 09:00 UTC
+#   날씨       매일 05:00 · 17:00 KST  → 20:00 · 08:00 UTC
+#   시설 마스터 매주 월 04:30 KST      → 일 19:30 UTC
+# 수집이 실패해도 마지막 성공 데이터로 빌드·배포하고, 마지막 단계에서 실패로 표시해 메일이 오게 한다.
+name: daily
+
+on:
+  schedule:
+    - cron: "0 21 * * *"
+    - cron: "0 9 * * *"
+    - cron: "0 20 * * *"
+    - cron: "0 8 * * *"
+    - cron: "30 19 * * 0"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "모든 수집을 한 번에"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      SEOUL_API_KEY: ${{ secrets.SEOUL_API_KEY }}
+      DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+      VWORLD_KEY: ${{ secrets.VWORLD_KEY }}
+      REPORT_URL: ${{ vars.REPORT_URL }}
+      SCHED: ${{ github.event.schedule }}
+      ALL: ${{ github.event_name == 'workflow_dispatch' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+
+      - name: 예약 정보
+        if: env.ALL == 'true' || env.SCHED == '0 21 * * *' || env.SCHED == '0 9 * * *'
+        continue-on-error: true
+        run: python pipeline/collect_reservations.py
+      - name: 시설 마스터
+        if: env.ALL == 'true' || env.SCHED == '30 19 * * 0'
+        continue-on-error: true
+        run: python pipeline/collect_facilities.py
+      - name: 날씨·미세먼지
+        if: env.ALL == 'true' || env.SCHED == '0 20 * * *' || env.SCHED == '0 8 * * *'
+        continue-on-error: true
+        run: python pipeline/collect_weather.py
+
+      - name: 빌드·검사
+        run: python pipeline/build.py
+      - name: 테스트
+        run: python -m unittest tests.test_match tests.test_ics tests.test_pipeline.Grid tests.test_pipeline.State tests.test_pipeline.Sport tests.test_pipeline.Parse
+      - name: 화면 빌드
+        env:
+          VWORLD_KEY: ""
+        run: node web/build.mjs
+      - name: noindex (공개 전 검색 제외)
+        run: sed -i '0,/<head>/s//<head><meta name="robots" content="noindex">/' web/dist/index.html && grep -c 'name="robots"' web/dist/index.html
+
+      - name: 데이터 저장 (마지막 성공본을 저장소에 남김)
+        run: |
+          git config user.name "dongne-court-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data curated/match_review.csv
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') 자동 갱신"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web/dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: 수집 실패 알림 (메일)
+        run: |
+          python - <<'EOF'
+          import json, sys
+          st = json.load(open("data/cache/status.json", encoding="utf-8"))
+          bad = [k for k, v in st.items() if not v.get("ok")]
+          print("상태:", {k: v.get("ok") for k, v in st.items()})
+          sys.exit(1 if bad else 0)
+          EOF

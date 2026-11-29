@@ -1,0 +1,13 @@
+{
+ "_설명": "키 없이 돌릴 때 쓰는 '전국 배드민턴 시설 현황' 예시 응답(가짜). 서울 밖 1건은 걸러지는지 확인용.",
+ "response": {
+  "header": {"resultCode": "00", "resultMsg": "NORMAL SERVICE"},
+  "body": {
+   "pageNo": "1", "numOfRows": "1000", "totalCount": "2",
+   "items": {"item": [
+    {"_example": true, "faci_nm": "[예시] 구립 배드민턴 전용체육관", "faci_road_addr": "서울특별시 마포구 (예시 주소)", "faci_lat": "37.56350", "faci_lot": "126.90800", "faci_tel_no": "02-000-0000", "mon_opr_tm": "06:00~22:00", "tue_opr_tm": "06:00~22:00", "wed_opr_tm": "06:00~22:00", "thu_opr_tm": "06:00~22:00", "fri_opr_tm": "06:00~22:00", "sat_opr_tm": "08:00~18:00", "sun_opr_tm": "", "closed_day": "일요일·명절", "use_fee": "1회 2,000원 (예시)", "court_cnt": "6", "faci_gb_nm": "실내", "data_base_date": "2026-06-30"},
+    {"_example": true, "faci_nm": "[예시] 경기 ○○시 배드민턴장", "faci_road_addr": "경기도 ○○시 (예시 주소)", "faci_lat": "37.40000", "faci_lot": "127.10000", "use_fee": "무료", "court_cnt": "4", "faci_gb_nm": "실외", "data_base_date": "2026-06-30"}
+   ]}
+  }
+ }
+}

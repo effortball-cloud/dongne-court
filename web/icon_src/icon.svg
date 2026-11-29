@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 동네코트 앱 아이콘: 먹 바탕 + 위에서 본 코트(가운데 줄·가운데 원·양쪽 키). 마스크 안전 영역(가운데 80%) 안에 그림 -->
+  <rect width="512" height="512" fill="#141a17"/>
+  <g fill="none" stroke="#eef0ec" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="112" y="146" width="288" height="220" rx="14"/>
+    <path d="M256 146V366 M112 214H166V298H112 M400 214H346V298H400"/>
+    <circle cx="256" cy="256" r="36"/>
+  </g>
+</svg>

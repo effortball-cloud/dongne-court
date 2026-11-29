@@ -1,0 +1,80 @@
+# 동네코트 (가칭)
+
+"이번 주말 어디서 농구·야구·풋살 할 수 있지?"에 답하는 **서울 공공 체육시설 지도**.
+무료 코트 위치, 공공서비스예약 접수 상태, 이번 주말 날씨를 한 화면에. 예약·결제는 하지 않고 항상 원래 예약 사이트로 보낸다.
+ROOKIE B와는 별개의 독립 서비스. 시설 데이터는 `data/out/gu/*.json`으로 따로 있어 나중에 링크 한 줄로 연결할 수 있다.
+
+## MVP 기능 (2026-11-23 개편)
+
+- **오늘 저녁 / 이번 주말** 칩: 조명·야간 이용, 실내외, 그날 비 예보로 '지금 칠 수 있는 곳'만
+- **접수일 캘린더 구독**: 고른 구·종목의 새 접수일이 폰 캘린더에 저절로 들어옴(앱 설치·가입 없음)
+- **공유 링크**: 시설 카드 `?f=<id>`, 접수 달력 `?gu=<구>&sp=<종목>#cal`
+- **제보**: 무엇이 틀렸는지 고르고 한 줄 → 구글 폼 미리 채운 주소(`REPORT_URL`, 없으면 보내기 잠김)
+- **찜한 곳 묶음**: 지도에서 모아 보기, 접수일 한꺼번에 캘린더
+- 유사 서비스 조사·차별점·뺀 것: `Desktop/claude/공공데이터_서비스4종/2026-11-23_MVP_개편/C_동네코트_MVP.md`
+
+## 디자인 '코트 도면' (2026-11-23 개편)
+
+- 브랜드는 먹(#141a17)과 콘크리트 바탕(#eef0ec) 두 색. 색은 종목만 쓴다(실제 바닥색: 농구 주황·야구 흙·풋살 잔디·테니스 하드코트 파랑·배드민턴 보라·기타 회색)
+- 시설 카드 맨 위에 그 종목 코트를 위에서 본 흰 선 그림(`app.js`의 `COURT`). 종목 아이콘은 이모지 대신 같은 굵기 선 아이콘(`index.html`의 `s-*`)
+- 글꼴 원티드 산스 한 가지(jsDelivr), 지도는 회색으로 눌러 종목색 핀이 뜨게. 핀: 네모 = 예약, 동그라미 = 무료, 검은 점 = 지금 접수중
+- 지도 아래 서랍(몇 곳·한 문장·내 주변·목록·날씨 한 줄)이 목록으로 펼쳐진다. 탭바는 떠 있는 알약
+- 앱 아이콘 원본 `web/icon_src/icon.svg` → `python web/icon_src/make_icons.py`
+- 진단·전후 사진: `Desktop/claude/동네코트_디자인개편_2026-11-23/`
+
+## 키 없이 돌려 보기
+
+```bash
+python pipeline/build.py --offline     # 수집(예시) → 매칭 → data/out/*.json → 검사
+node web/build.mjs                     # web/src → web/dist (한 파일 index.html + 데이터 + 오프라인 캐시)
+cd web/dist && python -m http.server 8000
+```
+
+키가 없으면 서울 Open API `sample` 키로 받아 둔 실제 응답(`raw_samples/`, 종목별 5건)과 작은 가짜 예시(`samples/example/`)로 돈다. 화면 위에 '예시 화면' 띠가 뜬다.
+
+## 실데이터
+
+```bash
+SEOUL_API_KEY=... DATA_GO_KR_KEY=... python pipeline/build.py --collect
+```
+
+키는 환경변수로만 읽는다(코드·화면·로그에 안 남김). 키가 없는 수집은 건너뛰고 가짜를 섞지 않는다. 자세한 건 `docs/사용자_할일.md`, 데이터 필드는 `docs/data_spec.md`.
+
+## 미리보기 배포 (2026-11-23)
+
+https://effortball-cloud.github.io/dongne-court/ — 저장소 `effortball-cloud/dongne-court`에는 `web/dist`만 올라간다(수집 코드·키 없음, 공개 전이라 noindex). 자동 갱신은 아직 없어서 데이터를 새로 하려면 다시 빌드해서 올린다.
+
+```bash
+node web/build.mjs && python web/deploy_pages.py          # 공개 때는 --public (noindex 뺌)
+```
+
+## 구조
+
+| 경로 | 내용 |
+|---|---|
+| `pipeline/collect_reservations.py` | 서울 체육시설 공공서비스예약(OA-2266) 전체 + 새 서비스 상세 |
+| `pipeline/collect_facilities.py` | 국민체육진흥공단 전국체육시설·배드민턴 시설 API (서울만) |
+| `pipeline/collect_weather.py` | 기상청 단기예보(격자 단위) + 서울 실시간 대기환경(구별) |
+| `pipeline/match.py` | 예약 ↔ 시설 마스터 매칭: 좌표 100m(이름 같으면 200m) + 이름 유사도 + 종목, 애매한 건 `curated/match_review.csv` |
+| `pipeline/geocode.py` | 좌표 없는 시설을 브이월드 주소→좌표·장소 검색으로 찾기 (`VWORLD_KEY`, 결과 캐시) |
+| `pipeline/build.py` | 합치기 → `data/out/all.json`·`meta.json`·`gu/NN.json` |
+| `pipeline/ics_feed.py` | 접수 시작 구독 캘린더 `data/out/ics/*.ics`(서울·구 × 종목, 정적 파일이라 서버 없이 캘린더 앱이 다시 읽음) |
+| `pipeline/check_data.py` | 좌표 없음·서울 밖·한강 위·중복·예시 섞임·링크 검사 |
+| `curated/curated.json` | 직접 확인한 코트(골대·조명·바닥·확인일). 양식 `curated/checklist.md` |
+| `web/` | hk-guide의 build.mjs·src·sw_offline_template.js를 복사해 고친 화면 (PWA·오프라인) |
+| `tests/` | `test_match.py` · `test_ics.py` · `test_pipeline.py` · `test_ui_375.py`(Playwright, 44px 터치 포함) · `test_ui_desktop.py`(1280px 카드 패널 열린 채 확대 버튼) · `test_feeds.py`(구독 캘린더·중기예보) · `test_ui_mvp.py`(오늘 저녁·이번 주말, 구독, 공유, 제보, 찜 묶음) · `test_ui_qa.py`(11-24 검수: 뒤로가기·서랍 끌기·같은 자리 핀·새로고침·날씨 없음·빈 검색·첫 진입) · `test_ui_tokens.py`(색 대비 4.5:1) · `ui_shots.py`(화면 점검 스크린샷 → `docs/ui/`, `--mvp` 는 새 기능 화면) |
+| `.github/workflows/daily.yml` | 매일 자동 갱신·배포 (아직 안 켬) |
+
+## 테스트
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## 매칭 검토
+
+`curated/match_review.csv`를 엑셀로 열어 `확인` 칸에 Y(같은 곳)/N(다른 곳)을 적고 다시 빌드하면 그대로 따른다.
+
+## 출처
+
+서울 열린데이터광장(공공누리 제1유형), 공공데이터포털(국민체육진흥공단·기상청), 지도 © OpenStreetMap 기여자 · Leaflet. 만든 사람: hwarang
