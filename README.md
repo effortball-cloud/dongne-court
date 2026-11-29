@@ -40,13 +40,23 @@ SEOUL_API_KEY=... DATA_GO_KR_KEY=... python pipeline/build.py --collect
 
 키는 환경변수로만 읽는다(코드·화면·로그에 안 남김). 키가 없는 수집은 건너뛰고 가짜를 섞지 않는다. 자세한 건 `docs/사용자_할일.md`, 데이터 필드는 `docs/data_spec.md`.
 
-## 미리보기 배포 (2026-11-23)
+## 공개 링크·자동 갱신 (2026-11-29)
 
-https://effortball-cloud.github.io/dongne-court/ — 저장소 `effortball-cloud/dongne-court`에는 `web/dist`만 올라간다(수집 코드·키 없음, 공개 전이라 noindex). 자동 갱신은 아직 없어서 데이터를 새로 하려면 다시 빌드해서 올린다.
+https://effortball-cloud.github.io/dongne-court/ — 저장소 `effortball-cloud/dongne-court`(공개)에 수집 코드가 올라가 있고, GitHub Actions(`.github/workflows/daily.yml`)가 수집 → 빌드 → GitHub Pages 배포를 한다. 키는 저장소 Secrets(SEOUL_API_KEY·DATA_GO_KR_KEY·VWORLD_KEY)에만 있다. 화면에는 브이월드 키를 넣지 않고(OSM 지도), 정식 공개(2027-02-14) 전이라 noindex.
+
+| 무엇 | 언제(한국 시간) |
+|---|---|
+| 예약 정보 | 매일 06:00 · 18:00 |
+| 날씨·미세먼지 | 매일 05:00 · 17:00 |
+| 시설 목록 | 매주 월 04:30 |
+
+GitHub 예약 실행은 몇 분~수십 분 늦을 수 있다. 수집이 실패하면 마지막 성공 데이터로 올리고 실패 메일이 온다. 지금 바로 새로 하려면:
 
 ```bash
-node web/build.mjs && python web/deploy_pages.py          # 공개 때는 --public (noindex 뺌)
+gh workflow run daily -R effortball-cloud/dongne-court
 ```
+
+Actions가 데이터를 저장소에 커밋하므로 PC에서 고치기 전에 `git pull`을 먼저 한다. 예전 `web/deploy_pages.py`(화면만 올리기)는 저장소를 덮으므로 막아 두었다. 공개 저장소에 안 올리는 것: `.env`, `docs/사용자_할일.md`, `docs/ui/`(사진), 로그.
 
 ## 구조
 
@@ -63,7 +73,7 @@ node web/build.mjs && python web/deploy_pages.py          # 공개 때는 --publ
 | `curated/curated.json` | 직접 확인한 코트(골대·조명·바닥·확인일). 양식 `curated/checklist.md` |
 | `web/` | hk-guide의 build.mjs·src·sw_offline_template.js를 복사해 고친 화면 (PWA·오프라인) |
 | `tests/` | `test_match.py` · `test_ics.py` · `test_pipeline.py` · `test_ui_375.py`(Playwright, 44px 터치 포함) · `test_ui_desktop.py`(1280px 카드 패널 열린 채 확대 버튼) · `test_feeds.py`(구독 캘린더·중기예보) · `test_ui_mvp.py`(오늘 저녁·이번 주말, 구독, 공유, 제보, 찜 묶음) · `test_ui_qa.py`(11-24 검수: 뒤로가기·서랍 끌기·같은 자리 핀·새로고침·날씨 없음·빈 검색·첫 진입) · `test_ui_tokens.py`(색 대비 4.5:1) · `ui_shots.py`(화면 점검 스크린샷 → `docs/ui/`, `--mvp` 는 새 기능 화면) |
-| `.github/workflows/daily.yml` | 매일 자동 갱신·배포 (아직 안 켬) |
+| `.github/workflows/daily.yml` | 자동 갱신·배포 (2026-11-29 켬) |
 
 ## 테스트
 
