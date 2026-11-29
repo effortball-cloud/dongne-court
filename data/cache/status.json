@@ -2,32 +2,32 @@
  "reservations": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-11-29T09:53",
-  "last_ok": "2026-11-29T09:53",
+  "tried": "2026-11-29T11:23",
+  "last_ok": "2026-11-29T11:23",
   "note": "",
   "count": 712
  },
  "facilities": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-11-29T09:55",
-  "last_ok": "2026-11-29T09:55",
+  "tried": "2026-11-29T11:25",
+  "last_ok": "2026-11-29T11:25",
   "note": "",
   "count": 661
  },
  "weather": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-11-29T09:56",
-  "last_ok": "2026-11-29T09:56",
+  "tried": "2026-11-29T11:26",
+  "last_ok": "2026-11-29T11:26",
   "note": "",
   "count": 33
  },
  "air": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-11-29T09:56",
-  "last_ok": "2026-11-29T09:56",
+  "tried": "2026-11-29T11:26",
+  "last_ok": "2026-11-29T11:26",
   "note": "",
   "count": 25
  }
