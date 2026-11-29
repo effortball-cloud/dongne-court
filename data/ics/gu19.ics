@@ -17,77 +17,151 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261109113710400099-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124183402068304-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
- 업소 테니스장 A코트 주말 및 공휴일 11월16일~30일
+ 업소 테니스장 A코트 주말 및 공휴일 12월1일~15일
 DESCRIPTION:남부도로사업소 테니스장 · 남부 도로사업소 
- 테니스장 A코트 주말 및 공휴일 11월16일~30일\n접수 11/10(
- 화) 00:00 ~ 11/30(월) 00:01\n선정 방법: 선착순\n예약: https://y
- eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261109113
- 710400099\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 테니스장 A코트 주말 및 공휴일 12월1일~15일\n접수 11/25(
+ 수) 00:00 ~ 12/15(화) 00:01\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124183
+ 402068304\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
  수 있으니 예약 사이트에서 확인하세요.
 LOCATION:남부도로사업소 테니스장 · 서울특별시 영등포구
   도림로 145(대림동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109113710400099
+ d=S261124183402068304
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 남부도로사업소 테니스장 남부 도
- 로사업소 테니스장 A코트 주말 및 공휴일 11월16일~30일
+ 로사업소 테니스장 A코트 주말 및 공휴일 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109113612475630-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124182755709596-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
- 업소 테니스장 A코트 평일야간 11월16일~30일
+ 업소 테니스장 A코트 평일야간 12월1일~15일
 DESCRIPTION:남부도로사업소 테니스장 · 남부 도로사업소 
- 테니스장 A코트 평일야간 11월16일~30일\n접수 11/10(화) 00:0
- 0 ~ 11/30(월) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seou
- l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261109113612475630
- \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 테니스장 A코트 평일야간 12월1일~15일\n접수 11/25(수) 00:00
+  ~ 12/15(화) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seoul
+ .go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124182755709596\
+ n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
  니 예약 사이트에서 확인하세요.
 LOCATION:남부도로사업소 테니스장 · 서울특별시 영등포구
   도림로 145(대림동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109113612475630
+ d=S261124182755709596
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 남부도로사업소 테니스장 남부 도
- 로사업소 테니스장 A코트 평일야간 11월16일~30일
+ 로사업소 테니스장 A코트 평일야간 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109113503018781-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124182621723232-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
- 업소 테니스장 A코트 평일주간 11월16일~30일
+ 업소 테니스장 A코트 평일주간 12월1일~15일
 DESCRIPTION:남부도로사업소 테니스장 · 남부 도로사업소 
- 테니스장 A코트 평일주간 11월16일~30일\n접수 11/10(화) 00:0
- 0 ~ 11/30(월) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seou
- l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261109113503018781
- \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 테니스장 A코트 평일주간 12월1일~15일\n접수 11/25(수) 00:00
+  ~ 12/15(화) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seoul
+ .go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124182621723232\
+ n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
  니 예약 사이트에서 확인하세요.
 LOCATION:남부도로사업소 테니스장 · 서울특별시 영등포구
   도림로 145(대림동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109113503018781
+ d=S261124182621723232
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 남부도로사업소 테니스장 남부 도
- 로사업소 테니스장 A코트 평일주간 11월16일~30일
+ 로사업소 테니스장 A코트 평일주간 12월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125125314036287-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T170000
+DTEND;TZID=Asia/Seoul:20261125T173000
+SUMMARY:[접수 시작] 영등포공원 12월 영등포공원 풋살경기
+ 장(월-토 야간)
+DESCRIPTION:영등포공원 · 12월 영등포공원 풋살경기장(월-
+ 토 야간)\n접수 11/25(수) 17:00 ~ 12/25(금) 17:00\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261125125314036287\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:영등포공원 · 서울특별시 영등포구 신길로 275(영
+ 등포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125125314036287
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 영등포공원 12월 영등포공원 풋살경
+ 기장(월-토 야간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125125609025379-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T170000
+DTEND;TZID=Asia/Seoul:20261125T173000
+SUMMARY:[접수 시작] 영등포공원 12월 영등포공원 풋살경기
+ 장(토\, 일\, 공휴일 주간)
+DESCRIPTION:영등포공원 · 12월 영등포공원 풋살경기장(토\, 
+ 일\, 공휴일 주간)\n접수 11/25(수) 17:00 ~ 12/25(금) 17:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261125125609025379\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:영등포공원 · 서울특별시 영등포구 신길로 275(영
+ 등포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125125609025379
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 영등포공원 12월 영등포공원 풋살경
+ 기장(토\, 일\, 공휴일 주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125124756357792-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T170000
+DTEND;TZID=Asia/Seoul:20261125T173000
+SUMMARY:[접수 시작] 영등포공원 12월 영등포공원 풋살경기
+ 장(평일주간)
+DESCRIPTION:영등포공원 · 12월 영등포공원 풋살경기장(평일
+ 주간)\n접수 11/25(수) 17:00 ~ 12/25(금) 17:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261125124756357792\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:영등포공원 · 서울특별시 영등포구 신길로 275(영
+ 등포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125124756357792
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 영등포공원 12월 영등포공원 풋살경
+ 기장(평일주간)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

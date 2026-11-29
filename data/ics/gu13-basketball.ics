@@ -16,4 +16,54 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261125142921179405-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T200000
+DTEND;TZID=Asia/Seoul:20261130T203000
+SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
+ 목적체육시설 [농구] 12월 주말
+DESCRIPTION:서대문구 다목적체육시설 · 서대문구 다목적체
+ 육시설 [농구] 12월 주말\n접수 11/30(월) 20:00 ~ 12/31(목) 23:5
+ 9\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reserva
+ tion/selectReservView.do?rsv_svc_id=S261125142921179405\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:서대문구 다목적체육시설 · 서울특별시 서대문구
+  거북골로 34(남가좌동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125142921179405
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서대문구 다목적체육시설 서대문구
+  다목적체육시설 [농구] 12월 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125140706258491-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T200000
+DTEND;TZID=Asia/Seoul:20261130T203000
+SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
+ 목적체육시설 [농구] 12월 평일
+DESCRIPTION:서대문구 다목적체육시설 · 서대문구 다목적체
+ 육시설 [농구] 12월 평일\n접수 11/30(월) 20:00 ~ 12/31(목) 23:5
+ 9\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reserva
+ tion/selectReservView.do?rsv_svc_id=S261125140706258491\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:서대문구 다목적체육시설 · 서울특별시 서대문구
+  거북골로 34(남가좌동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125140706258491
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서대문구 다목적체육시설 서대문구
+  다목적체육시설 [농구] 12월 평일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

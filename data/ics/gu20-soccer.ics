@@ -17,58 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261112111121633305-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261115T090000
-DTEND;TZID=Asia/Seoul:20261115T093000
-SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)26.1
- 2월 노량진 축구장
-DESCRIPTION:노량진 축구장\, 야구장 · (주말-전국)26.12월 노
- 량진 축구장\n접수 11/15(일) 09:00 ~ 12/31(목) 09:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261112111121633305\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
- 들로 688
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112111121633305
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)
- 26.12월 노량진 축구장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112110251056776-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261115T090000
-DTEND;TZID=Asia/Seoul:20261115T093000
-SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)26.1
- 2월 노량진 축구장
-DESCRIPTION:노량진 축구장\, 야구장 · (평일-전국)26.12월 노
- 량진 축구장\n접수 11/15(일) 09:00 ~ 12/31(목) 09:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261112110251056776\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
- 들로 688
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112110251056776
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)
- 26.12월 노량진 축구장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S251209131904970635-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261116T100000
 DTEND;TZID=Asia/Seoul:20261116T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 12월 보라매공
@@ -93,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209133301887008-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261116T100000
 DTEND;TZID=Asia/Seoul:20261116T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 12월 보라매공
@@ -118,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209100846015400-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261116T100000
 DTEND;TZID=Asia/Seoul:20261116T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 12월 보라매공
@@ -138,6 +88,56 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 보라매공원 관리사무소. 12월 보라
  매공원 인조잔디 축구장(평일야간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261127141305287845-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261128T090000
+DTEND;TZID=Asia/Seoul:20261128T093000
+SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
+ )동작구 노들나루공원 축구장
+DESCRIPTION:노들나루공원(노들배수지공원) · (26.12월)동작
+ 구 노들나루공원 축구장\n접수 11/28(토) 09:00 ~ 12/31(목) 09:
+ 00\n선정 방법: 심사\n예약: https://yeyak.seoul.go.kr/web/reservati
+ on/selectReservView.do?rsv_svc_id=S261127141305287845\n동네코트 구독
+  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
+ 에서 확인하세요.
+LOCATION:노들나루공원(노들배수지공원) · 서울특별시 동
+ 작구 노량진로 247 (본동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261127141305287845
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노들나루공원(노들배수지공원) (26.1
+ 2월)동작구 노들나루공원 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261127153140874523-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261128T090000
+DTEND;TZID=Asia/Seoul:20261128T093000
+SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
+ )동작구 노들나루공원 풋살장
+DESCRIPTION:노들나루공원(노들배수지공원) · (26.12월)동작
+ 구 노들나루공원 풋살장\n접수 11/28(토) 09:00 ~ 12/31(목) 09:
+ 00\n선정 방법: 심사\n예약: https://yeyak.seoul.go.kr/web/reservati
+ on/selectReservView.do?rsv_svc_id=S261127153140874523\n동네코트 구독
+  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
+ 에서 확인하세요.
+LOCATION:노들나루공원(노들배수지공원) · 서울특별시 동
+ 작구 노량진로 247 (본동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261127153140874523
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노들나루공원(노들배수지공원) (26.1
+ 2월)동작구 노들나루공원 풋살장
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

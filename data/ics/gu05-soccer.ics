@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S260930172347001339-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261116T100000
 DTEND;TZID=Asia/Seoul:20261116T103000
 SUMMARY:[접수 시작] 광장동 다목적구장(풋살장) 광장동 다
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114164421349454-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114163700927671-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114162553624879-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114161226450488-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -138,6 +138,198 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 서울어린이대공원 잔디축구장 서울
  어린이대공원 인조잔디축구장 12월 평일(주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222173044238768-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
+ 3) - 토/공휴일 야간
+DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 토/
+ 공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222173044238768\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222173044238768
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
+ 장(3:3) - 토/공휴일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222172711865629-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
+ 3) - 토/공휴일 주간
+DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 토/
+ 공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222172711865629\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222172711865629
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
+ 장(3:3) - 토/공휴일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222172448404643-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
+ 3) - 평일 야간
+DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 평
+ 일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S251222172448404643\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222172448404643
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
+ 장(3:3) - 평일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222171835404371-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
+ 3) - 평일 주간
+DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 평
+ 일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S251222171835404371\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222171835404371
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
+ 장(3:3) - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222173833856382-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
+ 5) - 토/공휴일 야간
+DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 토/
+ 공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222173833856382\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222173833856382
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
+ 장(5:5) - 토/공휴일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222173631647517-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
+ 5) - 토/공휴일 주간
+DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 토/
+ 공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222173631647517\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222173631647517
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
+ 장(5:5) - 토/공휴일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222173429449117-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
+ 5) - 평일 야간
+DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 평
+ 일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S251222173429449117\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222173429449117
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
+ 장(5:5) - 평일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222173224142867-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
+ 5) - 평일 주간
+DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 평
+ 일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S251222173224142867\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222173224142867
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
+ 장(5:5) - 평일 주간
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

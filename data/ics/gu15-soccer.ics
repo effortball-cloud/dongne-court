@@ -16,4 +16,83 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261125111452008909-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261204T140000
+DTEND;TZID=Asia/Seoul:20261204T143000
+SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
+ 풋살장 대여 (평일야간\, 주말\, 공휴일) 12월 4일 오후2시
+  접수
+DESCRIPTION:서서울호수공원 · 1월 서서울호수공원 풋살장 
+ 대여 (평일야간\, 주말\, 공휴일) 12월 4일 오후2시 접수\n
+ 접수 12/4(금) 14:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\n예약
+ : https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id
+ =S261125111452008909\n동네코트 구독 캘린더예요. 접수 시각
+ 은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서서울호수공원 · 서울특별시 양천구 남부순환로
+ 64길 20(신월동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125111452008909
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
+ 원 풋살장 대여 (평일야간\, 주말\, 공휴일) 12월 4일 오후
+ 2시 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125103725307614-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261204T140000
+DTEND;TZID=Asia/Seoul:20261204T143000
+SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
+ 풋살장 대여 (평일주간 08시 이전) 12월 4일 오후2시 접수
+DESCRIPTION:서서울호수공원 · 1월 서서울호수공원 풋살장 
+ 대여 (평일주간 08시 이전) 12월 4일 오후2시 접수\n접수 12
+ /4(금) 14:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\n예약: https:/
+ /yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611251
+ 03725307614\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서서울호수공원 · 서울특별시 양천구 남부순환로
+ 64길 20(신월동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125103725307614
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
+ 원 풋살장 대여 (평일주간 08시 이전) 12월 4일 오후2시 접
+ 수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125110750745412-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261204T140000
+DTEND;TZID=Asia/Seoul:20261204T143000
+SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
+ 풋살장 대여 (평일주간 08시 이후) 12월 4일 오후2시 접수
+DESCRIPTION:서서울호수공원 · 1월 서서울호수공원 풋살장 
+ 대여 (평일주간 08시 이후) 12월 4일 오후2시 접수\n접수 12
+ /4(금) 14:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\n예약: https:/
+ /yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611251
+ 10750745412\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서서울호수공원 · 서울특별시 양천구 남부순환로
+ 64길 20(신월동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125110750745412
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
+ 원 풋살장 대여 (평일주간 08시 이후) 12월 4일 오후2시 접
+ 수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

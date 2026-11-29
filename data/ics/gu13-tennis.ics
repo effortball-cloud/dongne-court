@@ -17,198 +17,198 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261109113055310752-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124182453106409-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
- 공휴일 야간 B코트 11월16일~30일
+ 공휴일 야간 B코트 12월1일~15일
 DESCRIPTION:가좌테니스장 · 가좌테니스장 주말 및 공휴일 
- 야간 B코트 11월16일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:0
- 1\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reserva
- tion/selectReservView.do?rsv_svc_id=S261109113055310752\n동네코트 구
+ 야간 B코트 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261124182453106409\n동네코트 구
  독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
  트에서 확인하세요.
 LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109113055310752
+ d=S261124182453106409
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 주말 
- 및 공휴일 야간 B코트 11월16일~30일
+ 및 공휴일 야간 B코트 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109112911209055-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124182333191151-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
- 공휴일 주간 11월16일~31일
+ 공휴일 주간 12월1일~15일
 DESCRIPTION:가좌테니스장 · 가좌테니스장 주말 및 공휴일 
- 주간 11월16일~31일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S261109112911209055\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
+ 주간 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정
+  방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261124182333191151\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
 LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109112911209055
+ d=S261124182333191151
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 주말 
- 및 공휴일 주간 11월16일~31일
+ 및 공휴일 주간 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109112712734867-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124182209985543-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 야간
-  B코트 11월16일~30일
+  B코트 12월1일~15일
 DESCRIPTION:가좌테니스장 · 가좌테니스장 평일 야간 B코트 
- 11월16일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261109112712734867\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
+ 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261124182209985543\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
 LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109112712734867
+ d=S261124182209985543
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 평일 
- 야간 B코트 11월16일~30일
+ 야간 B코트 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109112544048842-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124181348126562-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 주간
-  B코트 11월16일~30일
+  B코트 12월1일~15일
 DESCRIPTION:가좌테니스장 · 가좌테니스장 평일 주간 B코트 
- 11월16일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261109112544048842\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
+ 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261124181348126562\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
 LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109112544048842
+ d=S261124181348126562
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 평일 
- 주간 B코트 11월16일~30일
+ 주간 B코트 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109113339387179-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124181227697542-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
- 공휴일 야간 11월16일~30일
+ 공휴일 야간 12월1일~15일
 DESCRIPTION:현저테니스장 · 현저테니스장 주말 및 공휴일 
- 야간 11월16일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S261109113339387179\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
+ 야간 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정
+  방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261124181227697542\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
 LOCATION:현저테니스장 · 서울특별시 서대문구 통일로 279-3
  7 (현저동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109113339387179
+ d=S261124181227697542
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 현저테니스장 현저테니스장 주말 
- 및 공휴일 야간 11월16일~30일
+ 및 공휴일 야간 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109113206138845-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124181025821185-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
- 공휴일 주간 11월16일~30일
+ 공휴일 주간 12월1일~15일
 DESCRIPTION:현저테니스장 · 현저테니스장 주말 및 공휴일 
- 주간 11월16일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S261109113206138845\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
+ 주간 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정
+  방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261124181025821185\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
 LOCATION:현저테니스장 · 서울특별시 서대문구 통일로 279-3
  7 (현저동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109113206138845
+ d=S261124181025821185
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 현저테니스장 현저테니스장 주말 
- 및 공휴일 주간 11월16일~30일
+ 및 공휴일 주간 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109112211730516-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124180833744273-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 주말 및 
- 공휴일 야간 11월16일~30일
+ 공휴일 야간 12월1일~15일
 DESCRIPTION:홍은테니스장 · 홍은테니스장 주말 및 공휴일 
- 야간 11월16일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S261109112211730516\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
+ 야간 12월1일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정
+  방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261124180833744273\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
 LOCATION:홍은테니스장 · 서울특별시 서대문구 통일로48나
  길 33 (홍은동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109112211730516
+ d=S261124180833744273
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 홍은테니스장 홍은테니스장 주말 
- 및 공휴일 야간 11월16일~30일
+ 및 공휴일 야간 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261109111743936593-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T000000
-DTEND;TZID=Asia/Seoul:20261110T003000
+UID:S261124180550109959-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000000
+DTEND;TZID=Asia/Seoul:20261125T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 평일 주간
-  11월16일~30일
-DESCRIPTION:홍은테니스장 · 홍은테니스장 평일 주간 11월16
- 일~30일\n접수 11/10(화) 00:00 ~ 11/30(월) 00:01\n선정 방법: 선
+  12월1일~15일
+DESCRIPTION:홍은테니스장 · 홍은테니스장 평일 주간 12월1
+ 일~15일\n접수 11/25(수) 00:00 ~ 12/15(화) 00:01\n선정 방법: 선
  착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S261109111743936593\n동네코트 구독 캘린더예요. 
+ .do?rsv_svc_id=S261124180550109959\n동네코트 구독 캘린더예요. 
  접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
  요.
 LOCATION:홍은테니스장 · 서울특별시 서대문구 통일로48나
  길 33 (홍은동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261109111743936593
+ d=S261124180550109959
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 홍은테니스장 홍은테니스장 평일 
- 주간 11월16일~30일
+ 주간 12월1일~15일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

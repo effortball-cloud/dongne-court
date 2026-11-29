@@ -17,85 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261108164908152268-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261110T170000
-DTEND;TZID=Asia/Seoul:20261110T173000
-SUMMARY:[접수 시작] 월드컵공원 파크골프장 (★ 신규구장-
- 월드컵★)11월 17일(화)~11월30일(월) 월드컵공원 제2파크
- 골프장(신규조성구장) 이용 - 예약 11월10일(화) 17시
-DESCRIPTION:월드컵공원 파크골프장 · (★ 신규구장-월드컵
- ★)11월 17일(화)~11월30일(월) 월드컵공원 제2파크골프장(
- 신규조성구장) 이용 - 예약 11월10일(화) 17시\n접수 11/10(
- 화) 17:00 ~ 11/30(월) 17:00\n선정 방법: 선착순\n예약: https://y
- eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261108164
- 908152268\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
- 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:월드컵공원 파크골프장 · 서울특별시 마포구 하
- 늘공원로 100(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261108164908152268
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 월드컵공원 파크골프장 (★ 신규구
- 장-월드컵★)11월 17일(화)~11월30일(월) 월드컵공원 제2파
- 크골프장(신규조성구장) 이용 - 예약 11월10일(화) 17시
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S260629103708387263-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261115T090000
-DTEND;TZID=Asia/Seoul:20261115T093000
-SUMMARY:[접수 시작] 한내 파크골프장 금천 한내 파크골프
- 장
-DESCRIPTION:한내 파크골프장 · 금천 한내 파크골프장\n접수
-  11/15(일) 09:00 ~ 11/24(화) 23:59\n선정 방법: 선착순\n예약: ht
- tps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26
- 0629103708387263\n동네코트 구독 캘린더예요. 접수 시각은 
- 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:한내 파크골프장 · 서울특별시 금천구 가산동 557-
- 3\, 614-72
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S260629103708387263
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한내 파크골프장 금천 한내 파크골
- 프장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S260409140803438659-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261115T090000
-DTEND;TZID=Asia/Seoul:20261115T093000
-SUMMARY:[접수 시작] 중랑물재생센터 파크골프장 중랑물재
- 생센터 파크골프장
-DESCRIPTION:중랑물재생센터 파크골프장 · 중랑물재생센터 
- 파크골프장\n접수 11/15(일) 09:00 ~ 11/21(토) 19:00\n선정 방법
- : 추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservVi
- ew.do?rsv_svc_id=S260409140803438659\n동네코트 구독 캘린더예요.
-  접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:중랑물재생센터 파크골프장 · 서울특별시 성동구
-  자동차시장3길 64(용답동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S260409140803438659
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 중랑물재생센터 파크골프장 중랑물
- 재생센터 파크골프장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261113172839994741-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261116T090000
 DTEND;TZID=Asia/Seoul:20261116T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(11.25~1
@@ -120,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261110085850784507-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261116T090000
 DTEND;TZID=Asia/Seoul:20261116T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -148,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261116094833513730-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261118T090000
 DTEND;TZID=Asia/Seoul:20261118T093000
 SUMMARY:[접수 시작] 서울숲 다목적구장-토\,일\,공휴일 미
@@ -172,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261116100813630761-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261120T000000
 DTEND;TZID=Asia/Seoul:20261120T003000
 SUMMARY:[접수 시작] 구로스마트라운지 (구로구민 우선접수
@@ -197,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-무학봉3-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(배구장)
@@ -220,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-무학봉체육관-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 무학봉체육관 다목적체육관 다목적체
@@ -243,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-다목적체육관2-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 다목적체육관1 [서울 
@@ -267,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-다목적체육관1-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 다목적체육관1 [서울 
@@ -291,7 +214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-다목적체육관3-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 다목적체육관1 [서울 
@@ -315,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-대체육관-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 대체육관 [서울 중구] 
@@ -339,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-배구-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 배구장 중구 [서울 중
@@ -363,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-소체육관-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 소체육관 [서울 중구] 
@@ -387,7 +310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-수영장-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 수영장 [서울 중구] 충
@@ -411,7 +334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-대체육관(족구)-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 족구장 [서울 중구] 충
@@ -435,7 +358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-대체육관(탁구)-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 탁구장 [서울 중구] 충
@@ -459,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원1-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 다목적체육관 
@@ -483,7 +406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원5-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
@@ -507,7 +430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261120124005595744-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T090000
 DTEND;TZID=Asia/Seoul:20261123T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.2~12
@@ -532,7 +455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261118091159041135-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261123T090000
 DTEND;TZID=Asia/Seoul:20261123T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -558,122 +481,305 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261030132439420603-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 주말\,
- 공휴일(야간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 주말\,공휴일(
- 야간)\n접수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착
+UID:S261124105605262945-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000100
+DTEND;TZID=Asia/Seoul:20261125T003100
+SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 족구
+ 장 A
+DESCRIPTION:중랑물재생센터 · 중랑물재생센터 족구장 A\n접
+ 수 11/25(수) 00:01 ~ 12/31(금) 00:02\n선정 방법: 추첨\n예약: ht
+ tps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26
+ 1124105605262945\n동네코트 구독 캘린더예요. 접수 시각은 
+ 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124105605262945
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 중랑물재생센터 족
+ 구장 A
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124110552322235-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000100
+DTEND;TZID=Asia/Seoul:20261125T003100
+SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 족구
+ 장 B
+DESCRIPTION:중랑물재생센터 · 중랑물재생센터 족구장 B\n접
+ 수 11/25(수) 00:01 ~ 12/31(금) 00:02\n선정 방법: 추첨\n예약: ht
+ tps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26
+ 1124110552322235\n동네코트 구독 캘린더예요. 접수 시각은 
+ 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124110552322235
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 중랑물재생센터 족
+ 구장 B
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261125105521938930-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T170000
+DTEND;TZID=Asia/Seoul:20261126T173000
+SUMMARY:[접수 시작] 월드컵공원 파크골프장 (★ 신규구장-
+ 월드컵★)12월01일(화)~12월13일(일) 월드컵공원 제2파크골
+ 프장(신규조성구장) 이용 - 예약 11월26일(목) 17시
+DESCRIPTION:월드컵공원 파크골프장 · (★ 신규구장-월드컵
+ ★)12월01일(화)~12월13일(일) 월드컵공원 제2파크골프장(
+ 신규조성구장) 이용 - 예약 11월26일(목) 17시\n접수 11/26(
+ 목) 17:00 ~ 12/12(토) 17:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125105
+ 521938930\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 파크골프장 · 서울특별시 마포구 하
+ 늘공원로 100(상암동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261125105521938930
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 파크골프장 (★ 신규구
+ 장-월드컵★)12월01일(화)~12월13일(일) 월드컵공원 제2파
+ 크골프장(신규조성구장) 이용 - 예약 11월26일(목) 17시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251120143814438486-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261127T090000
+DTEND;TZID=Asia/Seoul:20261127T093000
+SUMMARY:[접수 시작] 북한산 국제클라이밍센터 북한산국제
+ 클라이밍센터 26/27 동절기 실내 등반시설 예약
+DESCRIPTION:북한산 국제클라이밍센터 · 북한산국제클라이
+ 밍센터 26/27 동절기 실내 등반시설 예약\n접수 11/27(금) 09
+ :00 ~ 3/31(수) 09:00\n선정 방법: 선착순\n예약: https://yeyak.seo
+ ul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S25112014381443848
+ 6\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:북한산 국제클라이밍센터 · 서울특별시 강북구 
+ 삼양로173길 80(우이동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251120143814438486
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 북한산 국제클라이밍센터 북한산국
+ 제클라이밍센터 26/27 동절기 실내 등반시설 예약
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261127155815572990-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261128T090000
+DTEND;TZID=Asia/Seoul:20261128T093000
+SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
+ )동작구 노들나루공원 족구장
+DESCRIPTION:노들나루공원(노들배수지공원) · (26.12월)동작
+ 구 노들나루공원 족구장\n접수 11/28(토) 09:00 ~ 12/31(목) 09:
+ 00\n선정 방법: 심사\n예약: https://yeyak.seoul.go.kr/web/reservati
+ on/selectReservView.do?rsv_svc_id=S261127155815572990\n동네코트 구독
+  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
+ 에서 확인하세요.
+LOCATION:노들나루공원(노들배수지공원) · 서울특별시 동
+ 작구 노량진로 247 (본동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261127155815572990
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노들나루공원(노들배수지공원) (26.1
+ 2월)동작구 노들나루공원 족구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261127125915524849-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T090000
+DTEND;TZID=Asia/Seoul:20261130T093000
+SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.12~1
+ 2.13) / 동작구민 3인이상 (월\,화)우선 접수
+DESCRIPTION:동작파크골프장 · 동작파크골프장(12.12~12.13) / 
+ 동작구민 3인이상 (월\,화)우선 접수\n접수 11/30(월) 09:00 ~
+  12/11(금) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.g
+ o.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127125915524849\n
+ 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
+  예약 사이트에서 확인하세요.
+LOCATION:동작파크골프장 · 서울특별시 동작구 현충로 257(
+ 동작동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261127125915524849
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 동작파크골프장 동작파크골프장(12.
+ 12~12.13) / 동작구민 3인이상 (월\,화)우선 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261127125510421989-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T090000
+DTEND;TZID=Asia/Seoul:20261130T093000
+SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.9~12
+ .11) / 동작구민 3인이상 (월\,화)우선 접수
+DESCRIPTION:동작파크골프장 · 동작파크골프장(12.9~12.11) / 
+ 동작구민 3인이상 (월\,화)우선 접수\n접수 11/30(월) 09:00 ~
+  12/9(수) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.go
+ .kr/web/reservation/selectReservView.do?rsv_svc_id=S261127125510421989\n
+ 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
+  예약 사이트에서 확인하세요.
+LOCATION:동작파크골프장 · 서울특별시 동작구 현충로 257(
+ 동작동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261127125510421989
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 동작파크골프장 동작파크골프장(12.
+ 9~12.11) / 동작구민 3인이상 (월\,화)우선 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261127191723801493-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T090000
+DTEND;TZID=Asia/Seoul:20261130T093000
+SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
+ 린파크골프장 / 시범운영(12.8~12.13)
+DESCRIPTION:사당동 스크린파크골프장 · 사당동 스크린파크
+ 골프장 / 시범운영(12.8~12.13)\n접수 11/30(월) 09:00 ~ 12/13(일)
+  00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/re
+ servation/selectReservView.do?rsv_svc_id=S261127191723801493\n동네코트
+  구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:사당동 스크린파크골프장 · 서울특별시 동작구 
+ 사당로16아길 6(사당동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261127191723801493
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 사당동 스크린파크골프장 사당동 
+ 스크린파크골프장 / 시범운영(12.8~12.13)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123170239453578-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T090000
+DTEND;TZID=Asia/Seoul:20261130T093000
+SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
+ 린파크골프 스테이션(12.8~12.13) / 동작구민 3인이상 (월\,
+ 화)우선 접수
+DESCRIPTION:상도역 스크린파크골프장 · 상도역 스크린파크
+ 골프 스테이션(12.8~12.13) / 동작구민 3인이상 (월\,화)우선
+  접수\n접수 11/30(월) 09:00 ~ 12/13(일) 00:00\n선정 방법: 선착
  순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261030132439420603\n동네코트 구독 캘린더예요. 접
+ ?rsv_svc_id=S261123170239453578\n동네코트 구독 캘린더예요. 접
  수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+LOCATION:상도역 스크린파크골프장 · 서울특별시 동작구 
+ 상도로 지하272(상도1동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030132439420603
+ d=S261123170239453578
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 주말
- \,공휴일(야간)
+DESCRIPTION:[접수 시작] 상도역 스크린파크골프장 상도역 
+ 스크린파크골프 스테이션(12.8~12.13) / 동작구민 3인이상 (
+ 월\,화)우선 접수
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261030131451712725-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 주말\,
- 공휴일(조기)
-DESCRIPTION:목동운동장 · 목동다목적경기장 주말\,공휴일(
- 조기)\n접수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착
- 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261030131451712725\n동네코트 구독 캘린더예요. 접
- 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+UID:S261125134109202670-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T200000
+DTEND;TZID=Asia/Seoul:20261130T203000
+SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
+ 목적체육시설 [탁구] 12월 평일
+DESCRIPTION:서대문구 다목적체육시설 · 서대문구 다목적체
+ 육시설 [탁구] 12월 평일\n접수 11/30(월) 20:00 ~ 12/31(목) 23:5
+ 9\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reserva
+ tion/selectReservView.do?rsv_svc_id=S261125134109202670\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:서대문구 다목적체육시설 · 서울특별시 서대문구
+  거북골로 34(남가좌동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030131451712725
+ d=S261125134109202670
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 주말
- \,공휴일(조기)
+DESCRIPTION:[접수 시작] 서대문구 다목적체육시설 서대문구
+  다목적체육시설 [탁구] 12월 평일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261030132115208358-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 주말\,
- 공휴일(주간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 주말\,공휴일(
- 주간)\n접수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착
- 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261030132115208358\n동네코트 구독 캘린더예요. 접
- 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+UID:S261125144029584878-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T200000
+DTEND;TZID=Asia/Seoul:20261130T203000
+SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
+ 목적체육시설 [피클볼] 12월 주말
+DESCRIPTION:서대문구 다목적체육시설 · 서대문구 다목적체
+ 육시설 [피클볼] 12월 주말\n접수 11/30(월) 20:00 ~ 12/31(목) 2
+ 3:59\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
+ rvation/selectReservView.do?rsv_svc_id=S261125144029584878\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:서대문구 다목적체육시설 · 서울특별시 서대문구
+  거북골로 34(남가좌동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030132115208358
+ d=S261125144029584878
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 주말
- \,공휴일(주간)
+DESCRIPTION:[접수 시작] 서대문구 다목적체육시설 서대문구
+  다목적체육시설 [피클볼] 12월 주말
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261102144941077595-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 평일(야
- 간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 평일(야간)\n접
- 수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착순\n예약:
-  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
- S261102144941077595\n동네코트 구독 캘린더예요. 접수 시각은
-  바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+UID:S261125143503855521-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261130T200000
+DTEND;TZID=Asia/Seoul:20261130T203000
+SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
+ 목적체육시설 [피클볼] 12월 평일
+DESCRIPTION:서대문구 다목적체육시설 · 서대문구 다목적체
+ 육시설 [피클볼] 12월 평일\n접수 11/30(월) 20:00 ~ 12/31(목) 2
+ 3:59\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
+ rvation/selectReservView.do?rsv_svc_id=S261125143503855521\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:서대문구 다목적체육시설 · 서울특별시 서대문구
+  거북골로 34(남가좌동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261102144941077595
+ d=S261125143503855521
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 평일
- (야간)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261030130831525382-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 평일(주
- 간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 평일(주간)\n접
- 수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착순\n예약:
-  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
- S261030130831525382\n동네코트 구독 캘린더예요. 접수 시각은
-  바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030130831525382
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 평일
- (주간)
+DESCRIPTION:[접수 시작] 서대문구 다목적체육시설 서대문구
+  다목적체육시설 [피클볼] 12월 평일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

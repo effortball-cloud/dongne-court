@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S230428115408736358-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261121T000000
 DTEND;TZID=Asia/Seoul:20261121T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230425174848455942-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261121T000000
 DTEND;TZID=Asia/Seoul:20261121T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
@@ -67,122 +67,81 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261030132439420603-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 주말\,
- 공휴일(야간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 주말\,공휴일(
- 야간)\n접수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착
- 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261030132439420603\n동네코트 구독 캘린더예요. 접
- 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+UID:S261125111452008909-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261204T140000
+DTEND;TZID=Asia/Seoul:20261204T143000
+SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
+ 풋살장 대여 (평일야간\, 주말\, 공휴일) 12월 4일 오후2시
+  접수
+DESCRIPTION:서서울호수공원 · 1월 서서울호수공원 풋살장 
+ 대여 (평일야간\, 주말\, 공휴일) 12월 4일 오후2시 접수\n
+ 접수 12/4(금) 14:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\n예약
+ : https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id
+ =S261125111452008909\n동네코트 구독 캘린더예요. 접수 시각
+ 은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서서울호수공원 · 서울특별시 양천구 남부순환로
+ 64길 20(신월동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030132439420603
+ d=S261125111452008909
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 주말
- \,공휴일(야간)
+DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
+ 원 풋살장 대여 (평일야간\, 주말\, 공휴일) 12월 4일 오후
+ 2시 접수
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261030131451712725-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 주말\,
- 공휴일(조기)
-DESCRIPTION:목동운동장 · 목동다목적경기장 주말\,공휴일(
- 조기)\n접수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착
- 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261030131451712725\n동네코트 구독 캘린더예요. 접
- 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+UID:S261125103725307614-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261204T140000
+DTEND;TZID=Asia/Seoul:20261204T143000
+SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
+ 풋살장 대여 (평일주간 08시 이전) 12월 4일 오후2시 접수
+DESCRIPTION:서서울호수공원 · 1월 서서울호수공원 풋살장 
+ 대여 (평일주간 08시 이전) 12월 4일 오후2시 접수\n접수 12
+ /4(금) 14:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\n예약: https:/
+ /yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611251
+ 03725307614\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서서울호수공원 · 서울특별시 양천구 남부순환로
+ 64길 20(신월동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030131451712725
+ d=S261125103725307614
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 주말
- \,공휴일(조기)
+DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
+ 원 풋살장 대여 (평일주간 08시 이전) 12월 4일 오후2시 접
+ 수
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261030132115208358-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 주말\,
- 공휴일(주간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 주말\,공휴일(
- 주간)\n접수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착
- 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261030132115208358\n동네코트 구독 캘린더예요. 접
- 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
+UID:S261125110750745412-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261204T140000
+DTEND;TZID=Asia/Seoul:20261204T143000
+SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
+ 풋살장 대여 (평일주간 08시 이후) 12월 4일 오후2시 접수
+DESCRIPTION:서서울호수공원 · 1월 서서울호수공원 풋살장 
+ 대여 (평일주간 08시 이후) 12월 4일 오후2시 접수\n접수 12
+ /4(금) 14:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\n예약: https:/
+ /yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611251
+ 10750745412\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서서울호수공원 · 서울특별시 양천구 남부순환로
+ 64길 20(신월동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030132115208358
+ d=S261125110750745412
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 주말
- \,공휴일(주간)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261102144941077595-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 평일(야
- 간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 평일(야간)\n접
- 수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착순\n예약:
-  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
- S261102144941077595\n동네코트 구독 캘린더예요. 접수 시각은
-  바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261102144941077595
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 평일
- (야간)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261030130831525382-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
-DTSTART;TZID=Asia/Seoul:20261123T110000
-DTEND;TZID=Asia/Seoul:20261123T113000
-SUMMARY:[접수 시작] 목동운동장 목동다목적경기장 평일(주
- 간)
-DESCRIPTION:목동운동장 · 목동다목적경기장 평일(주간)\n접
- 수 11/23(월) 11:00 ~ 11/25(수) 18:00\n선정 방법: 선착순\n예약:
-  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
- S261030130831525382\n동네코트 구독 캘린더예요. 접수 시각은
-  바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:목동운동장 · 서울특별시 양천구 안양천로 939 (목
- 동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261030130831525382
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 목동운동장 목동다목적경기장 평일
- (주간)
+DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
+ 원 풋살장 대여 (평일주간 08시 이후) 12월 4일 오후2시 접
+ 수
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

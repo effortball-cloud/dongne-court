@@ -16,4 +16,204 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S251222165235004651-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
+ 장 A코트 - 토/공휴일 야간
+DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
+  - 토/공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S251222165235004651\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222165235004651
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
+ 스장 A코트 - 토/공휴일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222164920499343-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
+ 장 A코트 - 토/공휴일 주간
+DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
+  - 토/공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S251222164920499343\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222164920499343
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
+ 스장 A코트 - 토/공휴일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222163418035568-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
+ 장 A코트 - 평일 야간
+DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
+  - 평일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222163418035568\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222163418035568
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
+ 스장 A코트 - 평일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251219191019422002-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
+ 장 A코트 - 평일 주간
+DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
+  - 평일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251219191019422002\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251219191019422002
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
+ 스장 A코트 - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222170809140220-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
+ 장 B코트 - 토/공휴일 야간
+DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
+  - 토/공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S251222170809140220\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222170809140220
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
+ 스장 B코트 - 토/공휴일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222170525357408-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
+ 장 B코트 - 토/공휴일 주간
+DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
+  - 토/공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S251222170525357408\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222170525357408
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
+ 스장 B코트 - 토/공휴일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222170328865396-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
+ 장 B코트 - 평일 야간
+DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
+  - 평일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222170328865396\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222170328865396
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
+ 스장 B코트 - 평일 야간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251222165836988933-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261126T100000
+DTEND;TZID=Asia/Seoul:20261126T103000
+SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
+ 장 B코트 - 평일 주간
+DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
+  - 평일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S251222165836988933\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
+ 능동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251222165836988933
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
+ 스장 B코트 - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

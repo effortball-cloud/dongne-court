@@ -17,8 +17,56 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S261126090723406360-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261127T000100
+DTEND;TZID=Asia/Seoul:20261127T003100
+SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 테니
+ 스장 A
+DESCRIPTION:중랑물재생센터 · 중랑물재생센터 테니스장 A\n
+ 접수 11/27(금) 00:01 ~ 12/31(금) 00:02\n선정 방법: 추첨\n예약:
+  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
+ S261126090723406360\n동네코트 구독 캘린더예요. 접수 시각은
+  바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261126090723406360
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 중랑물재생센터 테
+ 니스장 A
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261126091620720442-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261127T000100
+DTEND;TZID=Asia/Seoul:20261127T003100
+SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 테니
+ 스장 B
+DESCRIPTION:중랑물재생센터 · 중랑물재생센터 테니스장 B\n
+ 접수 11/27(금) 00:01 ~ 12/31(금) 00:02\n선정 방법: 추첨\n예약:
+  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
+ S261126091620720442\n동네코트 구독 캘린더예요. 접수 시각은
+  바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261126091620720442
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 중랑물재생센터 테
+ 니스장 B
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S261026154937032676-rcpt@dongne-court
-DTSTAMP:20261123T144139Z
+DTSTAMP:20261129T004141Z
 DTSTART;TZID=Asia/Seoul:20261201T090100
 DTEND;TZID=Asia/Seoul:20261201T093100
 SUMMARY:[접수 시작] 서울숲 서울숲 테니스장 주말 2027년

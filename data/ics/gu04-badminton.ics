@@ -16,4 +16,104 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261124140634656776-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000100
+DTEND;TZID=Asia/Seoul:20261125T003100
+SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
+ 드민턴장 (예비용)
+DESCRIPTION:중랑물재생센터 · 도 중랑물재생센터 배드민턴
+ 장 (예비용)\n접수 11/25(수) 00:01 ~ 12/31(금) 00:02\n선정 방법
+ : 추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservVi
+ ew.do?rsv_svc_id=S261124140634656776\n동네코트 구독 캘린더예요.
+  접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124140634656776
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 도 중랑물재생센터
+  배드민턴장 (예비용)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124135858436663-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000100
+DTEND;TZID=Asia/Seoul:20261125T003100
+SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
+ 드민턴장 1번코트
+DESCRIPTION:중랑물재생센터 · 도 중랑물재생센터 배드민턴
+ 장 1번코트\n접수 11/25(수) 00:01 ~ 12/31(금) 00:02\n선정 방법:
+  추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservVie
+ w.do?rsv_svc_id=S261124135858436663\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124135858436663
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 도 중랑물재생센터
+  배드민턴장 1번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124134523125474-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000100
+DTEND;TZID=Asia/Seoul:20261125T003100
+SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
+ 드민턴장 2번코트
+DESCRIPTION:중랑물재생센터 · 도 중랑물재생센터 배드민턴
+ 장 2번코트\n접수 11/25(수) 00:01 ~ 12/31(금) 00:02\n선정 방법:
+  추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservVie
+ w.do?rsv_svc_id=S261124134523125474\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124134523125474
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 도 중랑물재생센터
+  배드민턴장 2번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124131506641572-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261125T000100
+DTEND;TZID=Asia/Seoul:20261125T003100
+SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
+ 드민턴장 3번코트
+DESCRIPTION:중랑물재생센터 · 도 중랑물재생센터 배드민턴
+ 장 3번코트\n접수 11/25(수) 00:01 ~ 12/31(금) 00:02\n선정 방법:
+  추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservVie
+ w.do?rsv_svc_id=S261124131506641572\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:중랑물재생센터 · 서울특별시 성동구 자동차시장
+ 3길 64 (용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124131506641572
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 중랑물재생센터 도 중랑물재생센터
+  배드민턴장 3번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

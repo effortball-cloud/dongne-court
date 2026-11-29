@@ -16,4 +16,29 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S251120143814438486-rcpt@dongne-court
+DTSTAMP:20261129T004141Z
+DTSTART;TZID=Asia/Seoul:20261127T090000
+DTEND;TZID=Asia/Seoul:20261127T093000
+SUMMARY:[접수 시작] 북한산 국제클라이밍센터 북한산국제
+ 클라이밍센터 26/27 동절기 실내 등반시설 예약
+DESCRIPTION:북한산 국제클라이밍센터 · 북한산국제클라이
+ 밍센터 26/27 동절기 실내 등반시설 예약\n접수 11/27(금) 09
+ :00 ~ 3/31(수) 09:00\n선정 방법: 선착순\n예약: https://yeyak.seo
+ ul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S25112014381443848
+ 6\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:북한산 국제클라이밍센터 · 서울특별시 강북구 
+ 삼양로173길 80(우이동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251120143814438486
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 북한산 국제클라이밍센터 북한산국
+ 제클라이밍센터 26/27 동절기 실내 등반시설 예약
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
