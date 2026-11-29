@@ -17,80 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261115215530981764-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
-DTSTART;TZID=Asia/Seoul:20261116T000100
-DTEND;TZID=Asia/Seoul:20261116T003100
-SUMMARY:[접수 시작] 동작구 테니스장 27년_1. 동작테니스장 
- / 평일 / 낮 8시~18시 / 1번코트
-DESCRIPTION:동작구 테니스장 · 27년_1. 동작테니스장 / 평일 
- / 낮 8시~18시 / 1번코트\n접수 11/16(월) 00:01 ~ 12/31(금) 00:02\
- n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservati
- on/selectReservView.do?rsv_svc_id=S261115215530981764\n동네코트 구독
-  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
- 에서 확인하세요.
-LOCATION:동작구 테니스장 · 동작동 326
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261115215530981764
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 동작구 테니스장 27년_1. 동작테니스
- 장 / 평일 / 낮 8시~18시 / 1번코트
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261115221412166751-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
-DTSTART;TZID=Asia/Seoul:20261116T000100
-DTEND;TZID=Asia/Seoul:20261116T003100
-SUMMARY:[접수 시작] 동작구 테니스장 27년_동작테니스장 / 
- 평일 / 낮 8시~18시 / 2번코트
-DESCRIPTION:동작구 테니스장 · 27년_동작테니스장 / 평일 / 
- 낮 8시~18시 / 2번코트\n접수 11/16(월) 00:01 ~ 12/31(금) 00:02\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261115221412166751\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:동작구 테니스장 · 동작동 326
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261115221412166751
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 동작구 테니스장 27년_동작테니스장
-  / 평일 / 낮 8시~18시 / 2번코트
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261115230133354233-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
-DTSTART;TZID=Asia/Seoul:20261116T000100
-DTEND;TZID=Asia/Seoul:20261116T003100
-SUMMARY:[접수 시작] 동작구 테니스장 27년_동작테니스장 / 
- 평일 / 저녁할증 (18시~22시) / 5번코트
-DESCRIPTION:동작구 테니스장 · 27년_동작테니스장 / 평일 / 
- 저녁할증 (18시~22시) / 5번코트\n접수 11/16(월) 00:01 ~ 12/31(
- 금) 00:02\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261115230133354233\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:동작구 테니스장 · 동작동 326
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261115230133354233
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 동작구 테니스장 27년_동작테니스장
-  / 평일 / 저녁할증 (18시~22시) / 5번코트
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261115210721787170-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
+DTSTAMP:20261129T164010Z
 DTSTART;TZID=Asia/Seoul:20261116T090100
 DTEND;TZID=Asia/Seoul:20261116T093100
 SUMMARY:[접수 시작] 동작구 테니스장 27년 동작테니스장 / 
@@ -114,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261115223234982019-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
+DTSTAMP:20261129T164010Z
 DTSTART;TZID=Asia/Seoul:20261116T090100
 DTEND;TZID=Asia/Seoul:20261116T093100
 SUMMARY:[접수 시작] 동작구 테니스장 27년_동작테니스장 / 
@@ -138,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261115222149887839-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
+DTSTAMP:20261129T164010Z
 DTSTART;TZID=Asia/Seoul:20261116T090100
 DTEND;TZID=Asia/Seoul:20261116T093100
 SUMMARY:[접수 시작] 동작구 테니스장 27년_동작테니스장 / 
@@ -162,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261115224227186279-rcpt@dongne-court
-DTSTAMP:20261129T025618Z
+DTSTAMP:20261129T164010Z
 DTSTART;TZID=Asia/Seoul:20261116T090100
 DTEND;TZID=Asia/Seoul:20261116T093100
 SUMMARY:[접수 시작] 동작구 테니스장 27년_동작테니스장 / 
