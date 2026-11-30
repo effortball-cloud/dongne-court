@@ -1,9 +1,9 @@
 {
- "fetched": "2026-11-29T11:55",
+ "fetched": "2026-11-30T10:31",
  "mode": "online",
  "raw_counts": {
   "kspo_faci": 22356,
-  "kspo_badminton": 9484
+  "kspo_badminton": 9575
  },
  "rows": [
   {
@@ -299,22 +299,6 @@
    "home": null,
    "owner": "지자체",
    "base": "20030630",
-   "example": false
-  },
-  {
-   "id": "k_042b2da5a3",
-   "src": "kspo_faci",
-   "name": "한강공원광나루지구야구장(임시)",
-   "type": "기타시설",
-   "sp": "baseball",
-   "io": null,
-   "addr": "한강공원 광나루지구 야구장(임시)",
-   "ll": null,
-   "gu": null,
-   "tel": null,
-   "home": null,
-   "owner": "지자체",
-   "base": "20161231",
    "example": false
   },
   {
@@ -702,22 +686,6 @@
    "example": false
   },
   {
-   "id": "k_5a52b89ce7",
-   "src": "kspo_faci",
-   "name": "일자산제1체육관",
-   "type": "구기체육관",
-   "sp": "etc",
-   "io": null,
-   "addr": null,
-   "ll": null,
-   "gu": "강동구",
-   "tel": null,
-   "home": null,
-   "owner": "지자체",
-   "base": "20081025",
-   "example": false
-  },
-  {
    "id": "k_e902956bb8",
    "src": "kspo_faci",
    "name": "서대문청소년수련관체육관",
@@ -734,6 +702,22 @@
    "home": null,
    "owner": "지자체",
    "base": "20161231",
+   "example": false
+  },
+  {
+   "id": "k_5a52b89ce7",
+   "src": "kspo_faci",
+   "name": "일자산제1체육관",
+   "type": "구기체육관",
+   "sp": "etc",
+   "io": null,
+   "addr": null,
+   "ll": null,
+   "gu": "강동구",
+   "tel": null,
+   "home": null,
+   "owner": "지자체",
+   "base": "20081025",
    "example": false
   },
   {
@@ -870,6 +854,22 @@
    "example": false
   },
   {
+   "id": "k_2baa108255",
+   "src": "kspo_faci",
+   "name": "한강공원이촌축구교육장",
+   "type": "축구장",
+   "sp": "soccer",
+   "io": null,
+   "addr": "한강공원 이촌 축구교육장",
+   "ll": null,
+   "gu": "용산구",
+   "tel": null,
+   "home": null,
+   "owner": "지자체",
+   "base": "20161231",
+   "example": false
+  },
+  {
    "id": "k_d1d10cc070",
    "src": "kspo_faci",
    "name": "내곡동체육시설",
@@ -924,22 +924,6 @@
    "home": "http://www.gssi.or.kr/",
    "owner": "지자체",
    "base": "20000929",
-   "example": false
-  },
-  {
-   "id": "k_2baa108255",
-   "src": "kspo_faci",
-   "name": "한강공원이촌축구교육장",
-   "type": "축구장",
-   "sp": "soccer",
-   "io": null,
-   "addr": "한강공원 이촌 축구교육장",
-   "ll": null,
-   "gu": "용산구",
-   "tel": null,
-   "home": null,
-   "owner": "지자체",
-   "base": "20161231",
    "example": false
   },
   {
@@ -1146,6 +1130,22 @@
    "example": false
   },
   {
+   "id": "k_4e3db8ca52",
+   "src": "kspo_faci",
+   "name": "현저동테니스장",
+   "type": "테니스장",
+   "sp": "tennis",
+   "io": null,
+   "addr": null,
+   "ll": null,
+   "gu": "서대문구",
+   "tel": null,
+   "home": null,
+   "owner": "지자체",
+   "base": "20161231",
+   "example": false
+  },
+  {
    "id": "k_748784a837",
    "src": "kspo_faci",
    "name": "서울곰두리체육센터",
@@ -1178,22 +1178,6 @@
    "home": null,
    "owner": "지자체",
    "base": "20040302",
-   "example": false
-  },
-  {
-   "id": "k_4e3db8ca52",
-   "src": "kspo_faci",
-   "name": "현저동테니스장",
-   "type": "테니스장",
-   "sp": "tennis",
-   "io": null,
-   "addr": null,
-   "ll": null,
-   "gu": "서대문구",
-   "tel": null,
-   "home": null,
-   "owner": "지자체",
-   "base": "20161231",
    "example": false
   },
   {
@@ -1708,6 +1692,22 @@
    "example": false
   },
   {
+   "id": "k_042b2da5a3",
+   "src": "kspo_faci",
+   "name": "한강공원광나루지구야구장(임시)",
+   "type": "기타시설",
+   "sp": "baseball",
+   "io": null,
+   "addr": "한강공원 광나루지구 야구장(임시)",
+   "ll": null,
+   "gu": null,
+   "tel": null,
+   "home": null,
+   "owner": "지자체",
+   "base": "20161231",
+   "example": false
+  },
+  {
    "id": "k_121353546c",
    "src": "kspo_faci",
    "name": "양천구민체육센터",
@@ -2124,22 +2124,6 @@
    "home": null,
    "owner": "국민체육",
    "base": "19860531",
-   "example": false
-  },
-  {
-   "id": "k_8963eafae1",
-   "src": "kspo_faci",
-   "name": "손기정체육공원테니스장",
-   "type": "테니스장",
-   "sp": "tennis",
-   "io": "out",
-   "addr": null,
-   "ll": null,
-   "gu": "중구",
-   "tel": "02-2280-8455",
-   "home": null,
-   "owner": "지자체",
-   "base": "20161231",
    "example": false
   },
   {
@@ -2908,6 +2892,38 @@
    "example": false
   },
   {
+   "id": "k_1b36e1be2a",
+   "src": "kspo_faci",
+   "name": "동대문청소년수련관",
+   "type": "생활체육관",
+   "sp": "etc",
+   "io": "in",
+   "addr": null,
+   "ll": null,
+   "gu": "동대문구",
+   "tel": null,
+   "home": null,
+   "owner": null,
+   "base": "20161231",
+   "example": false
+  },
+  {
+   "id": "k_8963eafae1",
+   "src": "kspo_faci",
+   "name": "손기정체육공원테니스장",
+   "type": "테니스장",
+   "sp": "tennis",
+   "io": "out",
+   "addr": null,
+   "ll": null,
+   "gu": "중구",
+   "tel": "02-2280-8455",
+   "home": null,
+   "owner": "지자체",
+   "base": "20161231",
+   "example": false
+  },
+  {
    "id": "k_1594639d8c",
    "src": "kspo_faci",
    "name": "송파테니스장",
@@ -2943,22 +2959,6 @@
    "home": null,
    "owner": "지자체",
    "base": "20050714",
-   "example": false
-  },
-  {
-   "id": "k_1b36e1be2a",
-   "src": "kspo_faci",
-   "name": "동대문청소년수련관",
-   "type": "생활체육관",
-   "sp": "etc",
-   "io": "in",
-   "addr": null,
-   "ll": null,
-   "gu": "동대문구",
-   "tel": null,
-   "home": null,
-   "owner": null,
-   "base": "20161231",
    "example": false
   },
   {
@@ -10722,7 +10722,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10743,7 +10743,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10764,7 +10764,7 @@
    "closed": null,
    "fee": null,
    "courts": "5",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10785,7 +10785,7 @@
    "closed": null,
    "fee": null,
    "courts": "2",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10806,7 +10806,7 @@
    "closed": null,
    "fee": null,
    "courts": "2",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10827,7 +10827,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10848,7 +10848,7 @@
    "closed": null,
    "fee": null,
    "courts": "1",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10869,7 +10869,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10890,7 +10890,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10911,7 +10911,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10932,7 +10932,7 @@
    "closed": null,
    "fee": null,
    "courts": "1",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10953,7 +10953,7 @@
    "closed": null,
    "fee": null,
    "courts": "3",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10974,7 +10974,7 @@
    "closed": null,
    "fee": null,
    "courts": "2",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -10995,7 +10995,7 @@
    "closed": null,
    "fee": null,
    "courts": "3",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11013,7 +11013,7 @@
    "closed": null,
    "fee": null,
    "courts": "2",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11034,7 +11034,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11055,7 +11055,7 @@
    "closed": null,
    "fee": null,
    "courts": "2",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11076,7 +11076,7 @@
    "closed": null,
    "fee": null,
    "courts": "4",
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11097,7 +11097,7 @@
    "closed": null,
    "fee": "월51700",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11118,7 +11118,7 @@
    "closed": "공휴일,명절",
    "fee": "51700",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11139,7 +11139,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11160,7 +11160,7 @@
    "closed": null,
    "fee": "1시간55000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11181,7 +11181,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11202,7 +11202,7 @@
    "closed": null,
    "fee": "50000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11223,7 +11223,7 @@
    "closed": null,
    "fee": "월36000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11244,7 +11244,7 @@
    "closed": null,
    "fee": "무료",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11265,7 +11265,7 @@
    "closed": null,
    "fee": "45000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11286,7 +11286,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11307,7 +11307,7 @@
    "closed": null,
    "fee": "53000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11328,7 +11328,7 @@
    "closed": null,
    "fee": "배드민턴월38500",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11349,7 +11349,7 @@
    "closed": null,
    "fee": "월32000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11370,7 +11370,7 @@
    "closed": "4번째일요일",
    "fee": "월42000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11391,7 +11391,7 @@
    "closed": null,
    "fee": "일2000,주말3000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11412,7 +11412,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11433,7 +11433,7 @@
    "closed": null,
    "fee": "월44800(수영)",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11454,7 +11454,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11475,7 +11475,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11496,7 +11496,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11517,7 +11517,7 @@
    "closed": null,
    "fee": "월50000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11538,7 +11538,7 @@
    "closed": null,
    "fee": "2500",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11559,7 +11559,7 @@
    "closed": null,
    "fee": "가격상이",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11580,7 +11580,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11601,7 +11601,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11622,7 +11622,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11643,7 +11643,7 @@
    "closed": null,
    "fee": "문의",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11664,7 +11664,7 @@
    "closed": null,
    "fee": "2500~",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11685,7 +11685,7 @@
    "closed": null,
    "fee": "망원나들목체육관 월 이용권 성인 35,000원, 청소년 24,500원, 어린이 17,500원 / 일일입장권(평일) 성인 2,500원, 청소년 1,8000원, 어린이 1,300원 / (주말) 성인 3,000원, 청소년 2,100원, 어린이 1,500원",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11706,7 +11706,7 @@
    "closed": null,
    "fee": "성인134000,청소년91000,어린이77000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11727,7 +11727,7 @@
    "closed": null,
    "fee": "월40000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11748,7 +11748,7 @@
    "closed": null,
    "fee": "30000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11769,7 +11769,7 @@
    "closed": null,
    "fee": "수영51600",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11790,7 +11790,7 @@
    "closed": null,
    "fee": "월30000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11811,7 +11811,7 @@
    "closed": null,
    "fee": "1회 2,500원, 월권 44,000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11832,7 +11832,7 @@
    "closed": "일요일, 공휴일",
    "fee": "대관요금: 386100",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11853,7 +11853,7 @@
    "closed": null,
    "fee": "1회1일3,500원, 월권 62,000원",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11874,7 +11874,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11895,7 +11895,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11916,7 +11916,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11937,7 +11937,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11958,7 +11958,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -11979,7 +11979,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12000,7 +12000,7 @@
    "closed": null,
    "fee": "월30000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12021,7 +12021,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12042,7 +12042,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12063,7 +12063,7 @@
    "closed": null,
    "fee": "월40000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12084,7 +12084,7 @@
    "closed": null,
    "fee": "월70000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12105,7 +12105,7 @@
    "closed": null,
    "fee": "수영헬스월49500",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12126,7 +12126,7 @@
    "closed": null,
    "fee": "수영월49500",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12147,7 +12147,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12168,7 +12168,7 @@
    "closed": null,
    "fee": "46000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12189,7 +12189,7 @@
    "closed": null,
    "fee": "월40000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12210,7 +12210,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12231,7 +12231,7 @@
    "closed": null,
    "fee": "월4500",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12252,7 +12252,7 @@
    "closed": null,
    "fee": "1시간60000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12273,7 +12273,7 @@
    "closed": null,
    "fee": "서울특별시 강남구 청소년시설 설치 운영 조례에 근거한 요금 적용",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12294,7 +12294,7 @@
    "closed": null,
    "fee": "월43000",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12315,7 +12315,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12336,7 +12336,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12357,7 +12357,7 @@
    "closed": null,
    "fee": "프로그램 별 상이",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12378,7 +12378,7 @@
    "closed": null,
    "fee": "프로그램별 상이",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12396,7 +12396,7 @@
    "closed": null,
    "fee": "프로그램별 상이",
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   },
   {
@@ -12417,7 +12417,7 @@
    "closed": null,
    "fee": null,
    "courts": null,
-   "base": "2026-11-29",
+   "base": "2026-11-30",
    "example": false
   }
  ]

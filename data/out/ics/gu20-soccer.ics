@@ -17,83 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S251209131904970635-rcpt@dongne-court
-DTSTAMP:20261129T172324Z
-DTSTART;TZID=Asia/Seoul:20261116T100000
-DTEND;TZID=Asia/Seoul:20261116T103000
-SUMMARY:[접수 시작] 보라매공원 관리사무소. 12월 보라매공
- 원 인조잔디 축구장(토/일/공휴일 야간)
-DESCRIPTION:보라매공원 관리사무소. · 12월 보라매공원 인
- 조잔디 축구장(토/일/공휴일 야간)\n접수 11/16(월) 10:00 ~ 1
- 1/18(수) 23:00\n선정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S251209131904970635\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:보라매공원 관리사무소. · 서울특별시 동작구 여
- 의대방로20길 33 (신대방동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251209131904970635
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 보라매공원 관리사무소. 12월 보라
- 매공원 인조잔디 축구장(토/일/공휴일 야간)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251209133301887008-rcpt@dongne-court
-DTSTAMP:20261129T172324Z
-DTSTART;TZID=Asia/Seoul:20261116T100000
-DTEND;TZID=Asia/Seoul:20261116T103000
-SUMMARY:[접수 시작] 보라매공원 관리사무소. 12월 보라매공
- 원 인조잔디 축구장(토/일/공휴일 주간)
-DESCRIPTION:보라매공원 관리사무소. · 12월 보라매공원 인
- 조잔디 축구장(토/일/공휴일 주간)\n접수 11/16(월) 10:00 ~ 1
- 1/18(수) 23:00\n선정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S251209133301887008\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:보라매공원 관리사무소. · 서울특별시 동작구 여
- 의대방로20길 33 (신대방동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251209133301887008
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 보라매공원 관리사무소. 12월 보라
- 매공원 인조잔디 축구장(토/일/공휴일 주간)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251209100846015400-rcpt@dongne-court
-DTSTAMP:20261129T172324Z
-DTSTART;TZID=Asia/Seoul:20261116T100000
-DTEND;TZID=Asia/Seoul:20261116T103000
-SUMMARY:[접수 시작] 보라매공원 관리사무소. 12월 보라매공
- 원 인조잔디 축구장(평일야간)
-DESCRIPTION:보라매공원 관리사무소. · 12월 보라매공원 인
- 조잔디 축구장(평일야간)\n접수 11/16(월) 10:00 ~ 11/30(월) 23
- :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
- vation/selectReservView.do?rsv_svc_id=S251209100846015400\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:보라매공원 관리사무소. · 서울특별시 동작구 여
- 의대방로20길 33 (신대방동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251209100846015400
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 보라매공원 관리사무소. 12월 보라
- 매공원 인조잔디 축구장(평일야간)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261127141305287845-rcpt@dongne-court
-DTSTAMP:20261129T172324Z
+DTSTAMP:20261130T013120Z
 DTSTART;TZID=Asia/Seoul:20261128T090000
 DTEND;TZID=Asia/Seoul:20261128T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
@@ -118,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261127153140874523-rcpt@dongne-court
-DTSTAMP:20261129T172324Z
+DTSTAMP:20261130T013120Z
 DTSTART;TZID=Asia/Seoul:20261128T090000
 DTEND;TZID=Asia/Seoul:20261128T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
