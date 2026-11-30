@@ -77,7 +77,7 @@ Wrong location, closed court, missing hoop? Open an [issue](https://github.com/e
 
 ## License and sources
 
-- Code: [MIT](LICENSE)
+- Code: [MIT](LICENSE) · data and content terms: [DATA_LICENSE.md](DATA_LICENSE.md)
 - Hand-checked court data (`curated/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Data collected from public sources (`data/`, `raw_samples/`) stays under its providers' terms: Seoul Open Data Plaza (KOGL Type 1, attribution required) and data.go.kr (Korea Sports Promotion Foundation, Korea Meteorological Administration)
 - Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors · [Leaflet](https://leafletjs.com/)
