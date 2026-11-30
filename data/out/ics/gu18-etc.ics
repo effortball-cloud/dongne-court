@@ -16,4 +16,28 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S260629103708387263-rcpt@dongne-court
+DTSTAMP:20261130T215405Z
+DTSTART;TZID=Asia/Seoul:20261201T090000
+DTEND;TZID=Asia/Seoul:20261201T093000
+SUMMARY:[접수 시작] 한내 파크골프장 금천 한내 파크골프
+ 장
+DESCRIPTION:한내 파크골프장 · 금천 한내 파크골프장\n접수
+  12/1(화) 09:00 ~ 12/10(목) 23:59\n선정 방법: 선착순\n예약: htt
+ ps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260
+ 629103708387263\n동네코트 구독 캘린더예요. 접수 시각은 바
+ 뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한내 파크골프장 · 서울특별시 금천구 가산동 557-
+ 3\, 614-72
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S260629103708387263
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한내 파크골프장 금천 한내 파크골
+ 프장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
