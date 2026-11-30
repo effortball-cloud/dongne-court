@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T10:55",
+ "built": "2026-11-30T11:36",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -14,7 +14,7 @@
   "air": false
  },
  "src_time": {
-  "reservations": "2026-11-30T02:23",
+  "reservations": "2026-11-30T11:36",
   "facilities": "2026-11-30T10:31",
   "weather": "2026-11-30T08:00",
   "air": "2026-11-30T10:00"
@@ -58,23 +58,23 @@
   "info": "안내중"
  },
  "counts": {
-  "facilities": 674,
-  "services": 712,
-  "reservations_reported": 712,
+  "facilities": 673,
+  "services": 739,
+  "reservations_reported": 739,
   "by_sport": {
    "basketball": 57,
    "baseball": 24,
    "soccer": 124,
-   "tennis": 109,
+   "tennis": 108,
    "badminton": 89,
    "etc": 319
   },
   "match": {
-   "auto": 48,
+   "auto": 50,
    "confirmed": 0,
    "review": 15,
    "rejected": 0,
-   "alone": 509
+   "alone": 507
   },
   "review_rows": 18,
   "master_dups_merged": 89,
@@ -156,8 +156,8 @@
    "송파구": "gu24",
    "강동구": "gu25"
   },
-  "events": 194,
+  "events": 226,
   "files": 182,
-  "nonempty": 63
+  "nonempty": 64
  }
 }
