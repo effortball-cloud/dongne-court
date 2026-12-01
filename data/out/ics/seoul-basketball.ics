@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S250116161456124384-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261120T100000
 DTEND;TZID=Asia/Seoul:20261120T103000
 SUMMARY:[접수 시작] 서울교육문화센터 실내체육관 서울교
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-무학봉2-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(농구장)
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-대체육관(농구)-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 충무스포츠센터 농구장 [서울 중구] 충
@@ -90,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원3-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T000000
 DTEND;TZID=Asia/Seoul:20261123T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
@@ -114,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125142921179405-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125140706258491-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -159,6 +159,629 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 서대문구 다목적체육시설 서대문구
   다목적체육시설 [농구] 12월 평일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123142454901867-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 광나루한강공원 농구장1
+DESCRIPTION:광나루한강공원 · 농구장1\n접수 12/1(화) 14:00 ~ 1
+ 2/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.
+ kr/web/reservation/selectReservView.do?rsv_svc_id=S261123142454901867\n동
+ 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
+ 예약 사이트에서 확인하세요.
+LOCATION:광나루한강공원 · 서울 강동구 암사동 624-3
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123142454901867
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 광나루한강공원 농구장1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123143942644830-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 광나루한강공원 농구장2
+DESCRIPTION:광나루한강공원 · 농구장2\n접수 12/1(화) 14:00 ~ 1
+ 2/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.
+ kr/web/reservation/selectReservView.do?rsv_svc_id=S261123143942644830\n동
+ 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
+ 예약 사이트에서 확인하세요.
+LOCATION:광나루한강공원 · 서울 강동구 암사동 624-3
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123143942644830
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 광나루한강공원 농구장2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123153539053706-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬농구장(장애인) 농구장4(장애인농
+ 구장\, 영동대교 방향)-뚝섬한강공원
+DESCRIPTION:뚝섬농구장(장애인) · 농구장4(장애인농구장\, 
+ 영동대교 방향)-뚝섬한강공원\n접수 12/1(화) 14:00 ~ 12/31(
+ 금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261123153539053706\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:뚝섬농구장(장애인) · 서울특별시 광진구 자양동 
+ 427-15
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123153539053706
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬농구장(장애인) 농구장4(장애인
+ 농구장\, 영동대교 방향)-뚝섬한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123151211239529-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 농구장1(강변북로 방향)
+DESCRIPTION:뚝섬한강공원 · 농구장1(강변북로 방향)\n접수 1
+ 2/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https
+ ://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26112
+ 3151211239529\n동네코트 구독 캘린더예요. 접수 시각은 바
+ 뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123151211239529
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 농구장1(강변북로 방
+ 향)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123152503794209-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 농구장2(강변 방향)
+DESCRIPTION:뚝섬한강공원 · 농구장2(강변 방향)\n접수 12/1(
+ 화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123152
+ 503794209\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123152503794209
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 농구장2(강변 방향)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123152949349784-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 농구장3(장애인농구장\, 
+ 잠실대교 방향)
+DESCRIPTION:뚝섬한강공원 · 농구장3(장애인농구장\, 잠실대
+ 교 방향)\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S261123152949349784\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123152949349784
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 농구장3(장애인농구
+ 장\, 잠실대교 방향)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123170245409583-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 난지농구장 농구장-난지한강공원
+DESCRIPTION:난지농구장 · 농구장-난지한강공원\n접수 12/1(
+ 화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123170
+ 245409583\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:난지농구장 · 서울특별시 마포구 상암동 482-149
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123170245409583
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 난지농구장 농구장-난지한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123165426359118-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 망원한강공원 농구장1
+DESCRIPTION:망원한강공원 · 농구장1\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123165426359118\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123165426359118
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 망원한강공원 농구장1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123165722739777-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 망원한강공원 농구장2
+DESCRIPTION:망원한강공원 · 농구장2\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123165722739777\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123165722739777
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 망원한강공원 농구장2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123160113682760-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 반포 농구장(안내센터 앞) 농구장3(안
+ 내센터 앞)-반포한강공원
+DESCRIPTION:반포 농구장(안내센터 앞) · 농구장3(안내센터 
+ 앞)-반포한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정
+  방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261123160113682760\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:반포 농구장(안내센터 앞) · 서울특별시 서초구 
+ 신반포로11길 40(반포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123160113682760
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 반포 농구장(안내센터 앞) 농구장3(
+ 안내센터 앞)-반포한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123155210362406-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 반포한강공원 농구장1(상류)
+DESCRIPTION:반포한강공원 · 농구장1(상류)\n접수 12/1(화) 14:0
+ 0 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seou
+ l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123155210362406
+ \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:반포한강공원 · 서울 서초구 잠원동 122-1
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123155210362406
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 반포한강공원 농구장1(상류)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123155921663383-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 반포한강공원 농구장2(상류)
+DESCRIPTION:반포한강공원 · 농구장2(상류)\n접수 12/1(화) 14:0
+ 0 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seou
+ l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123155921663383
+ \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:반포한강공원 · 서울 서초구 잠원동 122-1
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123155921663383
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 반포한강공원 농구장2(상류)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123154011797133-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 잠원한강공원 농구장1
+DESCRIPTION:잠원한강공원 · 농구장1\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123154011797133\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:잠원한강공원 · 서울 강남구 압구정동 386
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123154011797133
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠원한강공원 농구장1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123154351820054-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 잠원한강공원 농구장2
+DESCRIPTION:잠원한강공원 · 농구장2\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123154351820054\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:잠원한강공원 · 서울 강남구 압구정동 386
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123154351820054
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠원한강공원 농구장2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123154650778515-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 잠원한강공원 농구장3
+DESCRIPTION:잠원한강공원 · 농구장3\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123154650778515\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:잠원한강공원 · 서울 강남구 압구정동 386
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123154650778515
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠원한강공원 농구장3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123154904805497-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 잠원한강공원 농구장4
+DESCRIPTION:잠원한강공원 · 농구장4\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123154904805497\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:잠원한강공원 · 서울 강남구 압구정동 386
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123154904805497
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠원한강공원 농구장4
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123160413946891-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구장(금호나들목) 농구장1(금호
+ 나들목)-이촌한강공원
+DESCRIPTION:이촌농구장(금호나들목) · 농구장1(금호나들목)
+ -이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123160413946891\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구장(금호나들목) · 서울특별시 성동구 금
+ 호로 15(금호동4가\, 서울숲푸르지오아파트)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123160413946891
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구장(금호나들목) 농구장1(금
+ 호나들목)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261111095345072774-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
+ 장3-광나루한강공원
+DESCRIPTION:광나루 농구장(올림픽대로 방향) · 농구장3-광
+ 나루한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261111095345072774\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:광나루 농구장(올림픽대로 방향) · 서울특별시 송
+ 파구 풍납동 45-3
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261111095345072774
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 광나루 농구장(올림픽대로 방향) 농
+ 구장3-광나루한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123131807785526-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
+ 장4-광나루한강공원
+DESCRIPTION:광나루 농구장(올림픽대로 방향) · 농구장4-광
+ 나루한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123131807785526\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:광나루 농구장(올림픽대로 방향) · 서울특별시 송
+ 파구 풍납동 45-3
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123131807785526
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 광나루 농구장(올림픽대로 방향) 농
+ 구장4-광나루한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123145832514004-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 잠실 농구장 농구장-잠실한강공원
+DESCRIPTION:잠실 농구장 · 농구장-잠실한강공원\n접수 12/1(
+ 화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123145
+ 832514004\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:잠실 농구장 · 서울특별시 송파구 잠실동 1-1
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123145832514004
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠실 농구장 농구장-잠실한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123163547835971-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장4(청소년
+ 광장)-이촌한강공원
+DESCRIPTION:이촌농구(청소년광장) · 농구장4(청소년광장)-
+ 이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123163547835971\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구(청소년광장) · 서울특별시 용산구 이촌
+ 동 360
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123163547835971
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구(청소년광장) 농구장4(청소
+ 년광장)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123164156975610-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장5(청소년
+ 광장)-이촌한강공원
+DESCRIPTION:이촌농구(청소년광장) · 농구장5(청소년광장)-
+ 이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123164156975610\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구(청소년광장) · 서울특별시 용산구 이촌
+ 동 360
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123164156975610
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구(청소년광장) 농구장5(청소
+ 년광장)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123164448326213-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장6(청소년
+ 광장)-이촌한강공원
+DESCRIPTION:이촌농구(청소년광장) · 농구장6(청소년광장)-
+ 이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123164448326213\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구(청소년광장) · 서울특별시 용산구 이촌
+ 동 360
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123164448326213
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구(청소년광장) 농구장6(청소
+ 년광장)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123164720302481-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장7(청소년
+ 광장)-이촌한강공원
+DESCRIPTION:이촌농구(청소년광장) · 농구장7(청소년광장)-
+ 이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123164720302481\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구(청소년광장) · 서울특별시 용산구 이촌
+ 동 360
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123164720302481
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구(청소년광장) 농구장7(청소
+ 년광장)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123164954574946-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장8(한강대
+ 교북단하류)-이촌한강공원
+DESCRIPTION:이촌농구(청소년광장) · 농구장8(한강대교북단
+ 하류)-이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261123164954574946\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:이촌농구(청소년광장) · 서울특별시 용산구 이촌
+ 동 360
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123164954574946
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구(청소년광장) 농구장8(한강
+ 대교북단하류)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123161704041079-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구장(인라인장옆) 농구장3(인라
+ 인장옆)-이촌한강공원
+DESCRIPTION:이촌농구장(인라인장옆) · 농구장3(인라인장옆)
+ -이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123161704041079\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구장(인라인장옆) · 서울특별시 용산구 이
+ 촌동 302-135
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123161704041079
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구장(인라인장옆) 농구장3(인
+ 라인장옆)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124131624780720-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌족구장1(한남) 족구장1-이촌한강공
+ 원(한남) 농구/족구 경기장(족구장 농구장 통합예약)
+DESCRIPTION:이촌족구장1(한남) · 족구장1-이촌한강공원(한
+ 남) 농구/족구 경기장(족구장 농구장 통합예약)\n접수 12/
+ 1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https:/
+ /yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611241
+ 31624780720\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:이촌족구장1(한남) · 서울특별시 용산구 한남동 78
+ 2-2
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124131624780720
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌족구장1(한남) 족구장1-이촌한
+ 강공원(한남) 농구/족구 경기장(족구장 농구장 통합예약
+ )
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

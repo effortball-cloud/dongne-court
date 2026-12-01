@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261114164421349454-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114163700927671-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114162553624879-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261114161226450488-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261123T100000
 DTEND;TZID=Asia/Seoul:20261123T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173044238768-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -142,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222172711865629-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -166,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222172448404643-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -190,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222171835404371-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -214,7 +214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173833856382-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -238,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173631647517-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -262,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173429449117-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -286,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173224142867-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261126T100000
 DTEND;TZID=Asia/Seoul:20261126T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -305,6 +305,106 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
  장(5:5) - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124144216027755-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 (야간)2027년 인조잔디 축
+ 구장1-뚝섬한강공원 (잠실대교 방향)
+DESCRIPTION:뚝섬한강공원 · (야간)2027년 인조잔디 축구장1-
+ 뚝섬한강공원 (잠실대교 방향)\n접수 12/1(화) 14:00 ~ 12/31(
+ 금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261124144216027755\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124144216027755
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 (야간)2027년 인조잔디
+  축구장1-뚝섬한강공원 (잠실대교 방향)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124144830860484-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 (야간)2027년 축구장2-뚝
+ 섬한강공원 (영동대교 방향)
+DESCRIPTION:뚝섬한강공원 · (야간)2027년 축구장2-뚝섬한강
+ 공원 (영동대교 방향)\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S261124144830860484\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124144830860484
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 (야간)2027년 축구장2-
+ 뚝섬한강공원 (영동대교 방향)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124143808895063-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 인조잔디 축구장1-뚝섬
+ 한강공원 (잠실대교 방향)
+DESCRIPTION:뚝섬한강공원 · 인조잔디 축구장1-뚝섬한강공
+ 원 (잠실대교 방향)\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261124143808895063\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124143808895063
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 인조잔디 축구장1-뚝
+ 섬한강공원 (잠실대교 방향)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124144601146720-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 뚝섬한강공원 축구장2-뚝섬한강공원 (
+ 영동대교 방향)
+DESCRIPTION:뚝섬한강공원 · 축구장2-뚝섬한강공원 (영동대
+ 교 방향)\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S261124144601146720\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
+ (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124144601146720
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬한강공원 축구장2-뚝섬한강공
+ 원 (영동대교 방향)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

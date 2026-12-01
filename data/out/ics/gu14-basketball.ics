@@ -16,4 +16,67 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261123170245409583-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 난지농구장 농구장-난지한강공원
+DESCRIPTION:난지농구장 · 농구장-난지한강공원\n접수 12/1(
+ 화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123170
+ 245409583\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:난지농구장 · 서울특별시 마포구 상암동 482-149
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123170245409583
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 난지농구장 농구장-난지한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123165426359118-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 망원한강공원 농구장1
+DESCRIPTION:망원한강공원 · 농구장1\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123165426359118\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123165426359118
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 망원한강공원 농구장1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123165722739777-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 망원한강공원 농구장2
+DESCRIPTION:망원한강공원 · 농구장2\n접수 12/1(화) 14:00 ~ 12/3
+ 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
+ web/reservation/selectReservView.do?rsv_svc_id=S261123165722739777\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123165722739777
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 망원한강공원 농구장2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

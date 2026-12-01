@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S250116161456124384-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261120T100000
 DTEND;TZID=Asia/Seoul:20261120T103000
 SUMMARY:[접수 시작] 서울교육문화센터 실내체육관 서울교
@@ -38,6 +38,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 서울교육문화센터 실내체육관 서울
  교육문화센터 실내체육관(농구장)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123160413946891-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구장(금호나들목) 농구장1(금호
+ 나들목)-이촌한강공원
+DESCRIPTION:이촌농구장(금호나들목) · 농구장1(금호나들목)
+ -이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123160413946891\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구장(금호나들목) · 서울특별시 성동구 금
+ 호로 15(금호동4가\, 서울숲푸르지오아파트)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123160413946891
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구장(금호나들목) 농구장1(금
+ 호나들목)-이촌한강공원
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

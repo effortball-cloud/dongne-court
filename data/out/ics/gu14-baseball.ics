@@ -16,4 +16,25 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261123172108340050-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 망원한강공원 망원 어린이야구장
+DESCRIPTION:망원한강공원 · 망원 어린이야구장\n접수 12/1(
+ 화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123172
+ 108340050\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123172108340050
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 망원한강공원 망원 어린이야구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

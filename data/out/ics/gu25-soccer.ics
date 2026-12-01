@@ -16,4 +16,46 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261124150513894855-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 광나루한강공원 축구장2
+DESCRIPTION:광나루한강공원 · 축구장2\n접수 12/1(화) 14:00 ~ 1
+ 2/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.
+ kr/web/reservation/selectReservView.do?rsv_svc_id=S261124150513894855\n동
+ 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
+ 예약 사이트에서 확인하세요.
+LOCATION:광나루한강공원 · 서울 강동구 암사동 624-3
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124150513894855
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 광나루한강공원 축구장2
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124150815544303-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 광나루한강공원 축구장3
+DESCRIPTION:광나루한강공원 · 축구장3\n접수 12/1(화) 14:00 ~ 1
+ 2/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.
+ kr/web/reservation/selectReservView.do?rsv_svc_id=S261124150815544303\n동
+ 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
+ 예약 사이트에서 확인하세요.
+LOCATION:광나루한강공원 · 서울 송파구 풍납동 49-2
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124150815544303
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 광나루한강공원 축구장3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

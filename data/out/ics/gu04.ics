@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261116094833513730-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261118T090000
 DTEND;TZID=Asia/Seoul:20261118T093000
 SUMMARY:[접수 시작] 서울숲 다목적구장-토\,일\,공휴일 미
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250116161456124384-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261120T100000
 DTEND;TZID=Asia/Seoul:20261120T103000
 SUMMARY:[접수 시작] 서울교육문화센터 실내체육관 서울교
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124140634656776-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124135858436663-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
@@ -117,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124134523125474-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
@@ -142,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124131506641572-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 도 중랑물재생센터 배
@@ -167,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124105605262945-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 족구
@@ -191,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110552322235-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 족구
@@ -215,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124095421990099-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 축구
@@ -239,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124111643503213-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261125T000100
 DTEND;TZID=Asia/Seoul:20261125T003100
 SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 풋살
@@ -263,7 +263,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261126090723406360-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261127T000100
 DTEND;TZID=Asia/Seoul:20261127T003100
 SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 테니
@@ -287,7 +287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261126091620720442-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261127T000100
 DTEND;TZID=Asia/Seoul:20261127T003100
 SUMMARY:[접수 시작] 중랑물재생센터 중랑물재생센터 테니
@@ -311,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261026154937032676-rcpt@dongne-court
-DTSTAMP:20261201T092447Z
+DTSTAMP:20261201T095139Z
 DTSTART;TZID=Asia/Seoul:20261201T090100
 DTEND;TZID=Asia/Seoul:20261201T093100
 SUMMARY:[접수 시작] 서울숲 서울숲 테니스장 주말 2027년
@@ -327,6 +327,156 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 서울숲 서울숲 테니스장 주말 2027년
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261123160413946891-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261201T140000
+DTEND;TZID=Asia/Seoul:20261201T143000
+SUMMARY:[접수 시작] 이촌농구장(금호나들목) 농구장1(금호
+ 나들목)-이촌한강공원
+DESCRIPTION:이촌농구장(금호나들목) · 농구장1(금호나들목)
+ -이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261123160413946891\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:이촌농구장(금호나들목) · 서울특별시 성동구 금
+ 호로 15(금호동4가\, 서울숲푸르지오아파트)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261123160413946891
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 이촌농구장(금호나들목) 농구장1(금
+ 호나들목)-이촌한강공원
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124101837465004-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261202T090000
+DTEND;TZID=Asia/Seoul:20261202T093000
+SUMMARY:[접수 시작] 응봉공원 다목적구장-2027년 응봉공원(
+ 대현산배수지)
+DESCRIPTION:응봉공원 · 다목적구장-2027년 응봉공원(대현산
+ 배수지)\n접수 12/2(수) 09:00 ~ 12/31(금) 17:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S261124101837465004\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:응봉공원 · 서울특별시 성동구 금호로 166-1 (금호
+ 동1가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124101837465004
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 응봉공원 다목적구장-2027년 응봉공
+ 원(대현산배수지)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124145841140299-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261202T090000
+DTEND;TZID=Asia/Seoul:20261202T093000
+SUMMARY:[접수 시작] 응봉공원 테니스장1(토/일/공휴일)-2027
+ 년 응봉공원(대현산배수지)
+DESCRIPTION:응봉공원 · 테니스장1(토/일/공휴일)-2027년 응봉
+ 공원(대현산배수지)\n접수 12/2(수) 09:00 ~ 12/31(금) 17:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261124145841140299\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:응봉공원 · 서울특별시 성동구 금호로 166-1 (금호
+ 동1가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124145841140299
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 응봉공원 테니스장1(토/일/공휴일)-2
+ 027년 응봉공원(대현산배수지)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124142815528984-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261202T090000
+DTEND;TZID=Asia/Seoul:20261202T093000
+SUMMARY:[접수 시작] 응봉공원 테니스장1(평일)-2027년 응봉
+ 공원(대현산배수지)
+DESCRIPTION:응봉공원 · 테니스장1(평일)-2027년 응봉공원(대
+ 현산배수지)\n접수 12/2(수) 09:00 ~ 12/31(금) 17:00\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261124142815528984\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:응봉공원 · 서울특별시 성동구 금호로 166-1 (금호
+ 동1가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124142815528984
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 응봉공원 테니스장1(평일)-2027년 응
+ 봉공원(대현산배수지)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124151019781665-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261202T090000
+DTEND;TZID=Asia/Seoul:20261202T093000
+SUMMARY:[접수 시작] 응봉공원 테니스장2(토/일/공휴일)-2027
+ 년 응봉공원(대현산배수지)
+DESCRIPTION:응봉공원 · 테니스장2(토/일/공휴일)-2027년 응봉
+ 공원(대현산배수지)\n접수 12/2(수) 09:00 ~ 12/31(금) 17:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261124151019781665\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:응봉공원 · 서울특별시 성동구 금호로 166-1 (금호
+ 동1가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124151019781665
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 응봉공원 테니스장2(토/일/공휴일)-2
+ 027년 응봉공원(대현산배수지)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261124144219321782-rcpt@dongne-court
+DTSTAMP:20261201T095139Z
+DTSTART;TZID=Asia/Seoul:20261202T090000
+DTEND;TZID=Asia/Seoul:20261202T093000
+SUMMARY:[접수 시작] 응봉공원 테니스장2(평일)-2027년 응봉
+ 공원(대현산배수지)
+DESCRIPTION:응봉공원 · 테니스장2(평일)-2027년 응봉공원(대
+ 현산배수지)\n접수 12/2(수) 09:00 ~ 12/31(금) 17:00\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261124144219321782\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:응봉공원 · 서울특별시 성동구 금호로 166-1 (금호
+ 동1가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261124144219321782
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 응봉공원 테니스장2(평일)-2027년 응
+ 봉공원(대현산배수지)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
