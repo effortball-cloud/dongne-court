@@ -18,17 +18,17 @@
  "weather": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-01T05:42",
-  "last_ok": "2026-12-01T05:42",
+  "tried": "2026-12-01T18:24",
+  "last_ok": "2026-12-01T18:24",
   "note": "",
   "count": 33
  },
  "air": {
-  "ok": true,
+  "ok": false,
   "mode": "online",
-  "tried": "2026-12-01T05:42",
+  "tried": "2026-12-01T18:24",
   "last_ok": "2026-12-01T05:42",
-  "note": "",
+  "note": "JSON이 아닌 응답: http://openapi.seoul.go.kr:8088/***/json/RealtimeCityAir/1/25/ → ",
   "count": 25
  }
 }
