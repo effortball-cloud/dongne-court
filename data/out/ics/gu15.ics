@@ -17,58 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S230428115408736358-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
-DTSTART;TZID=Asia/Seoul:20261121T000000
-DTEND;TZID=Asia/Seoul:20261121T003000
-SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
- 울에너지공사 목동 테니스장 1면 (공휴일) 08:00~18:00
-DESCRIPTION:서울에너지공사 목동 테니스장 1면 · 서울에너
- 지공사 목동 테니스장 1면 (공휴일) 08:00~18:00\n접수 11/21(
- 토) 00:00 ~ 12/6(일) 16:00\n선정 방법: 선착순\n예약: https://ye
- yak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2304281154
- 08736358\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수
-  있으니 예약 사이트에서 확인하세요.
-LOCATION:서울에너지공사 목동 테니스장 1면 · 서울특별시 
- 양천구 목동서로 20(목동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S230428115408736358
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 서울에너지공사 목동 테니스장 1면 
- 서울에너지공사 목동 테니스장 1면 (공휴일) 08:00~18:00
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S230425174848455942-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
-DTSTART;TZID=Asia/Seoul:20261121T000000
-DTEND;TZID=Asia/Seoul:20261121T003000
-SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
- 울에너지공사 목동 테니스장 2면 (공휴일) 08:00~18:00
-DESCRIPTION:서울에너지공사 목동 테니스장 2면 · 서울에너
- 지공사 목동 테니스장 2면 (공휴일) 08:00~18:00\n접수 11/21(
- 토) 00:00 ~ 12/6(일) 16:00\n선정 방법: 선착순\n예약: https://ye
- yak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2304251748
- 48455942\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수
-  있으니 예약 사이트에서 확인하세요.
-LOCATION:서울에너지공사 목동 테니스장 2면 · 서울특별시 
- 양천구 목동서로 20(목동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S230425174848455942
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 서울에너지공사 목동 테니스장 2면 
- 서울에너지공사 목동 테니스장 2면 (공휴일) 08:00~18:00
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261125111452008909-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
+DTSTAMP:20261202T062848Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
@@ -95,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125103725307614-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
+DTSTAMP:20261202T062848Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
@@ -121,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125110750745412-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
+DTSTAMP:20261202T062848Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
@@ -142,6 +92,56 @@ ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 서서울호수공원 1월 서서울호수공
  원 풋살장 대여 (평일주간 08시 이후) 12월 4일 오후2시 접
  수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S230428115408736358-rcpt@dongne-court
+DTSTAMP:20261202T062848Z
+DTSTART;TZID=Asia/Seoul:20261205T000000
+DTEND;TZID=Asia/Seoul:20261205T003000
+SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
+ 울에너지공사 목동 테니스장 1면 (공휴일) 08:00~18:00
+DESCRIPTION:서울에너지공사 목동 테니스장 1면 · 서울에너
+ 지공사 목동 테니스장 1면 (공휴일) 08:00~18:00\n접수 12/5(
+ 토) 00:00 ~ 12/20(일) 16:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230428115
+ 408736358\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울에너지공사 목동 테니스장 1면 · 서울특별시 
+ 양천구 목동서로 20(목동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S230428115408736358
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울에너지공사 목동 테니스장 1면 
+ 서울에너지공사 목동 테니스장 1면 (공휴일) 08:00~18:00
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S230425174848455942-rcpt@dongne-court
+DTSTAMP:20261202T062848Z
+DTSTART;TZID=Asia/Seoul:20261205T000000
+DTEND;TZID=Asia/Seoul:20261205T003000
+SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
+ 울에너지공사 목동 테니스장 2면 (공휴일) 08:00~18:00
+DESCRIPTION:서울에너지공사 목동 테니스장 2면 · 서울에너
+ 지공사 목동 테니스장 2면 (공휴일) 08:00~18:00\n접수 12/5(
+ 토) 00:00 ~ 12/20(일) 16:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230425174
+ 848455942\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울에너지공사 목동 테니스장 2면 · 서울특별시 
+ 양천구 목동서로 20(목동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S230425174848455942
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울에너지공사 목동 테니스장 2면 
+ 서울에너지공사 목동 테니스장 2면 (공휴일) 08:00~18:00
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -18,17 +18,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S230428115408736358-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
-DTSTART;TZID=Asia/Seoul:20261121T000000
-DTEND;TZID=Asia/Seoul:20261121T003000
+DTSTAMP:20261202T062848Z
+DTSTART;TZID=Asia/Seoul:20261205T000000
+DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
  울에너지공사 목동 테니스장 1면 (공휴일) 08:00~18:00
 DESCRIPTION:서울에너지공사 목동 테니스장 1면 · 서울에너
- 지공사 목동 테니스장 1면 (공휴일) 08:00~18:00\n접수 11/21(
- 토) 00:00 ~ 12/6(일) 16:00\n선정 방법: 선착순\n예약: https://ye
- yak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2304281154
- 08736358\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수
-  있으니 예약 사이트에서 확인하세요.
+ 지공사 목동 테니스장 1면 (공휴일) 08:00~18:00\n접수 12/5(
+ 토) 00:00 ~ 12/20(일) 16:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230428115
+ 408736358\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
 LOCATION:서울에너지공사 목동 테니스장 1면 · 서울특별시 
  양천구 목동서로 20(목동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
@@ -43,17 +43,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230425174848455942-rcpt@dongne-court
-DTSTAMP:20261202T051559Z
-DTSTART;TZID=Asia/Seoul:20261121T000000
-DTEND;TZID=Asia/Seoul:20261121T003000
+DTSTAMP:20261202T062848Z
+DTSTART;TZID=Asia/Seoul:20261205T000000
+DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
  울에너지공사 목동 테니스장 2면 (공휴일) 08:00~18:00
 DESCRIPTION:서울에너지공사 목동 테니스장 2면 · 서울에너
- 지공사 목동 테니스장 2면 (공휴일) 08:00~18:00\n접수 11/21(
- 토) 00:00 ~ 12/6(일) 16:00\n선정 방법: 선착순\n예약: https://ye
- yak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2304251748
- 48455942\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수
-  있으니 예약 사이트에서 확인하세요.
+ 지공사 목동 테니스장 2면 (공휴일) 08:00~18:00\n접수 12/5(
+ 토) 00:00 ~ 12/20(일) 16:00\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230425174
+ 848455942\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
 LOCATION:서울에너지공사 목동 테니스장 2면 · 서울특별시 
  양천구 목동서로 20(목동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
