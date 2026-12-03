@@ -18,16 +18,16 @@
  "weather": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-03T18:42",
-  "last_ok": "2026-12-03T18:42",
+  "tried": "2026-12-04T05:32",
+  "last_ok": "2026-12-04T05:32",
   "note": "",
   "count": 33
  },
  "air": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-03T18:42",
-  "last_ok": "2026-12-03T18:42",
+  "tried": "2026-12-04T05:32",
+  "last_ok": "2026-12-04T05:32",
   "note": "",
   "count": 25
  }
