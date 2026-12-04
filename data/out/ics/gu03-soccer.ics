@@ -17,35 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261119112731335665-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
-DTSTART;TZID=Asia/Seoul:20261120T100000
-DTEND;TZID=Asia/Seoul:20261120T103000
-SUMMARY:[접수 시작] 효창운동장(축구장\,육상트랙) 효창\,
- 효창운동장\,축구경기장\,일반대관\,행사대관\,촬영대관
- \,연습경기\,축구훈련
-DESCRIPTION:효창운동장(축구장\,육상트랙) · 효창\,효창운
- 동장\,축구경기장\,일반대관\,행사대관\,촬영대관\,연습
- 경기\,축구훈련\n접수 11/20(금) 10:00 ~ 12/28(월) 14:00\n선정 
- 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
- tReservView.do?rsv_svc_id=S261119112731335665\n동네코트 구독 캘린
- 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
- 확인하세요.
-LOCATION:효창운동장(축구장\,육상트랙) · 효창동3번지
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261119112731335665
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 효창운동장(축구장\,육상트랙) 효창
- \,효창운동장\,축구경기장\,일반대관\,행사대관\,촬영대
- 관\,연습경기\,축구훈련
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261124142012948664-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌 풋살장(한남역방향) 풋살경기장(
@@ -70,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145259188228-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌한강공원 축구장-이촌한강공원 (
@@ -93,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124142444587697-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌한강공원 풋살경기장(옥수역하부)

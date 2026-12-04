@@ -17,86 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261118161837065055-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
-DTSTART;TZID=Asia/Seoul:20261120T100000
-DTEND;TZID=Asia/Seoul:20261120T103000
-SUMMARY:[접수 시작] 오금공원 12월 오금공원 다목적경기장 
- 정구장 예약(송파구민 우선 예약 서비스)
-DESCRIPTION:오금공원 · 12월 오금공원 다목적경기장 정구장
-  예약(송파구민 우선 예약 서비스)\n접수 11/20(금) 10:00 ~ 1
- 2/31(목) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.
- kr/web/reservation/selectReservView.do?rsv_svc_id=S261118161837065055\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:오금공원 · 서울특별시 송파구 오금로 363 (오금동
- )
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261118161837065055
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 오금공원 12월 오금공원 다목적경기
- 장 정구장 예약(송파구민 우선 예약 서비스)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261118163400897363-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
-DTSTART;TZID=Asia/Seoul:20261120T100000
-DTEND;TZID=Asia/Seoul:20261120T103000
-SUMMARY:[접수 시작] 오금공원 12월 오금공원 다목적경기장 
- 풋살장 예약(평일10:00~16:00)(송파구민 우선 예약 서비스)
-DESCRIPTION:오금공원 · 12월 오금공원 다목적경기장 풋살장
-  예약(평일10:00~16:00)(송파구민 우선 예약 서비스)\n접수 1
- 1/20(금) 10:00 ~ 12/31(목) 23:55\n선정 방법: 선착순\n예약: http
- s://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611
- 18163400897363\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:오금공원 · 서울특별시 송파구 오금로 363 (오금동
- )
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261118163400897363
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 오금공원 12월 오금공원 다목적경기
- 장 풋살장 예약(평일10:00~16:00)(송파구민 우선 예약 서비
- 스)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261118164717545214-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
-DTSTART;TZID=Asia/Seoul:20261120T100000
-DTEND;TZID=Asia/Seoul:20261120T103000
-SUMMARY:[접수 시작] 오금공원 12월 오금공원 다목적경기장 
- 풋살장 예약(평일16:00~20:00)(주말)(송파구민 우선 예약 서
- 비스)
-DESCRIPTION:오금공원 · 12월 오금공원 다목적경기장 풋살장
-  예약(평일16:00~20:00)(주말)(송파구민 우선 예약 서비스)\n
- 접수 11/20(금) 10:00 ~ 12/31(목) 23:55\n선정 방법: 선착순\n예
- 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
- _id=S261118164717545214\n동네코트 구독 캘린더예요. 접수 시
- 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:오금공원 · 서울특별시 송파구 오금로 363 (오금동
- )
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261118164717545214
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 오금공원 12월 오금공원 다목적경기
- 장 풋살장 예약(평일16:00~20:00)(주말)(송파구민 우선 예약
-  서비스)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261111095345072774-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
@@ -121,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123131807785526-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
@@ -146,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123145832514004-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠실 농구장 농구장-잠실한강공원
@@ -167,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211135036404614-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -192,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211141846313201-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -217,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211140953971656-rcpt@dongne-court
-DTSTAMP:20261203T205924Z
+DTSTAMP:20261204T103806Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토

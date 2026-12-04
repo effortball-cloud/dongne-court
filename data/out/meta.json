@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T05:59",
+ "built": "2026-12-04T19:38",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -14,7 +14,7 @@
   "air": false
  },
  "src_time": {
-  "reservations": "2026-12-04T05:59",
+  "reservations": "2026-12-04T19:38",
   "facilities": "2026-11-30T10:31",
   "weather": "2026-12-04T05:00",
   "air": "2026-12-04T04:00"
@@ -156,8 +156,8 @@
    "송파구": "gu24",
    "강동구": "gu25"
   },
-  "events": 366,
+  "events": 358,
   "files": 182,
-  "nonempty": 85
+  "nonempty": 82
  }
 }
