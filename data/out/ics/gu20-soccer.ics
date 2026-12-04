@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261127141305287845-rcpt@dongne-court
-DTSTAMP:20261204T163424Z
+DTSTAMP:20261204T173833Z
 DTSTART;TZID=Asia/Seoul:20261128T090000
 DTEND;TZID=Asia/Seoul:20261128T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261127153140874523-rcpt@dongne-court
-DTSTAMP:20261204T163424Z
+DTSTAMP:20261204T173833Z
 DTSTART;TZID=Asia/Seoul:20261128T090000
 DTEND;TZID=Asia/Seoul:20261128T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (26.12월
@@ -63,6 +63,56 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 노들나루공원(노들배수지공원) (26.1
  2월)동작구 노들나루공원 풋살장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261204160434717202-rcpt@dongne-court
+DTSTAMP:20261204T173833Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T093000
+SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-동작구)(
+ 추첨)27.1~2월 노량진 축구장
+DESCRIPTION:노량진 축구장\, 야구장 · (주말-동작구)(추첨)27
+ .1~2월 노량진 축구장\n접수 12/8(화) 09:00 ~ 12/8(화) 23:59\n선
+ 정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261204160434717202\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
+ 들로 688
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261204160434717202
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (주말-동작
+ 구)(추첨)27.1~2월 노량진 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261204155102519893-rcpt@dongne-court
+DTSTAMP:20261204T173833Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T093000
+SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-동작구)(
+ 추첨)27.1~2월 노량진 축구장
+DESCRIPTION:노량진 축구장\, 야구장 · (평일-동작구)(추첨)27
+ .1~2월 노량진 축구장\n접수 12/8(화) 09:00 ~ 12/8(화) 23:59\n선
+ 정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261204155102519893\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
+ 들로 688
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261204155102519893
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (평일-동작
+ 구)(추첨)27.1~2월 노량진 축구장
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
