@@ -2,10 +2,10 @@
  "reservations": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-05T11:51",
-  "last_ok": "2026-12-05T11:51",
+  "tried": "2026-12-06T02:40",
+  "last_ok": "2026-12-06T02:40",
   "note": "",
-  "count": 698
+  "count": 695
  },
  "facilities": {
   "ok": true,

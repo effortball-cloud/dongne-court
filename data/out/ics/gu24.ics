@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261111095345072774-rcpt@dongne-court
-DTSTAMP:20261205T164402Z
+DTSTAMP:20261205T174029Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123131807785526-rcpt@dongne-court
-DTSTAMP:20261205T164402Z
+DTSTAMP:20261205T174029Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123145832514004-rcpt@dongne-court
-DTSTAMP:20261205T164402Z
+DTSTAMP:20261205T174029Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠실 농구장 농구장-잠실한강공원
@@ -89,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211135036404614-rcpt@dongne-court
-DTSTAMP:20261205T164402Z
+DTSTAMP:20261205T174029Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -114,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211141846313201-rcpt@dongne-court
-DTSTAMP:20261205T164402Z
+DTSTAMP:20261205T174029Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -139,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211140953971656-rcpt@dongne-court
-DTSTAMP:20261205T164402Z
+DTSTAMP:20261205T174029Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -159,6 +159,81 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 잠실종합운동장 잠실제3풋살경기장
  -토/일/공휴일(주간사용)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S250211142516076364-rcpt@dongne-court
+DTSTAMP:20261205T174029Z
+DTSTART;TZID=Asia/Seoul:20261215T100000
+DTEND;TZID=Asia/Seoul:20261215T103000
+SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-평
+ 일(야간사용)
+DESCRIPTION:잠실종합운동장 · 잠실제3풋살경기장-평일(야
+ 간사용)\n접수 12/15(화) 10:00 ~ 1/14(목) 23:50\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S250211142516076364\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:잠실종합운동장 · 서울특별시 송파구 올림픽로 25
+ (잠실동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S250211142516076364
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠실종합운동장 잠실제3풋살경기장
+ -평일(야간사용)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S250211145700584544-rcpt@dongne-court
+DTSTAMP:20261205T174029Z
+DTSTART;TZID=Asia/Seoul:20261215T100000
+DTEND;TZID=Asia/Seoul:20261215T103000
+SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-평
+ 일(조기사용)
+DESCRIPTION:잠실종합운동장 · 잠실제3풋살경기장-평일(조
+ 기사용)\n접수 12/15(화) 10:00 ~ 1/14(목) 23:50\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S250211145700584544\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:잠실종합운동장 · 서울특별시 송파구 올림픽로 25
+ (잠실동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S250211145700584544
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠실종합운동장 잠실제3풋살경기장
+ -평일(조기사용)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S250211143413155816-rcpt@dongne-court
+DTSTAMP:20261205T174029Z
+DTSTART;TZID=Asia/Seoul:20261215T100000
+DTEND;TZID=Asia/Seoul:20261215T103000
+SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-평
+ 일(주간사용)
+DESCRIPTION:잠실종합운동장 · 잠실제3풋살경기장-평일(주
+ 간사용)\n접수 12/15(화) 10:00 ~ 1/14(목) 23:50\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S250211143413155816\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:잠실종합운동장 · 서울특별시 송파구 올림픽로 25
+ (잠실동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S250211143413155816
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 잠실종합운동장 잠실제3풋살경기장
+ -평일(주간사용)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
