@@ -17,509 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:XML-무학봉2-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(농구장)
-DESCRIPTION:무학봉체육관 · 무학봉체육관(농구장)\n접수 11/
- 23(월) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/
- 314?action=list&facilities_type=C&base_date=20261101&center=JUNGGU03&type=
- &part=02&place=7\n동네코트 구독 캘린더예요. 접수 시각은 
- 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:무학봉체육관 · 서울특별시 중구 난계로6길 8 (신
- 당동)
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU03&type=&part=02&place=7
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 무학봉체육관 무학봉체육관(농구장
- )
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-무학봉3-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(배구장)
-DESCRIPTION:무학봉체육관 · 무학봉체육관(배구장)\n접수 11/
- 23(월) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/
- 314?action=list&facilities_type=C&base_date=20261101&center=JUNGGU03&type=
- &part=02&place=7\n동네코트 구독 캘린더예요. 접수 시각은 
- 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:무학봉체육관 · 서울특별시 중구 난계로6길 8 (신
- 당동)
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU03&type=&part=02&place=7
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 무학봉체육관 무학봉체육관(배구장
- )
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-무학봉4-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(배드민턴
- 장)
-DESCRIPTION:무학봉체육관 · 무학봉체육관(배드민턴장)\n접
- 수 11/23(월) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.k
- r/fmcs/314?action=list&facilities_type=C&base_date=20261101&center=JUNGGU0
- 3&type=&part=02&place=7\n동네코트 구독 캘린더예요. 접수 시
- 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:무학봉체육관 · 서울특별시 중구 난계로6길 8 (신
- 당동)
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU03&type=&part=02&place=7
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 무학봉체육관 무학봉체육관(배드민
- 턴장)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-무학봉체육관-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 무학봉체육관 다목적체육관 다목적체
- 육관
-DESCRIPTION:무학봉체육관 다목적체육관 · 다목적체육관\n
- 접수 11/23(월) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.o
- r.kr/fmcs/314?action=list&facilities_type=C&base_date=20261101&center=JUNG
- GU03&type=&part=02&place=7\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:무학봉체육관 다목적체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU03&type=&part=02&place=7
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 무학봉체육관 다목적체육관 다목적
- 체육관
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-대체육관(농구)-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 농구장 [서울 중구] 충
- 무스포츠센터 대체육관(농구)
-DESCRIPTION:충무스포츠센터 농구장 · [서울 중구] 충무스포
- 츠센터 대체육관(농구)\n접수 11/23(월) 00:00 ~ 12/31(목) 00:00
- \n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=
- C&base_date=20261101&center=JUNGGU01&type=&part=08&place=4\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:충무스포츠센터 농구장
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=08&place=4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 농구장 [서울 중구]
-  충무스포츠센터 대체육관(농구)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-다목적체육관2-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 다목적체육관1 [서울 
- 중구] 충무센터 다목적체육관2(필라테스실 등)
-DESCRIPTION:충무스포츠센터 다목적체육관1 · [서울 중구] 
- 충무센터 다목적체육관2(필라테스실 등)\n접수 11/23(월) 0
- 0:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?actio
- n=list&facilities_type=C&base_date=20261101&center=JUNGGU01&type=&part=10&
- place=7\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 
- 있으니 예약 사이트에서 확인하세요.
-LOCATION:충무스포츠센터 다목적체육관1
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=10&place=7
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 다목적체육관1 [서
- 울 중구] 충무센터 다목적체육관2(필라테스실 등)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-다목적체육관1-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 다목적체육관1 [서울 
- 중구] 충무스포츠센터 다목적체육관1(요가실 등)
-DESCRIPTION:충무스포츠센터 다목적체육관1 · [서울 중구] 
- 충무스포츠센터 다목적체육관1(요가실 등)\n접수 11/23(월
- ) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?ac
- tion=list&facilities_type=C&base_date=20261101&center=JUNGGU01&type=&part=
- 10&place=3\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
- 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:충무스포츠센터 다목적체육관1
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=10&place=3
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 다목적체육관1 [서
- 울 중구] 충무스포츠센터 다목적체육관1(요가실 등)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-다목적체육관3-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 다목적체육관1 [서울 
- 중구] 충무스포츠센터 다목적체육관3(댄스 등)
-DESCRIPTION:충무스포츠센터 다목적체육관1 · [서울 중구] 
- 충무스포츠센터 다목적체육관3(댄스 등)\n접수 11/23(월) 0
- 0:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?actio
- n=list&facilities_type=C&base_date=20261101&center=JUNGGU01&type=&part=10&
- place=8\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 
- 있으니 예약 사이트에서 확인하세요.
-LOCATION:충무스포츠센터 다목적체육관1
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=10&place=8
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 다목적체육관1 [서
- 울 중구] 충무스포츠센터 다목적체육관3(댄스 등)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-대체육관-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 대체육관 [서울 중구] 
- 충무스포츠센터 대체육관
-DESCRIPTION:충무스포츠센터 대체육관 · [서울 중구] 충무스
- 포츠센터 대체육관\n접수 11/23(월) 00:00 ~ 12/31(목) 00:00\n예
- 약: https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&bas
- e_date=20261101&center=JUNGGU01&type=&part=08&place=4\n동네코트 구독
-  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
- 에서 확인하세요.
-LOCATION:충무스포츠센터 대체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=08&place=4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 대체육관 [서울 중
- 구] 충무스포츠센터 대체육관
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-배구-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 배구장 중구 [서울 중
- 구] 충무스포츠센터 대체육관(배구)
-DESCRIPTION:충무스포츠센터 배구장 중구 · [서울 중구] 충
- 무스포츠센터 대체육관(배구)\n접수 11/23(월) 00:00 ~ 12/31(
- 목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&facili
- ties_type=C&base_date=20261101&center=JUNGGU01&type=&part=08&place=4\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:충무스포츠센터 배구장 중구
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=08&place=4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 배구장 중구 [서울 
- 중구] 충무스포츠센터 대체육관(배구)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-배드민턴-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 배드민턴장(중구) [서
- 울 중구] 충무스포츠센터 대체육관(배드민턴)
-DESCRIPTION:충무스포츠센터 배드민턴장(중구) · [서울 중구
- ] 충무스포츠센터 대체육관(배드민턴)\n접수 11/23(월) 00:0
- 0 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?action=l
- ist&facilities_type=C&base_date=20261101&center=JUNGGU01&type=&part=08&pla
- ce=4\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있
- 으니 예약 사이트에서 확인하세요.
-LOCATION:충무스포츠센터 배드민턴장(중구)
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=08&place=4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 배드민턴장(중구) [
- 서울 중구] 충무스포츠센터 대체육관(배드민턴)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-소체육관-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 소체육관 [서울 중구] 
- 충무스포츠센터 소체육관
-DESCRIPTION:충무스포츠센터 소체육관 · [서울 중구] 충무스
- 포츠센터 소체육관\n접수 11/23(월) 00:00 ~ 12/31(목) 00:00\n예
- 약: https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&bas
- e_date=20261101&center=JUNGGU01&type=&part=09&place=2\n동네코트 구독
-  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
- 에서 확인하세요.
-LOCATION:충무스포츠센터 소체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=09&place=2
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 소체육관 [서울 중
- 구] 충무스포츠센터 소체육관
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-수영장-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 수영장 [서울 중구] 충
- 무스포츠센터 수영장
-DESCRIPTION:충무스포츠센터 수영장 · [서울 중구] 충무스포
- 츠센터 수영장\n접수 11/23(월) 00:00 ~ 12/31(목) 00:00\n예약: h
- ttps://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_date
- =20261101&center=JUNGGU01&type=&part=02&place=6\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:충무스포츠센터 수영장
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=02&place=6
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 수영장 [서울 중구]
-  충무스포츠센터 수영장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-대체육관(족구)-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 족구장 [서울 중구] 충
- 무스포츠센터 대체육관(족구)
-DESCRIPTION:충무스포츠센터 족구장 · [서울 중구] 충무스포
- 츠센터 대체육관(족구)\n접수 11/23(월) 00:00 ~ 12/31(목) 00:00
- \n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=
- C&base_date=20261101&center=JUNGGU01&type=&part=08&place=4\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:충무스포츠센터 족구장
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=08&place=4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 족구장 [서울 중구]
-  충무스포츠센터 대체육관(족구)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-대체육관(탁구)-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 충무스포츠센터 탁구장 [서울 중구] 충
- 무스포츠센터 대체육관(탁구)
-DESCRIPTION:충무스포츠센터 탁구장 · [서울 중구] 충무스포
- 츠센터 대체육관(탁구)\n접수 11/23(월) 00:00 ~ 12/31(목) 00:00
- \n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=
- C&base_date=20261101&center=JUNGGU01&type=&part=08&place=4\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:충무스포츠센터 탁구장
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=C&base_
- date=20261101&center=JUNGGU01&type=&part=08&place=4
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 충무스포츠센터 탁구장 [서울 중구]
-  충무스포츠센터 대체육관(탁구)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-훈련원1-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 훈련원공원종합체육관 다목적체육관 
- 훈련원공원종합체육관 다목적체육관
-DESCRIPTION:훈련원공원종합체육관 다목적체육관 · 훈련원
- 공원종합체육관 다목적체육관\n접수 11/23(월) 00:00 ~ 12/31(
- 목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&facili
- ties_type=T&base_date=20261101&center=JUNGGU05&type=&part=02&place=1\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:훈련원공원종합체육관 다목적체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=T&base_
- date=20261101&center=JUNGGU05&type=&part=02&place=1
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 훈련원공원종합체육관 다목적체육
- 관 훈련원공원종합체육관 다목적체육관
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-훈련원2-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 훈련원공원종합체육관 다목적체육관 
- 훈련원공원종합체육관 다목적체육관 1층 (배드민턴)
-DESCRIPTION:훈련원공원종합체육관 다목적체육관 · 훈련원
- 공원종합체육관 다목적체육관 1층 (배드민턴)\n접수 11/23
- (월) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/31
- 4?action=list&facilities_type=T&base_date=20261101&center=JUNGGU05&type=&p
- art=02&place=1\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:훈련원공원종합체육관 다목적체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=T&base_
- date=20261101&center=JUNGGU05&type=&part=02&place=1
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 훈련원공원종합체육관 다목적체육
- 관 훈련원공원종합체육관 다목적체육관 1층 (배드민턴)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-훈련원4-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
- 련원공원종합체육관 종합체육관 지하2층 (배드민턴)
-DESCRIPTION:훈련원공원종합체육관 종합체육관 · 훈련원공
- 원종합체육관 종합체육관 지하2층 (배드민턴)\n접수 11/23
- (월) 00:00 ~ 12/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/31
- 4?action=list&facilities_type=T&base_date=20261101&center=JUNGGU05&type=&p
- art=03&place=2\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:훈련원공원종합체육관 종합체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=T&base_
- date=20261101&center=JUNGGU05&type=&part=03&place=2
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 훈련원공원종합체육관 종합체육관 
- 훈련원공원종합체육관 종합체육관 지하2층 (배드민턴)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-훈련원3-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
- 련원공원종합체육관 종합체육관(농구)
-DESCRIPTION:훈련원공원종합체육관 종합체육관 · 훈련원공
- 원종합체육관 종합체육관(농구)\n접수 11/23(월) 00:00 ~ 12/3
- 1(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&faci
- lities_type=T&base_date=20261101&center=JUNGGU05&type=&part=03&place=2\n
- 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
-  예약 사이트에서 확인하세요.
-LOCATION:훈련원공원종합체육관 종합체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=T&base_
- date=20261101&center=JUNGGU05&type=&part=03&place=2
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 훈련원공원종합체육관 종합체육관 
- 훈련원공원종합체육관 종합체육관(농구)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-훈련원5-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
- 련원공원종합체육관 종합체육관(배구장)
-DESCRIPTION:훈련원공원종합체육관 종합체육관 · 훈련원공
- 원종합체육관 종합체육관(배구장)\n접수 11/23(월) 00:00 ~ 1
- 2/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&f
- acilities_type=T&base_date=20261101&center=JUNGGU05&type=&part=03&place=2\
- n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
- 니 예약 사이트에서 확인하세요.
-LOCATION:훈련원공원종합체육관 종합체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=T&base_
- date=20261101&center=JUNGGU05&type=&part=03&place=2
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 훈련원공원종합체육관 종합체육관 
- 훈련원공원종합체육관 종합체육관(배구장)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:XML-훈련원6-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
-DTSTART;TZID=Asia/Seoul:20261123T000000
-DTEND;TZID=Asia/Seoul:20261123T003000
-SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
- 련원공원종합체육관 종합체육관(풋살장)
-DESCRIPTION:훈련원공원종합체육관 종합체육관 · 훈련원공
- 원종합체육관 종합체육관(풋살장)\n접수 11/23(월) 00:00 ~ 1
- 2/31(목) 00:00\n예약: https://www.e-junggu.or.kr/fmcs/314?action=list&f
- acilities_type=T&base_date=20261101&center=JUNGGU05&type=&part=03&place=2\
- n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
- 니 예약 사이트에서 확인하세요.
-LOCATION:훈련원공원종합체육관 종합체육관
-URL:https://www.e-junggu.or.kr/fmcs/314?action=list&facilities_type=T&base_
- date=20261101&center=JUNGGU05&type=&part=03&place=2
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 훈련원공원종합체육관 종합체육관 
- 훈련원공원종합체육관 종합체육관(풋살장)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261117132203582106-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장 2
@@ -544,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117131921551659-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장 3
@@ -569,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117131408577869-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장 7
@@ -594,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117130958608110-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장 8
@@ -619,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117130204155459-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장 9
@@ -644,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117133622990064-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장2
@@ -669,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117133340807098-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장3
@@ -694,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117133145760775-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장4
@@ -719,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117132943081649-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장7
@@ -744,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117132737998445-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장8
@@ -769,7 +268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117132452376938-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15 장충테니스장9
@@ -794,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117155628635889-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15장충테니스장 2
@@ -819,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117155355592316-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15장충테니스장 3
@@ -844,7 +343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117155054318645-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15장충테니스장 4
@@ -869,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117154858661037-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15장충테니스장 7
@@ -894,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117154401925593-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15장충테니스장 8
@@ -919,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261117154050847799-rcpt@dongne-court
-DTSTAMP:20261206T021451Z
+DTSTAMP:20261206T164451Z
 DTSTART;TZID=Asia/Seoul:20261125T100000
 DTEND;TZID=Asia/Seoul:20261125T103000
 SUMMARY:[접수 시작] 장충테니스장 12/1~12/15장충테니스장 9
