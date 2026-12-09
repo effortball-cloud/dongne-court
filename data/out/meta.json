@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T13:39",
+ "built": "2026-12-09T14:30",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -14,7 +14,7 @@
   "air": false
  },
  "src_time": {
-  "reservations": "2026-12-09T06:04",
+  "reservations": "2026-12-09T14:30",
   "facilities": "2026-12-07T10:21",
   "weather": "2026-12-08T05:00",
   "air": "2026-12-09T12:00"
@@ -59,8 +59,8 @@
  },
  "counts": {
   "facilities": 673,
-  "services": 698,
-  "reservations_reported": 698,
+  "services": 716,
+  "reservations_reported": 716,
   "by_sport": {
    "basketball": 57,
    "baseball": 23,
@@ -156,8 +156,8 @@
    "송파구": "gu24",
    "강동구": "gu25"
   },
-  "events": 253,
+  "events": 271,
   "files": 182,
-  "nonempty": 68
+  "nonempty": 70
  }
 }
