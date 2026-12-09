@@ -16,4 +16,79 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261209114320063482-rcpt@dongne-court
+DTSTAMP:20261209T235107Z
+DTSTART;TZID=Asia/Seoul:20261210T000000
+DTEND;TZID=Asia/Seoul:20261210T003000
+SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
+ 업소 테니스장 A코트 주말 및 공휴일 12월16일~31일
+DESCRIPTION:동부도로사업소 테니스장 · 동부 도로사업소 
+ 테니스장 A코트 주말 및 공휴일 12월16일~31일\n접수 12/10(
+ 목) 00:00 ~ 12/31(목) 00:01\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209114
+ 320063482\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:동부도로사업소 테니스장 · 서울특별시 강남구 
+ 남부순환로 3142-33(대치동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261209114320063482
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 동부도로사업소 테니스장 동부 도
+ 로사업소 테니스장 A코트 주말 및 공휴일 12월16일~31일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261209113805666280-rcpt@dongne-court
+DTSTAMP:20261209T235107Z
+DTSTART;TZID=Asia/Seoul:20261210T000000
+DTEND;TZID=Asia/Seoul:20261210T003000
+SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
+ 업소 테니스장 A코트 평일야간 12월16일~31일
+DESCRIPTION:동부도로사업소 테니스장 · 동부 도로사업소 
+ 테니스장 A코트 평일야간 12월16일~31일\n접수 12/10(목) 00:0
+ 0 ~ 12/31(목) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seou
+ l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209113805666280
+ \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:동부도로사업소 테니스장 · 서울특별시 강남구 
+ 남부순환로 3142-33(대치동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261209113805666280
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 동부도로사업소 테니스장 동부 도
+ 로사업소 테니스장 A코트 평일야간 12월16일~31일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261209113428581823-rcpt@dongne-court
+DTSTAMP:20261209T235107Z
+DTSTART;TZID=Asia/Seoul:20261210T000000
+DTEND;TZID=Asia/Seoul:20261210T003000
+SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
+ 업소 테니스장 A코트 평일주간 12월16일~31일
+DESCRIPTION:동부도로사업소 테니스장 · 동부 도로사업소 
+ 테니스장 A코트 평일주간 12월16일~31일\n접수 12/10(목) 00:0
+ 0 ~ 12/31(목) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seou
+ l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209113428581823
+ \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:동부도로사업소 테니스장 · 서울특별시 강남구 
+ 남부순환로 3142-33(대치동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261209113428581823
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 동부도로사업소 테니스장 동부 도
+ 로사업소 테니스장 A코트 평일주간 12월16일~31일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

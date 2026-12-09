@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261124152352683361-rcpt@dongne-court
-DTSTAMP:20261209T225815Z
+DTSTAMP:20261209T235107Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 양화한강공원 배구장1
@@ -39,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124152745007494-rcpt@dongne-court
-DTSTAMP:20261209T225815Z
+DTSTAMP:20261209T235107Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 양화한강공원 배구장2
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145555731308-rcpt@dongne-court
-DTSTAMP:20261209T225815Z
+DTSTAMP:20261209T235107Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 양화한강공원 축구장
@@ -76,6 +76,81 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 양화한강공원 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261209115224554842-rcpt@dongne-court
+DTSTAMP:20261209T235107Z
+DTSTART;TZID=Asia/Seoul:20261210T000000
+DTEND;TZID=Asia/Seoul:20261210T003000
+SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
+ 업소 테니스장 A코트 주말 및 공휴일 12월16일~31일
+DESCRIPTION:남부도로사업소 테니스장 · 남부 도로사업소 
+ 테니스장 A코트 주말 및 공휴일 12월16일~31일\n접수 12/10(
+ 목) 00:00 ~ 12/31(목) 00:01\n선정 방법: 선착순\n예약: https://y
+ eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209115
+ 224554842\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:남부도로사업소 테니스장 · 서울특별시 영등포구
+  도림로 145(대림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261209115224554842
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 남부도로사업소 테니스장 남부 도
+ 로사업소 테니스장 A코트 주말 및 공휴일 12월16일~31일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261209115058182977-rcpt@dongne-court
+DTSTAMP:20261209T235107Z
+DTSTART;TZID=Asia/Seoul:20261210T000000
+DTEND;TZID=Asia/Seoul:20261210T003000
+SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
+ 업소 테니스장 A코트 평일야간 12월16일~31일
+DESCRIPTION:남부도로사업소 테니스장 · 남부 도로사업소 
+ 테니스장 A코트 평일야간 12월16일~31일\n접수 12/10(목) 00:0
+ 0 ~ 12/31(목) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seou
+ l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209115058182977
+ \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:남부도로사업소 테니스장 · 서울특별시 영등포구
+  도림로 145(대림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261209115058182977
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 남부도로사업소 테니스장 남부 도
+ 로사업소 테니스장 A코트 평일야간 12월16일~31일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261209114853898214-rcpt@dongne-court
+DTSTAMP:20261209T235107Z
+DTSTART;TZID=Asia/Seoul:20261210T000000
+DTEND;TZID=Asia/Seoul:20261210T003000
+SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
+ 업소 테니스장 A코트 평일주간 12월16일~31일
+DESCRIPTION:남부도로사업소 테니스장 · 남부 도로사업소 
+ 테니스장 A코트 평일주간 12월16일~31일\n접수 12/10(목) 00:0
+ 0 ~ 12/31(목) 00:01\n선정 방법: 선착순\n예약: https://yeyak.seou
+ l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209114853898214
+ \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
+ 니 예약 사이트에서 확인하세요.
+LOCATION:남부도로사업소 테니스장 · 서울특별시 영등포구
+  도림로 145(대림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261209114853898214
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 남부도로사업소 테니스장 남부 도
+ 로사업소 테니스장 A코트 평일주간 12월16일~31일
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
