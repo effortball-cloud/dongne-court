@@ -18,7 +18,7 @@
  "weather": {
   "ok": false,
   "mode": "online",
-  "tried": "2026-12-09T04:55",
+  "tried": "2026-12-09T13:39",
   "last_ok": "2026-12-08T06:14",
   "note": "기상청 오류 03: NO_DATA",
   "count": 33
@@ -26,8 +26,8 @@
  "air": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-09T04:56",
-  "last_ok": "2026-12-09T04:56",
+  "tried": "2026-12-09T13:39",
+  "last_ok": "2026-12-09T13:39",
   "note": "",
   "count": 25
  }
