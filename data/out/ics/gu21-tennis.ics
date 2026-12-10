@@ -17,80 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261125170702367899-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T093000
-DTEND;TZID=Asia/Seoul:20261126T100000
-SUMMARY:[접수 시작] 선우공원 선우공원테니스장 B코트 주
- 말\,공휴일
-DESCRIPTION:선우공원 · 선우공원테니스장 B코트 주말\,공휴
- 일\n접수 11/26(목) 09:30 ~ 12/31(목) 18:00\n선정 방법: 선착순\
- n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
- _svc_id=S261125170702367899\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:선우공원 · 서울특별시 관악구 문성로16다길 133-70
-  (신림동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125170702367899
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 선우공원 선우공원테니스장 B코트 
- 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125170120010735-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T093000
-DTEND;TZID=Asia/Seoul:20261126T100000
-SUMMARY:[접수 시작] 선우공원 선우공원테니스장 B코트 평
- 일야간
-DESCRIPTION:선우공원 · 선우공원테니스장 B코트 평일야간\n
- 접수 11/26(목) 09:30 ~ 12/31(목) 18:00\n선정 방법: 선착순\n예
- 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
- _id=S261125170120010735\n동네코트 구독 캘린더예요. 접수 시
- 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:선우공원 · 서울특별시 관악구 문성로16다길 133-70
-  (신림동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125170120010735
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 선우공원 선우공원테니스장 B코트 
- 평일야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125164808052096-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T093000
-DTEND;TZID=Asia/Seoul:20261126T100000
-SUMMARY:[접수 시작] 선우공원 선우공원테니스장 B코트 평
- 일주간
-DESCRIPTION:선우공원 · 선우공원테니스장 B코트 평일주간\n
- 접수 11/26(목) 09:30 ~ 12/31(목) 18:00\n선정 방법: 선착순\n예
- 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
- _id=S261125164808052096\n동네코트 구독 캘린더예요. 접수 시
- 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:선우공원 · 서울특별시 관악구 문성로16다길 133-70
-  (신림동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125164808052096
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 선우공원 선우공원테니스장 B코트 
- 평일주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S250520183447979079-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261127T200000
 DTEND;TZID=Asia/Seoul:20261127T203000
 SUMMARY:[접수 시작] 난우공원 테니스장 난우공원 테니스장
@@ -115,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250520182539872577-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261127T200000
 DTEND;TZID=Asia/Seoul:20261127T203000
 SUMMARY:[접수 시작] 난우공원 테니스장 난우공원 테니스장
@@ -140,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250520183134993782-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261127T201000
 DTEND;TZID=Asia/Seoul:20261127T204000
 SUMMARY:[접수 시작] 난우공원 테니스장 난우공원 테니스장

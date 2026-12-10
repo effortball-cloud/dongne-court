@@ -17,36 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261125105521938930-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T170000
-DTEND;TZID=Asia/Seoul:20261126T173000
-SUMMARY:[접수 시작] 월드컵공원 파크골프장 (★ 신규구장-
- 월드컵★)12월01일(화)~12월13일(일) 월드컵공원 제2파크골
- 프장(신규조성구장) 이용 - 예약 11월26일(목) 17시
-DESCRIPTION:월드컵공원 파크골프장 · (★ 신규구장-월드컵
- ★)12월01일(화)~12월13일(일) 월드컵공원 제2파크골프장(
- 신규조성구장) 이용 - 예약 11월26일(목) 17시\n접수 11/26(
- 목) 17:00 ~ 12/12(토) 17:00\n선정 방법: 선착순\n예약: https://y
- eyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125105
- 521938930\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
- 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:월드컵공원 파크골프장 · 서울특별시 마포구 하
- 늘공원로 100(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125105521938930
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 월드컵공원 파크골프장 (★ 신규구
- 장-월드컵★)12월01일(화)~12월13일(일) 월드컵공원 제2파
- 크골프장(신규조성구장) 이용 - 예약 11월26일(목) 17시
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261124141208272736-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 난지한강공원 족구장
@@ -67,7 +39,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124140000074439-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원족구 족구장(토정나들목 옆)-망원
@@ -90,7 +62,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151644678548-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 배구장1
@@ -111,7 +83,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151846593424-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 배구장2

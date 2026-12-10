@@ -17,400 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S251222165235004651-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
- 장 A코트 - 토/공휴일 야간
-DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
-  - 토/공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S251222165235004651\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222165235004651
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
- 스장 A코트 - 토/공휴일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222164920499343-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
- 장 A코트 - 토/공휴일 주간
-DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
-  - 토/공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S251222164920499343\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222164920499343
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
- 스장 A코트 - 토/공휴일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222163418035568-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
- 장 A코트 - 평일 야간
-DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
-  - 평일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222163418035568\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222163418035568
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
- 스장 A코트 - 평일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251219191019422002-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
- 장 A코트 - 평일 주간
-DESCRIPTION:테니스장 A코트 · 어린이대공원 테니스장 A코트
-  - 평일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251219191019422002\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:테니스장 A코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251219191019422002
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 A코트 어린이대공원 테니
- 스장 A코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222170809140220-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
- 장 B코트 - 토/공휴일 야간
-DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
-  - 토/공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S251222170809140220\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222170809140220
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
- 스장 B코트 - 토/공휴일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222170525357408-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
- 장 B코트 - 토/공휴일 주간
-DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
-  - 토/공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S251222170525357408\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222170525357408
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
- 스장 B코트 - 토/공휴일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222170328865396-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
- 장 B코트 - 평일 야간
-DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
-  - 평일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222170328865396\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222170328865396
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
- 스장 B코트 - 평일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222165836988933-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
- 장 B코트 - 평일 주간
-DESCRIPTION:테니스장 B코트 · 어린이대공원 테니스장 B코트
-  - 평일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222165836988933\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:테니스장 B코트 · 서울특별시 광진구 능동로 216(
- 능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222165836988933
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 테니스장 B코트 어린이대공원 테니
- 스장 B코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222173044238768-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
- 3) - 토/공휴일 야간
-DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 토/
- 공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222173044238768\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222173044238768
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
- 장(3:3) - 토/공휴일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222172711865629-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
- 3) - 토/공휴일 주간
-DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 토/
- 공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222172711865629\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222172711865629
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
- 장(3:3) - 토/공휴일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222172448404643-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
- 3) - 평일 야간
-DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 평
- 일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
- 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S251222172448404643\n동네코트 구독 캘린더예요. 
- 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222172448404643
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
- 장(3:3) - 평일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222171835404371-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
- 3) - 평일 주간
-DESCRIPTION:풋살장 3:3 · 어린이대공원 풋살경기장(3:3) - 평
- 일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
- 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S251222171835404371\n동네코트 구독 캘린더예요. 
- 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:풋살장 3:3 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222171835404371
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기
- 장(3:3) - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222173833856382-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
- 5) - 토/공휴일 야간
-DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 토/
- 공휴일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222173833856382\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222173833856382
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
- 장(5:5) - 토/공휴일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222173631647517-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
- 5) - 토/공휴일 주간
-DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 토/
- 공휴일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S251222173631647517\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222173631647517
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
- 장(5:5) - 토/공휴일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222173429449117-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
- 5) - 평일 야간
-DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 평
- 일 야간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
- 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S251222173429449117\n동네코트 구독 캘린더예요. 
- 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222173429449117
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
- 장(5:5) - 평일 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S251222173224142867-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
-DTSTART;TZID=Asia/Seoul:20261126T100000
-DTEND;TZID=Asia/Seoul:20261126T103000
-SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
- 5) - 평일 주간
-DESCRIPTION:풋살장 5:5 · 어린이대공원 풋살경기장(5:5) - 평
- 일 주간\n접수 11/26(목) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
- 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S251222173224142867\n동네코트 구독 캘린더예요. 
- 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:풋살장 5:5 · 서울특별시 광진구 능동로 216(능동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S251222173224142867
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
- 장(5:5) - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261128081612524446-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -435,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128080339419457-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -460,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128082450507760-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -485,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128081317792622-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -510,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128075933058921-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -535,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128082150724133-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -560,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128080852781109-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -585,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128074949553327-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -610,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128081901282221-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -635,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123153539053706-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬농구장(장애인) 농구장4(장애인농
@@ -660,7 +268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144216027755-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 (야간)2027년 인조잔디 축
@@ -685,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144830860484-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 (야간)2027년 축구장2-뚝
@@ -710,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123151211239529-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 농구장1(강변북로 방향)
@@ -733,7 +341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123152503794209-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 농구장2(강변 방향)
@@ -755,7 +363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123152949349784-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 농구장3(장애인농구장\, 
@@ -780,7 +388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123171203112358-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 배드민턴장1-뚝섬한강공
@@ -804,7 +412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123171520639802-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 배드민턴장2-뚝섬한강공
@@ -828,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123171817194862-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 배드민턴장3-뚝섬한강공
@@ -852,7 +460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124143808895063-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 인조잔디 축구장1-뚝섬
@@ -877,7 +485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110455040096-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 족구장1
@@ -899,7 +507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110746397430-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 족구장2
@@ -921,7 +529,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144601146720-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 축구장2-뚝섬한강공원 (
@@ -946,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204130157320750-rcpt@dongne-court
-DTSTAMP:20261209T235107Z
+DTSTAMP:20261210T085015Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 광장동 다목적구장(풋살장) 광장동 다
