@@ -18,13 +18,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261201164745048868-rcpt@dongne-court
-DTSTAMP:20261211T005602Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
+DTSTAMP:20261211T021532Z
+DTSTART;TZID=Asia/Seoul:20261221T090000
+DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 먹골역 펀스테이션 먹골역 펀스테이션
  (파크골프)
 DESCRIPTION:먹골역 펀스테이션 · 먹골역 펀스테이션(파크
- 골프)\n접수 12/14(월) 09:00 ~ 12/31(금) 17:00\n선정 방법: 선착
+ 골프)\n접수 12/21(월) 09:00 ~ 12/31(금) 17:00\n선정 방법: 선착
  순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
  ?rsv_svc_id=S261201164745048868\n동네코트 구독 캘린더예요. 접
  수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
