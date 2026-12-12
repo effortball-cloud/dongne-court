@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261127125915524849-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261130T090000
 DTEND;TZID=Asia/Seoul:20261130T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.12~1
@@ -42,33 +42,8 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:S261127125510421989-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.9~12
- .11) / 동작구민 3인이상 (월\,화)우선 접수
-DESCRIPTION:동작파크골프장 · 동작파크골프장(12.9~12.11) / 
- 동작구민 3인이상 (월\,화)우선 접수\n접수 11/30(월) 09:00 ~
-  12/9(수) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.go
- .kr/web/reservation/selectReservView.do?rsv_svc_id=S261127125510421989\n
- 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
-  예약 사이트에서 확인하세요.
-LOCATION:동작파크골프장 · 서울특별시 동작구 현충로 257(
- 동작동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261127125510421989
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 동작파크골프장 동작파크골프장(12.
- 9~12.11) / 동작구민 3인이상 (월\,화)우선 접수
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261127191723801493-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261130T090000
 DTEND;TZID=Asia/Seoul:20261130T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -93,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123170239453578-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261130T090000
 DTEND;TZID=Asia/Seoul:20261130T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -120,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204123845969408-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.16~1
@@ -145,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201194541683338-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -170,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201193810717826-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -197,18 +172,44 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:S261211185629935960-rcpt@dongne-court
+DTSTAMP:20261212T020330Z
+DTSTART;TZID=Asia/Seoul:20261214T090000
+DTEND;TZID=Asia/Seoul:20261214T093000
+SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.23~1
+ 2.27) / 동작구민 3인이상 (월\,화)우선 접수
+DESCRIPTION:동작파크골프장 · 동작파크골프장(12.23~12.27) / 
+ 동작구민 3인이상 (월\,화)우선 접수\n접수 12/14(월) 09:00 ~
+  12/25(금) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.g
+ o.kr/web/reservation/selectReservView.do?rsv_svc_id=S261211185629935960\n
+ 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
+  예약 사이트에서 확인하세요.
+LOCATION:동작파크골프장 · 서울특별시 동작구 현충로 257(
+ 동작동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261211185629935960
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 동작파크골프장 동작파크골프장(12.
+ 23~12.27) / 동작구민 3인이상 (월\,화)우선 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S261209125216719214-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
- 린파크골프장 / 시범운영(12.22~12.27)
+ 린파크골프장 / 시범운영(12.22~12.27) / 동작구민 (월\,화)
+ 우선 접수
 DESCRIPTION:사당동 스크린파크골프장 · 사당동 스크린파크
- 골프장 / 시범운영(12.22~12.27)\n접수 12/14(월) 09:00 ~ 12/27(일
- ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
- eservation/selectReservView.do?rsv_svc_id=S261209125216719214\n동네코
- 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
- 사이트에서 확인하세요.
+ 골프장 / 시범운영(12.22~12.27) / 동작구민 (월\,화)우선 접
+ 수\n접수 12/14(월) 09:00 ~ 12/27(일) 00:00\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261209125216719214\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
 LOCATION:사당동 스크린파크골프장 · 서울특별시 동작구 
  사당로16아길 6(사당동)
 URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
@@ -217,13 +218,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 사당동 스크린파크골프장 사당동 
- 스크린파크골프장 / 시범운영(12.22~12.27)
+ 스크린파크골프장 / 시범운영(12.22~12.27) / 동작구민 (월\,
+ 화)우선 접수
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209124702431989-rcpt@dongne-court
-DTSTAMP:20261212T010237Z
+DTSTAMP:20261212T020330Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
