@@ -17,655 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261127125915524849-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.12~1
- 2.13) / 동작구민 3인이상 (월\,화)우선 접수
-DESCRIPTION:동작파크골프장 · 동작파크골프장(12.12~12.13) / 
- 동작구민 3인이상 (월\,화)우선 접수\n접수 11/30(월) 09:00 ~
-  12/11(금) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.g
- o.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127125915524849\n
- 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
-  예약 사이트에서 확인하세요.
-LOCATION:동작파크골프장 · 서울특별시 동작구 현충로 257(
- 동작동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261127125915524849
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 동작파크골프장 동작파크골프장(12.
- 12~12.13) / 동작구민 3인이상 (월\,화)우선 접수
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261127191723801493-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
- 린파크골프장 / 시범운영(12.8~12.13)
-DESCRIPTION:사당동 스크린파크골프장 · 사당동 스크린파크
- 골프장 / 시범운영(12.8~12.13)\n접수 11/30(월) 09:00 ~ 12/13(일)
-  00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/re
- servation/selectReservView.do?rsv_svc_id=S261127191723801493\n동네코트
-  구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:사당동 스크린파크골프장 · 서울특별시 동작구 
- 사당로16아길 6(사당동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261127191723801493
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 사당동 스크린파크골프장 사당동 
- 스크린파크골프장 / 시범운영(12.8~12.13)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261123170239453578-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
- 린파크골프 스테이션(12.8~12.13) / 동작구민 3인이상 (월\,
- 화)우선 접수
-DESCRIPTION:상도역 스크린파크골프장 · 상도역 스크린파크
- 골프 스테이션(12.8~12.13) / 동작구민 3인이상 (월\,화)우선
-  접수\n접수 11/30(월) 09:00 ~ 12/13(일) 00:00\n선정 방법: 선착
- 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
- ?rsv_svc_id=S261123170239453578\n동네코트 구독 캘린더예요. 접
- 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:상도역 스크린파크골프장 · 서울특별시 동작구 
- 상도로 지하272(상도1동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261123170239453578
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 상도역 스크린파크골프장 상도역 
- 스크린파크골프 스테이션(12.8~12.13) / 동작구민 3인이상 (
- 월\,화)우선 접수
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261127132610677105-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/12~13) 일일이용 [4번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/12~13) 일일이용 [4번 코트]\n접수 11/30(월) 09:00 ~ 12/13(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261127132610677105\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261127132610677105
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/12~13) 일일이용 [4번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261127132846172819-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/12~13) 일일이용 [5번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/12~13) 일일이용 [5번 코트]\n접수 11/30(월) 09:00 ~ 12/13(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261127132846172819\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261127132846172819
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/12~13) 일일이용 [5번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261127133236758106-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/12~13) 일일이용 [6번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/12~13) 일일이용 [6번 코트]\n접수 11/30(월) 09:00 ~ 12/13(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261127133236758106\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261127133236758106
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/12~13) 일일이용 [6번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112144337826961-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 10번코트 
- 월요일 야간 및 주말
-DESCRIPTION:한남테니스장 · 한남테니스장 10번코트 월요일 
- 야간 및 주말\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261112144337826961\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112144337826961
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 10번코
- 트 월요일 야간 및 주말
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112143955554606-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 10번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 10번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112143955554606\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112143955554606
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 10번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112144717112422-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 11번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 11번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112144717112422\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112144717112422
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 11번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112145015569687-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 11번코트 
- 평일 야간 및 주말
-DESCRIPTION:한남테니스장 · 한남테니스장 11번코트 평일 야
- 간 및 주말\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법:
-  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
- View.do?rsv_svc_id=S261112145015569687\n동네코트 구독 캘린더예
- 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
- 하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112145015569687
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 11번코
- 트 평일 야간 및 주말
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112145134442128-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 12번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 12번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112145134442128\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112145134442128
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 12번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112145337497549-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 12번코트 
- 평일 야간 및 주말
-DESCRIPTION:한남테니스장 · 한남테니스장 12번코트 평일 야
- 간 및 주말\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법:
-  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
- View.do?rsv_svc_id=S261112145337497549\n동네코트 구독 캘린더예
- 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
- 하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112145337497549
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 12번코
- 트 평일 야간 및 주말
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112134551740715-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 1번코트 
- 일요일
-DESCRIPTION:한남테니스장 · 한남테니스장 1번코트 일요일\n
- 접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 선착순\n예
- 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
- _id=S261112134551740715\n동네코트 구독 캘린더예요. 접수 시
- 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112134551740715
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 1번코
- 트 일요일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112134318815639-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 1번코트 
- 평일 주간
-DESCRIPTION:한남테니스장 · 한남테니스장 1번코트 평일 주
- 간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 선착순\
- n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
- _svc_id=S261112134318815639\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112134318815639
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 1번코
- 트 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112135303832532-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 2번코트 
- 금요일 야간 및 일요일
-DESCRIPTION:한남테니스장 · 한남테니스장 2번코트 금요일 
- 야간 및 일요일\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 
- 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
- tReservView.do?rsv_svc_id=S261112135303832532\n동네코트 구독 캘린
- 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
- 확인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112135303832532
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 2번코
- 트 금요일 야간 및 일요일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112134844018699-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 2번코트 
- 평일 주간
-DESCRIPTION:한남테니스장 · 한남테니스장 2번코트 평일 주
- 간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 선착순\
- n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
- _svc_id=S261112134844018699\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112134844018699
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 2번코
- 트 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112140247690393-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 3번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 3번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112140247690393\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112140247690393
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 3번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112140459041078-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 3번코트 
- 평일 야간 및 주말
-DESCRIPTION:한남테니스장 · 한남테니스장 3번코트 평일 야
- 간 및 주말\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법:
-  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
- View.do?rsv_svc_id=S261112140459041078\n동네코트 구독 캘린더예
- 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
- 하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112140459041078
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 3번코
- 트 평일 야간 및 주말
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112140626787161-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 4번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 4번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112140626787161\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112140626787161
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 4번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112140910721145-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 4번코트 
- 평일 야간 및 일요일
-DESCRIPTION:한남테니스장 · 한남테니스장 4번코트 평일 야
- 간 및 일요일\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261112140910721145\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112140910721145
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 4번코
- 트 평일 야간 및 일요일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112141358817432-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 5번코트 
- 야간 월요일 및 주말
-DESCRIPTION:한남테니스장 · 한남테니스장 5번코트 야간 월
- 요일 및 주말\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261112141358817432\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112141358817432
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 5번코
- 트 야간 월요일 및 주말
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112141136297668-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 5번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 5번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112141136297668\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112141136297668
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 5번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112141747356279-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 6번코트 
- 평일 새벽\,주간
-DESCRIPTION:한남테니스장 · 한남테니스장 6번코트 평일 새
- 벽\,주간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 
- 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
- iew.do?rsv_svc_id=S261112141747356279\n동네코트 구독 캘린더예요
- . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
- 세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112141747356279
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 6번코
- 트 평일 새벽\,주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112143514618148-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 8번코트 
- 평일 주간
-DESCRIPTION:한남테니스장 · 한남테니스장 8번코트 평일 주
- 간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 선착순\
- n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
- _svc_id=S261112143514618148\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112143514618148
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 8번코
- 트 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112143811008821-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090000
-DTEND;TZID=Asia/Seoul:20261130T093000
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 9번코트 
- 평일 주간
-DESCRIPTION:한남테니스장 · 한남테니스장 9번코트 평일 주
- 간\n접수 11/30(월) 09:00 ~ 12/13(일) 09:01\n선정 방법: 선착순\
- n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
- _svc_id=S261112143811008821\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112143811008821
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 9번코
- 트 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261112142029005131-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
-DTSTART;TZID=Asia/Seoul:20261130T090300
-DTEND;TZID=Asia/Seoul:20261130T093300
-SUMMARY:[접수 시작] 한남테니스장 한남테니스장 6번코트 
- 평일 야간 및 주말
-DESCRIPTION:한남테니스장 · 한남테니스장 6번코트 평일 야
- 간 및 주말\n접수 11/30(월) 09:03 ~ 12/13(일) 09:04\n선정 방법:
-  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
- View.do?rsv_svc_id=S261112142029005131\n동네코트 구독 캘린더예
- 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
- 하세요.
-LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
- 한남동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261112142029005131
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 6번코
- 트 평일 야간 및 주말
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261128081612524446-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -690,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128080339419457-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -715,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128082450507760-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -740,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128081317792622-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -765,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128075933058921-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -790,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128082150724133-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -815,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128080852781109-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -840,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128074949553327-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -865,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261128081901282221-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
@@ -890,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125142921179405-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -915,7 +268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125140706258491-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -940,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125145516079601-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -965,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125145138954833-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -990,7 +343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125134109202670-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -1015,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125144029584878-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -1040,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125143503855521-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261130T200000
 DTEND;TZID=Asia/Seoul:20261130T203000
 SUMMARY:[접수 시작] 서대문구 다목적체육시설 서대문구 다
@@ -1065,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129134152304407-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1090,7 +443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129132725569934-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1115,7 +468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123082950087389-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1140,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129134442640074-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1165,7 +518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129133100043207-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1190,7 +543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129131557666326-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1215,7 +568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129134703671035-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1240,7 +593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129133340592739-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1265,7 +618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129131917713623-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1290,7 +643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129134930428903-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1315,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129133624744006-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1340,7 +693,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129132206345040-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1365,7 +718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129135148740587-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1390,7 +743,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129133913505890-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1415,7 +768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261129132444708277-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
@@ -1440,7 +793,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124082438458988-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
@@ -1465,7 +818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124083535586191-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
@@ -1490,7 +843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124084448905465-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
@@ -1515,7 +868,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124083127314183-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
@@ -1540,7 +893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124085140318389-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
@@ -1565,7 +918,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124081957247369-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
@@ -1590,7 +943,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125193838106639-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1615,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125194845856930-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1640,7 +993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125192729971938-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1665,7 +1018,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125193613428478-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1690,7 +1043,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125194613253162-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1715,7 +1068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125192410532561-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1740,7 +1093,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125193335146455-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1765,7 +1118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125194339428809-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1790,7 +1143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125192112383440-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1815,7 +1168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125193008171700-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1840,7 +1193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125194104071124-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1865,7 +1218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125191843566390-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
@@ -1890,7 +1243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124105201855709-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -1915,7 +1268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124111545318126-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -1940,7 +1293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110049168369-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -1965,7 +1318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124104736694600-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -1990,7 +1343,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110522229661-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -2015,7 +1368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124105832803829-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -2040,7 +1393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124104517021851-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -2065,7 +1418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110326510210-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -2090,7 +1443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124105434977392-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
@@ -2115,7 +1468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201101927757497-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 서울숲 다목적구장-토\,일\,공휴일(서
@@ -2139,7 +1492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201103920319403-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 서울숲 다목적구장-평일(서울숲\, 이용
@@ -2163,7 +1516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201104846095382-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 서울숲 서울숲 테니스장 평일 2027년
@@ -2184,7 +1537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130111953534480-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2209,7 +1562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130112649482344-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2234,7 +1587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123105219546679-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2259,7 +1612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130111744916060-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2284,7 +1637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130113005112404-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2309,7 +1662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130101109941672-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2334,7 +1687,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130111544661700-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2359,7 +1712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130113330932121-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2384,7 +1737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130101749537784-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2409,7 +1762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130110319590713-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2434,7 +1787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130113810288838-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2459,7 +1812,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130102044896593-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2484,7 +1837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130105957288244-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2509,7 +1862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130114107617575-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2534,7 +1887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130102259158183-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000000
 DTEND;TZID=Asia/Seoul:20261201T003000
 SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
@@ -2559,7 +1912,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261126102355938472-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000100
 DTEND;TZID=Asia/Seoul:20261201T003100
 SUMMARY:[접수 시작] 망원유수지 풋살장 [주말\, 공휴일 야
@@ -2584,7 +1937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261126100827248193-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000100
 DTEND;TZID=Asia/Seoul:20261201T003100
 SUMMARY:[접수 시작] 망원유수지 풋살장 [주말\, 공휴일 주
@@ -2609,7 +1962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261126095941211887-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000100
 DTEND;TZID=Asia/Seoul:20261201T003100
 SUMMARY:[접수 시작] 망원유수지 풋살장 [평일 야간] 2027년 
@@ -2634,7 +1987,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261126094331914837-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T000100
 DTEND;TZID=Asia/Seoul:20261201T003100
 SUMMARY:[접수 시작] 망원유수지 풋살장 [평일 주간] 2027년 
@@ -2659,7 +2012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S260629103708387263-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T090000
 DTEND;TZID=Asia/Seoul:20261201T093000
 SUMMARY:[접수 시작] 한내 파크골프장 금천 한내 파크골프
@@ -2683,7 +2036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261026154937032676-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T090100
 DTEND;TZID=Asia/Seoul:20261201T093100
 SUMMARY:[접수 시작] 서울숲 서울숲 테니스장 주말 2027년
@@ -2704,7 +2057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123093910516737-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T100000
 DTEND;TZID=Asia/Seoul:20261201T103000
 SUMMARY:[접수 시작] 망원나들목 테니스장 [주말-공휴일]12
@@ -2729,7 +2082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123105408758256-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T100000
 DTEND;TZID=Asia/Seoul:20261201T103000
 SUMMARY:[접수 시작] 망원나들목 테니스장 [평일]12월 망원
@@ -2754,7 +2107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123142454901867-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 농구장1
@@ -2775,7 +2128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123143942644830-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 농구장2
@@ -2796,7 +2149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124104943760310-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 족구장1(안내센터상류
@@ -2819,7 +2172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124105557139032-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 족구장2(안내센터상류
@@ -2842,7 +2195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110130220259-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 족구장3(안내센터상류
@@ -2865,7 +2218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124150513894855-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 축구장2
@@ -2886,7 +2239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124090921872232-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 광나루 성인야구장(토
@@ -2909,7 +2262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123172828040973-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 광나루 성인야구장(평
@@ -2932,7 +2285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123172508007651-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 광나루 어린이야구장
@@ -2954,7 +2307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124150815544303-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루한강공원 축구장3
@@ -2975,7 +2328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124140821111966-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 강서한강공원 족구장1
@@ -2996,7 +2349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123153539053706-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬농구장(장애인) 농구장4(장애인농
@@ -3021,7 +2374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144216027755-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 (야간)2027년 인조잔디 축
@@ -3046,7 +2399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144830860484-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 (야간)2027년 축구장2-뚝
@@ -3071,7 +2424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123151211239529-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 농구장1(강변북로 방향)
@@ -3094,7 +2447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123152503794209-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 농구장2(강변 방향)
@@ -3116,7 +2469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123152949349784-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 농구장3(장애인농구장\, 
@@ -3141,7 +2494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123171203112358-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 배드민턴장1-뚝섬한강공
@@ -3165,7 +2518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123171520639802-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 배드민턴장2-뚝섬한강공
@@ -3189,7 +2542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123171817194862-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 배드민턴장3-뚝섬한강공
@@ -3213,7 +2566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124143808895063-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 인조잔디 축구장1-뚝섬
@@ -3238,7 +2591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110455040096-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 족구장1
@@ -3260,7 +2613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124110746397430-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 족구장2
@@ -3282,7 +2635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144601146720-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 뚝섬한강공원 축구장2-뚝섬한강공원 (
@@ -3307,7 +2660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124141701780223-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 난지 풋살장 풋살경기장-난지한강공원
@@ -3329,7 +2682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123170245409583-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 난지농구장 농구장-난지한강공원
@@ -3350,7 +2703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124141208272736-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 난지한강공원 족구장
@@ -3371,7 +2724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124140000074439-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원족구 족구장(토정나들목 옆)-망원
@@ -3394,7 +2747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123165426359118-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 농구장1
@@ -3415,7 +2768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123165722739777-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 농구장2
@@ -3436,7 +2789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123172108340050-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 망원 어린이야구장
@@ -3457,7 +2810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151644678548-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 배구장1
@@ -3478,7 +2831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151846593424-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 배구장2
@@ -3499,7 +2852,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124143334216865-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 망원한강공원 축구장
@@ -3520,7 +2873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123160113682760-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포 농구장(안내센터 앞) 농구장3(안
@@ -3545,7 +2898,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123155210362406-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포한강공원 농구장1(상류)
@@ -3566,7 +2919,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123155921663383-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포한강공원 농구장2(상류)
@@ -3587,7 +2940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124143010597902-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포한강공원 축구장
@@ -3608,7 +2961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154011797133-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장1
@@ -3629,7 +2982,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154351820054-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장2
@@ -3650,7 +3003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154650778515-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장3
@@ -3671,7 +3024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154904805497-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장4
@@ -3692,7 +3045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145851063471-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 축구장
@@ -3713,7 +3066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123160413946891-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구장(금호나들목) 농구장1(금호
@@ -3738,7 +3091,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261111095345072774-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
@@ -3763,7 +3116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123131807785526-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 광나루 농구장(올림픽대로 방향) 농구
@@ -3788,7 +3141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123145832514004-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠실 농구장 농구장-잠실한강공원
@@ -3809,7 +3162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124152352683361-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 양화한강공원 배구장1
@@ -3830,7 +3183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124152745007494-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 양화한강공원 배구장2
@@ -3851,7 +3204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145555731308-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 양화한강공원 축구장
@@ -3872,7 +3225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124142012948664-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌 풋살장(한남역방향) 풋살경기장(
@@ -3897,7 +3250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123163547835971-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장4(청소년
@@ -3922,7 +3275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123164156975610-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장5(청소년
@@ -3947,7 +3300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123164448326213-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장6(청소년
@@ -3972,7 +3325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123164720302481-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장7(청소년
@@ -3997,7 +3350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123164954574946-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구(청소년광장) 농구장8(한강대
@@ -4022,7 +3375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123161704041079-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌농구장(인라인장옆) 농구장3(인라
@@ -4047,7 +3400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124130339815435-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장(인라인장옆) 족구장9(인라
@@ -4072,7 +3425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124131624780720-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장1(한남) 족구장1-이촌한강공
@@ -4098,7 +3451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124132220485358-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장2\,3(보광나들목1\,2) 족구장2
@@ -4123,7 +3476,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124132502450642-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장2\,3(보광나들목1\,2) 족구장3
@@ -4148,7 +3501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124132848527398-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장4\,5(한강대교 북단 상류 1\,2
@@ -4173,7 +3526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124133127762294-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장4\,5(한강대교 북단 상류 1\,2
@@ -4198,7 +3551,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124135224939452-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장6(한강대교 북단 하류) 족구
@@ -4223,7 +3576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124135520117733-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장7\,8(원효대교 북단 상류 1\,2
@@ -4248,7 +3601,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124135741829500-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌족구장7\,8(원효대교 북단 상류 1\,2
@@ -4273,7 +3626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145259188228-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌한강공원 축구장-이촌한강공원 (
@@ -4296,7 +3649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124142444587697-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 이촌한강공원 풋살경기장(옥수역하부)
@@ -4318,7 +3671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124101837465004-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 다목적구장-2027년 응봉공원(
@@ -4343,7 +3696,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145841140299-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장1(토/일/공휴일)-2027
@@ -4368,7 +3721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124142815528984-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장1(평일)-2027년 응봉
@@ -4393,7 +3746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151019781665-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장2(토/일/공휴일)-2027
@@ -4418,7 +3771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144219321782-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장2(평일)-2027년 응봉
@@ -4443,7 +3796,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251201134611894288-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -4466,7 +3819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130145755962787-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -4489,7 +3842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251201134005842787-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -4512,7 +3865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130143110332330-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -4535,7 +3888,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130152156326286-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(휴
@@ -4558,7 +3911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251201135417916472-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(휴
@@ -4581,7 +3934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130151106018276-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(휴
@@ -4604,7 +3957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125111452008909-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
@@ -4631,7 +3984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125103725307614-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
@@ -4657,7 +4010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261125110750745412-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261204T140000
 DTEND;TZID=Asia/Seoul:20261204T143000
 SUMMARY:[접수 시작] 서서울호수공원 1월 서서울호수공원 
@@ -4683,7 +4036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230428115408736358-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261205T000000
 DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
@@ -4708,7 +4061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230425174848455942-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261205T000000
 DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
@@ -4733,7 +4086,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204123845969408-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.16~1
@@ -4758,7 +4111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201194541683338-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -4783,7 +4136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201193810717826-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -4811,7 +4164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204142123131269-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -4836,7 +4189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204152746158262-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -4861,7 +4214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204153344745571-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -4886,7 +4239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204160434717202-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261208T090000
 DTEND;TZID=Asia/Seoul:20261208T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-동작구)(
@@ -4911,7 +4264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204155102519893-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261208T090000
 DTEND;TZID=Asia/Seoul:20261208T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-동작구)(
@@ -4936,7 +4289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209114320063482-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -4961,7 +4314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209113805666280-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -4986,7 +4339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209113428581823-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -5011,7 +4364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209112835449799-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
@@ -5035,7 +4388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209112111674756-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
@@ -5059,7 +4412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111926388896-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 야간
@@ -5083,7 +4436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111433556358-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 주간
@@ -5107,7 +4460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111116163422-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
@@ -5132,7 +4485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209104247346301-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
@@ -5157,7 +4510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209105051151891-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 주말 및 
@@ -5182,7 +4535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209104356909022-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 평일 주간
@@ -5207,7 +4560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209115224554842-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -5232,7 +4585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209115058182977-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -5257,7 +4610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209114853898214-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -5282,7 +4635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091044213488-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 2
@@ -5307,7 +4660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090801225324-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 3
@@ -5332,7 +4685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090529926456-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 4
@@ -5357,7 +4710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090300768940-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 7
@@ -5382,7 +4735,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130085901193914-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 8
@@ -5407,7 +4760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130085455419805-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 9
@@ -5432,7 +4785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092558797180-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장2
@@ -5457,7 +4810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092408123042-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장3
@@ -5482,7 +4835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092156791491-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장4
@@ -5507,7 +4860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091936223119-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장7
@@ -5532,7 +4885,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091712478582-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장8
@@ -5557,7 +4910,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091333528093-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장9
@@ -5582,7 +4935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130094435967074-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 2
@@ -5607,7 +4960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130094208034501-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 3
@@ -5632,7 +4985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093915206949-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 4
@@ -5657,7 +5010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093618956063-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 7
@@ -5682,7 +5035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093317693434-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 8
@@ -5707,7 +5060,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092817287437-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 9
@@ -5732,7 +5085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261211185629935960-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.23~1
@@ -5757,7 +5110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209125216719214-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -5784,7 +5137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209124702431989-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -5811,8 +5164,108 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:S261208183003191451-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261214T090000
+DTEND;TZID=Asia/Seoul:20261214T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(12/26~27) 일일이용 [4번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(12/26~27) 일일이용 [4번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
+ 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261208183003191451\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208183003191451
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(12/26~27) 일일이용 [4번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208183349136899-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261214T090000
+DTEND;TZID=Asia/Seoul:20261214T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(12/26~27) 일일이용 [5번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(12/26~27) 일일이용 [5번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
+ 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261208183349136899\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208183349136899
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(12/26~27) 일일이용 [5번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208183531845377-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261214T090000
+DTEND;TZID=Asia/Seoul:20261214T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(12/26~27) 일일이용 [6번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(12/26~27) 일일이용 [6번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
+ 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261208183531845377\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208183531845377
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(12/26~27) 일일이용 [6번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S210409130727046749-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261214T090000
+DTEND;TZID=Asia/Seoul:20261214T093000
+SUMMARY:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공휴일
+ ] 마포 난지천 인조잔디 축구장
+DESCRIPTION:난지천 인조잔디 축구장 · ■ [토/공휴일] 마포 
+ 난지천 인조잔디 축구장\n접수 12/14(월) 09:00 ~ 12/15(화) 18:
+ 00\n선정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/web/reservati
+ on/selectReservView.do?rsv_svc_id=S210409130727046749\n동네코트 구독
+  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
+ 에서 확인하세요.
+LOCATION:난지천 인조잔디 축구장 · 서울특별시 마포구 월
+ 드컵로 365(상암동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S210409130727046749
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공
+ 휴일] 마포 난지천 인조잔디 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S251209131904970635-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -5837,7 +5290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209133301887008-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -5862,7 +5315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209100846015400-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -5886,8 +5339,106 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:S261207101724903909-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261214T100000
+DTEND;TZID=Asia/Seoul:20261214T103000
+SUMMARY:[접수 시작] 서울대공원 서울대공원 리틀야구장 202
+ 7년 1월(추첨)
+DESCRIPTION:서울대공원 · 서울대공원 리틀야구장 2027년 1월
+ (추첨)\n접수 12/14(월) 10:00 ~ 12/16(수) 16:00\n선정 방법: 추
+ 첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261207101724903909\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울대공원 · 경기도 과천시 대공원광장로 102(막
+ 계동) 363번지
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261207101724903909
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울대공원 서울대공원 리틀야구장
+  2027년 1월(추첨)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261207102341767700-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261214T100000
+DTEND;TZID=Asia/Seoul:20261214T103000
+SUMMARY:[접수 시작] 서울대공원 서울대공원 성인야구장 202
+ 7년 1월(추첨)
+DESCRIPTION:서울대공원 · 서울대공원 성인야구장 2027년 1월
+ (추첨)\n접수 12/14(월) 10:00 ~ 12/16(수) 16:00\n선정 방법: 추
+ 첨\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261207102341767700\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울대공원 · 경기도 과천시 대공원광장로 102(막
+ 계동) 363번지
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261207102341767700
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울대공원 서울대공원 성인야구장
+  2027년 1월(추첨)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261212161856435246-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)27.1
+ 월 노량진 축구장
+DESCRIPTION:노량진 축구장\, 야구장 · (주말-전국)27.1월 노
+ 량진 축구장\n접수 12/15(화) 09:00 ~ 1/31(일) 09:00\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261212161856435246\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
+ 들로 688
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261212161856435246
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)
+ 27.1월 노량진 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261212163320053443-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)27.1
+ 월 노량진 축구장
+DESCRIPTION:노량진 축구장\, 야구장 · (평일-전국)27.1월 노
+ 량진 축구장\n접수 12/15(화) 09:00 ~ 1/31(일) 09:00\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261212163320053443\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
+ 들로 688
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261212163320053443
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)
+ 27.1월 노량진 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S151223153002877769-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 인재개발원 축구장 대관
@@ -5910,7 +5461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502151751379566-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
@@ -5935,7 +5486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502160848522070-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
@@ -5960,7 +5511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211151711427451-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제2풋살경기장-토
@@ -5985,7 +5536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211154832527615-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제2풋살경기장-토
@@ -6010,7 +5561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211152740425147-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제2풋살경기장-토
@@ -6035,7 +5586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211160815177979-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제2풋살경기장-평
@@ -6060,7 +5611,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211162130632748-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제2풋살경기장-평
@@ -6085,7 +5636,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211161518896767-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제2풋살경기장-평
@@ -6110,7 +5661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211135036404614-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -6135,7 +5686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211141846313201-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -6160,7 +5711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211140953971656-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-토
@@ -6185,7 +5736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211142516076364-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-평
@@ -6210,7 +5761,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211145700584544-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-평
@@ -6235,7 +5786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250211143413155816-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 잠실종합운동장 잠실제3풋살경기장-평
@@ -6260,7 +5811,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204130157320750-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 광장동 다목적구장(풋살장) 광장동 다
@@ -6285,7 +5836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201164745048868-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 먹골역 펀스테이션 먹골역 펀스테이션

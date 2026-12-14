@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261204160434717202-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261208T090000
 DTEND;TZID=Asia/Seoul:20261208T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-동작구)(
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204155102519893-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261208T090000
 DTEND;TZID=Asia/Seoul:20261208T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-동작구)(
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209131904970635-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209133301887008-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209100846015400-rcpt@dongne-court
-DTSTAMP:20261213T232448Z
+DTSTAMP:20261214T002555Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -138,6 +138,56 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 보라매공원 관리사무소. 1월 보라매
  공원 인조잔디 축구장(평일야간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261212161856435246-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)27.1
+ 월 노량진 축구장
+DESCRIPTION:노량진 축구장\, 야구장 · (주말-전국)27.1월 노
+ 량진 축구장\n접수 12/15(화) 09:00 ~ 1/31(일) 09:00\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261212161856435246\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
+ 들로 688
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261212161856435246
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)
+ 27.1월 노량진 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261212163320053443-rcpt@dongne-court
+DTSTAMP:20261214T002555Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)27.1
+ 월 노량진 축구장
+DESCRIPTION:노량진 축구장\, 야구장 · (평일-전국)27.1월 노
+ 량진 축구장\n접수 12/15(화) 09:00 ~ 1/31(일) 09:00\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261212163320053443\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:노량진 축구장\, 야구장 · 서울특별시 동작구 노
+ 들로 688
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261212163320053443
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)
+ 27.1월 노량진 축구장
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
