@@ -16,4 +16,54 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261215083955752736-rcpt@dongne-court
+DTSTAMP:20261215T152156Z
+DTSTART;TZID=Asia/Seoul:20261215T000000
+DTEND;TZID=Asia/Seoul:20261215T003000
+SUMMARY:[접수 시작] 종각파크골프연습장 종각파크골프연
+ 습장 스크린 타석 예약
+DESCRIPTION:종각파크골프연습장 · 종각파크골프연습장 스
+ 크린 타석 예약\n접수 12/15(화) 00:00 ~ 12/31(금) 00:00\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261215083955752736\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:종각파크골프연습장 · 서울특별시 종로구 종로 
+ 지하73(종로2가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215083955752736
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 종각파크골프연습장 종각파크골프
+ 연습장 스크린 타석 예약
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215085624701338-rcpt@dongne-court
+DTSTAMP:20261215T152156Z
+DTSTART;TZID=Asia/Seoul:20261215T000000
+DTEND;TZID=Asia/Seoul:20261215T003000
+SUMMARY:[접수 시작] 종각파크골프연습장 종각파크골프연
+ 습장 올인원 타석 예약
+DESCRIPTION:종각파크골프연습장 · 종각파크골프연습장 올
+ 인원 타석 예약\n접수 12/15(화) 00:00 ~ 12/31(금) 00:00\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261215085624701338\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:종각파크골프연습장 · 서울특별시 종로구 종로 
+ 지하73(종로2가)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215085624701338
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 종각파크골프연습장 종각파크골프
+ 연습장 올인원 타석 예약
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
