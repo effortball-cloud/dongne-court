@@ -17,470 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261124104943760310-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 광나루한강공원 족구장1(안내센터상류
- )
-DESCRIPTION:광나루한강공원 · 족구장1(안내센터상류)\n접수
-  12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: htt
- ps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261
- 124104943760310\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:광나루한강공원 · 서울 강동구 암사동 624-3
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124104943760310
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루한강공원 족구장1(안내센터
- 상류)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124105557139032-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 광나루한강공원 족구장2(안내센터상류
- )
-DESCRIPTION:광나루한강공원 · 족구장2(안내센터상류)\n접수
-  12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: htt
- ps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261
- 124105557139032\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:광나루한강공원 · 서울 강동구 암사동 624-3
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105557139032
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루한강공원 족구장2(안내센터
- 상류)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110130220259-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 광나루한강공원 족구장3(안내센터상류
- )
-DESCRIPTION:광나루한강공원 · 족구장3(안내센터상류)\n접수
-  12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: htt
- ps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261
- 124110130220259\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:광나루한강공원 · 서울 강동구 암사동 624-3
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110130220259
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루한강공원 족구장3(안내센터
- 상류)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124140821111966-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 강서한강공원 족구장1
-DESCRIPTION:강서한강공원 · 족구장1\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124140821111966\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:강서한강공원 · 서울 강서구 방화동 17-5
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124140821111966
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 강서한강공원 족구장1
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110455040096-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 뚝섬한강공원 족구장1
-DESCRIPTION:뚝섬한강공원 · 족구장1\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124110455040096\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
- (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110455040096
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬한강공원 족구장1
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110746397430-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 뚝섬한강공원 족구장2
-DESCRIPTION:뚝섬한강공원 · 족구장2\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124110746397430\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:뚝섬한강공원 · 서울특별시 광진구 뚝섬로48길 66 
- (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110746397430
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬한강공원 족구장2
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124141208272736-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 난지한강공원 족구장
-DESCRIPTION:난지한강공원 · 족구장\n접수 12/1(화) 14:00 ~ 12/31
- (금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/w
- eb/reservation/selectReservView.do?rsv_svc_id=S261124141208272736\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:난지한강공원 · 서울 마포구 상암동 482-168
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124141208272736
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강공원 족구장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124140000074439-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 망원족구 족구장(토정나들목 옆)-망원
- 한강공원
-DESCRIPTION:망원족구 · 족구장(토정나들목 옆)-망원한강공
- 원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n
- 예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_
- svc_id=S261124140000074439\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:망원족구 · 서울특별시 마포구 용강동 497-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124140000074439
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원족구 족구장(토정나들목 옆)-망
- 원한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124151644678548-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 망원한강공원 배구장1
-DESCRIPTION:망원한강공원 · 배구장1\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124151644678548\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124151644678548
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강공원 배구장1
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124151846593424-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 망원한강공원 배구장2
-DESCRIPTION:망원한강공원 · 배구장2\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124151846593424\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124151846593424
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강공원 배구장2
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124152352683361-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 양화한강공원 배구장1
-DESCRIPTION:양화한강공원 · 배구장1\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124152352683361\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:양화한강공원 · 서울 영등포구 양화동 1-4
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124152352683361
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 양화한강공원 배구장1
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124152745007494-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 양화한강공원 배구장2
-DESCRIPTION:양화한강공원 · 배구장2\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124152745007494\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:양화한강공원 · 서울 영등포구 양화동 1-4
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124152745007494
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 양화한강공원 배구장2
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124130339815435-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장(인라인장옆) 족구장9(인라
- 인장옆)-이촌한강공원
-DESCRIPTION:이촌족구장(인라인장옆) · 족구장9(인라인장옆)
- -이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124130339815435\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:이촌족구장(인라인장옆) · 서울특별시 용산구 이
- 촌로72길 62(이촌동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124130339815435
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장(인라인장옆) 족구장9(인
- 라인장옆)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124132220485358-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장2\,3(보광나들목1\,2) 족구장2
- (보광나들목1)-이촌한강공원
-DESCRIPTION:이촌족구장2\,3(보광나들목1\,2) · 족구장2(보광
- 나들목1)-이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\
- n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservati
- on/selectReservView.do?rsv_svc_id=S261124132220485358\n동네코트 구독
-  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
- 에서 확인하세요.
-LOCATION:이촌족구장2\,3(보광나들목1\,2) · 서울특별시 용산
- 구 주성동 67-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124132220485358
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장2\,3(보광나들목1\,2) 족구
- 장2(보광나들목1)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124132502450642-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장2\,3(보광나들목1\,2) 족구장3
- (보광나들목2)-이촌한강공원
-DESCRIPTION:이촌족구장2\,3(보광나들목1\,2) · 족구장3(보광
- 나들목2)-이촌한강공원\n접수 12/1(화) 14:00 ~ 12/31(금) 14:00\
- n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservati
- on/selectReservView.do?rsv_svc_id=S261124132502450642\n동네코트 구독
-  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
- 에서 확인하세요.
-LOCATION:이촌족구장2\,3(보광나들목1\,2) · 서울특별시 용산
- 구 주성동 67-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124132502450642
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장2\,3(보광나들목1\,2) 족구
- 장3(보광나들목2)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124132848527398-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장4\,5(한강대교 북단 상류 1\,2
- ) 족구장4(한강대교 북단 상류)-이촌한강공원
-DESCRIPTION:이촌족구장4\,5(한강대교 북단 상류 1\,2) · 족구
- 장4(한강대교 북단 상류)-이촌한강공원\n접수 12/1(화) 14:0
- 0 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seou
- l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124132848527398
- \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
- 니 예약 사이트에서 확인하세요.
-LOCATION:이촌족구장4\,5(한강대교 북단 상류 1\,2) · 서울특
- 별시 용산구 양녕로 496(이촌동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124132848527398
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장4\,5(한강대교 북단 상류 
- 1\,2) 족구장4(한강대교 북단 상류)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124133127762294-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장4\,5(한강대교 북단 상류 1\,2
- ) 족구장5(한강대교 북단 상류)-이촌한강공원
-DESCRIPTION:이촌족구장4\,5(한강대교 북단 상류 1\,2) · 족구
- 장5(한강대교 북단 상류)-이촌한강공원\n접수 12/1(화) 14:0
- 0 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seou
- l.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124133127762294
- \n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으
- 니 예약 사이트에서 확인하세요.
-LOCATION:이촌족구장4\,5(한강대교 북단 상류 1\,2) · 서울특
- 별시 용산구 양녕로 496(이촌동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124133127762294
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장4\,5(한강대교 북단 상류 
- 1\,2) 족구장5(한강대교 북단 상류)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124135224939452-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장6(한강대교 북단 하류) 족구
- 장6(한강대교 북단 하류)-이촌한강공원
-DESCRIPTION:이촌족구장6(한강대교 북단 하류) · 족구장6(한
- 강대교 북단 하류)-이촌한강공원\n접수 12/1(화) 14:00 ~ 12/3
- 1(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/
- web/reservation/selectReservView.do?rsv_svc_id=S261124135224939452\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:이촌족구장6(한강대교 북단 하류) · 서울특별시 
- 용산구 이촌동 380
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124135224939452
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장6(한강대교 북단 하류) 
- 족구장6(한강대교 북단 하류)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124135520117733-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장7\,8(원효대교 북단 상류 1\,2
- ) 족구장7(원효대교 북단1)-이촌한강공원
-DESCRIPTION:이촌족구장7\,8(원효대교 북단 상류 1\,2) · 족구
- 장7(원효대교 북단1)-이촌한강공원\n접수 12/1(화) 14:00 ~ 12
- /31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.k
- r/web/reservation/selectReservView.do?rsv_svc_id=S261124135520117733\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:이촌족구장7\,8(원효대교 북단 상류 1\,2) · 서울특
- 별시 용산구 이촌동 173-3
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124135520117733
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장7\,8(원효대교 북단 상류 
- 1\,2) 족구장7(원효대교 북단1)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124135741829500-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 이촌족구장7\,8(원효대교 북단 상류 1\,2
- ) 족구장8(원효대교 북단2)-이촌한강공원
-DESCRIPTION:이촌족구장7\,8(원효대교 북단 상류 1\,2) · 족구
- 장8(원효대교 북단2)-이촌한강공원\n접수 12/1(화) 14:00 ~ 12
- /31(금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.k
- r/web/reservation/selectReservView.do?rsv_svc_id=S261124135741829500\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:이촌족구장7\,8(원효대교 북단 상류 1\,2) · 서울특
- 별시 용산구 이촌동 173-3
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124135741829500
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌족구장7\,8(원효대교 북단 상류 
- 1\,2) 족구장8(원효대교 북단2)-이촌한강공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261124101837465004-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 다목적구장-2027년 응봉공원(
@@ -505,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261204123845969408-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.16~1
@@ -530,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201194541683338-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -555,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261201193810717826-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261207T090000
 DTEND;TZID=Asia/Seoul:20261207T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -583,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261211185629935960-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.23~1
@@ -608,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209125216719214-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -635,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209124702431989-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -662,8 +200,32 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:S260629103708387263-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한내 파크골프장 금천 한내 파크골프
+ 장
+DESCRIPTION:한내 파크골프장 · 금천 한내 파크골프장\n접수
+  12/15(화) 09:00 ~ 12/24(목) 23:59\n선정 방법: 선착순\n예약: ht
+ tps://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26
+ 0629103708387263\n동네코트 구독 캘린더예요. 접수 시각은 
+ 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한내 파크골프장 · 서울특별시 금천구 가산동 557-
+ 3\, 614-72
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S260629103708387263
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한내 파크골프장 금천 한내 파크골
+ 프장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S261201164745048868-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 먹골역 펀스테이션 먹골역 펀스테이션

@@ -16,4 +16,29 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261210145656358813-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 계남근린공원 (1월)계남근린공원 인조
+ 잔디 축구장(등록팀 추첨제)
+DESCRIPTION:계남근린공원 · (1월)계남근린공원 인조잔디 축
+ 구장(등록팀 추첨제)\n접수 12/15(화) 13:00 ~ 1/28(목) 17:00\n
+ 선정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261210145656358813\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261210145656358813
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 (1월)계남근린공원 인
+ 조잔디 축구장(등록팀 추첨제)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

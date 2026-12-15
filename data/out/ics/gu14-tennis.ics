@@ -16,4 +16,154 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261214104451094697-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 A면 (주말) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 A면 (주말) 이용 - 예약 12월15일(화) 13시\n접수 12/15(화)
+  13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://yeyak.
+ seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410445109
+ 4697\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있
+ 으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214104451094697
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 A면 (주말) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214103740318706-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 A면 (평일야간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 A면 (평일야간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 3740318706\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214103740318706
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 A면 (평일야간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214103015965791-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 A면 (평일주간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 A면 (평일주간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 3015965791\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214103015965791
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 A면 (평일주간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214105628528541-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 B면 (주말) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 B면 (주말) 이용 - 예약 12월15일(화) 13시\n접수 12/15(화)
+  13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://yeyak.
+ seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410562852
+ 8541\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있
+ 으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214105628528541
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 B면 (주말) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214105216115099-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 B면 (평일야간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 B면 (평일야간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 5216115099\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214105216115099
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 B면 (평일야간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214104823296025-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 B면 (평일주간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 B면 (평일주간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 4823296025\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214104823296025
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 B면 (평일주간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

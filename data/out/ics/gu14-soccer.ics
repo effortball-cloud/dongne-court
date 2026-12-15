@@ -17,51 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261124141701780223-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 난지 풋살장 풋살경기장-난지한강공원
-DESCRIPTION:난지 풋살장 · 풋살경기장-난지한강공원\n접수 
- 12/1(화) 14:00 ~ 12/31(금) 14:00\n선정 방법: 선착순\n예약: http
- s://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2611
- 24141701780223\n동네코트 구독 캘린더예요. 접수 시각은 바
- 뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:난지 풋살장 · 서울특별시 마포구 상암동 482-149
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124141701780223
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지 풋살장 풋살경기장-난지한강
- 공원
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124143334216865-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
-DTSTART;TZID=Asia/Seoul:20261201T140000
-DTEND;TZID=Asia/Seoul:20261201T143000
-SUMMARY:[접수 시작] 망원한강공원 축구장
-DESCRIPTION:망원한강공원 · 축구장\n접수 12/1(화) 14:00 ~ 12/31
- (금) 14:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/w
- eb/reservation/selectReservView.do?rsv_svc_id=S261124143334216865\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:망원한강공원 · 서울 마포구 망원동 205-5
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124143334216865
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강공원 축구장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S251201134611894288-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -84,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130145755962787-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -107,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251201134005842787-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -130,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130143110332330-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(평
@@ -153,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130152156326286-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(휴
@@ -176,7 +133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251201135417916472-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(휴
@@ -199,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130151106018276-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261204T100000
 DTEND;TZID=Asia/Seoul:20261204T103000
 SUMMARY:[접수 시작] 서울월드컵경기장 월드컵 풋살구장(휴
@@ -222,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S210409130727046749-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공휴일
@@ -242,6 +199,60 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공
  휴일] 마포 난지천 인조잔디 축구장
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214100345043488-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 서울특별시 산악문화체험센터 1월 [공
+ 휴일주말]월드컵난지천공원 풋살장 대여 - 12월15일(화) 
+ 오후1시 접수
+DESCRIPTION:서울특별시 산악문화체험센터 · 1월 [공휴일주
+ 말]월드컵난지천공원 풋살장 대여 - 12월15일(화) 오후1시
+  접수\n접수 12/15(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261214100345043488\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울특별시 산악문화체험센터 · 서울 마포구 상
+ 암동 1538
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214100345043488
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울특별시 산악문화체험센터 1월 [
+ 공휴일주말]월드컵난지천공원 풋살장 대여 - 12월15일(화
+ ) 오후1시 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214093435711783-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 서울특별시 산악문화체험센터 1월 [평
+ 일]월드컵난지천공원 풋살장 대여 - 12월15일(화) 오후1시
+  접수
+DESCRIPTION:서울특별시 산악문화체험센터 · 1월 [평일]월드
+ 컵난지천공원 풋살장 대여 - 12월15일(화) 오후1시 접수\n
+ 접수 12/15(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예
+ 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
+ _id=S261214093435711783\n동네코트 구독 캘린더예요. 접수 시
+ 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울특별시 산악문화체험센터 · 서울 마포구 상
+ 암동 1538
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214093435711783
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울특별시 산악문화체험센터 1월 [
+ 평일]월드컵난지천공원 풋살장 대여 - 12월15일(화) 오후1
+ 시 접수
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

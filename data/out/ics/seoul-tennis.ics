@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261124145841140299-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장1(토/일/공휴일)-2027
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124142815528984-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장1(평일)-2027년 응봉
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151019781665-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장2(토/일/공휴일)-2027
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144219321782-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장2(평일)-2027년 응봉
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230428115408736358-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261205T000000
 DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230425174848455942-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261205T000000
 DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
@@ -168,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209114320063482-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -193,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209113805666280-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -218,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209113428581823-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -243,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209112835449799-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
@@ -267,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209112111674756-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
@@ -291,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111926388896-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 야간
@@ -315,7 +315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111433556358-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 주간
@@ -339,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111116163422-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
@@ -364,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209104247346301-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
@@ -389,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209105051151891-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 주말 및 
@@ -414,7 +414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209104356909022-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 평일 주간
@@ -439,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209115224554842-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -464,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209115058182977-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -489,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209114853898214-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -514,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091044213488-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 2
@@ -539,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090801225324-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 3
@@ -564,7 +564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090529926456-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 4
@@ -589,7 +589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090300768940-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 7
@@ -614,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130085901193914-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 8
@@ -639,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130085455419805-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 9
@@ -664,7 +664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092558797180-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장2
@@ -689,7 +689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092408123042-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장3
@@ -714,7 +714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092156791491-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장4
@@ -739,7 +739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091936223119-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장7
@@ -764,7 +764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091712478582-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장8
@@ -789,7 +789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091333528093-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장9
@@ -814,7 +814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130094435967074-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 2
@@ -839,7 +839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130094208034501-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 3
@@ -864,7 +864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093915206949-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 4
@@ -889,7 +889,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093618956063-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 7
@@ -914,7 +914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093317693434-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 8
@@ -939,7 +939,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092817287437-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 9
@@ -963,8 +963,503 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:S261112144337826961-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 10번코트 
+ 월요일 야간 및 주말
+DESCRIPTION:한남테니스장 · 한남테니스장 10번코트 월요일 
+ 야간 및 주말\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261112144337826961\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112144337826961
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 10번코
+ 트 월요일 야간 및 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112143955554606-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 10번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 10번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112143955554606\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112143955554606
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 10번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112144717112422-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 11번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 11번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112144717112422\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112144717112422
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 11번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112145015569687-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 11번코트 
+ 평일 야간 및 주말
+DESCRIPTION:한남테니스장 · 한남테니스장 11번코트 평일 야
+ 간 및 주말\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법:
+  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
+ View.do?rsv_svc_id=S261112145015569687\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112145015569687
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 11번코
+ 트 평일 야간 및 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112145134442128-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 12번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 12번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112145134442128\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112145134442128
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 12번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112145337497549-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 12번코트 
+ 평일 야간 및 주말
+DESCRIPTION:한남테니스장 · 한남테니스장 12번코트 평일 야
+ 간 및 주말\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법:
+  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
+ View.do?rsv_svc_id=S261112145337497549\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112145337497549
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 12번코
+ 트 평일 야간 및 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112134551740715-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 1번코트 
+ 일요일
+DESCRIPTION:한남테니스장 · 한남테니스장 1번코트 일요일\n
+ 접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 선착순\n예
+ 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
+ _id=S261112134551740715\n동네코트 구독 캘린더예요. 접수 시
+ 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112134551740715
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 1번코
+ 트 일요일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112134318815639-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 1번코트 
+ 평일 주간
+DESCRIPTION:한남테니스장 · 한남테니스장 1번코트 평일 주
+ 간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261112134318815639\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112134318815639
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 1번코
+ 트 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112135303832532-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 2번코트 
+ 금요일 야간 및 일요일
+DESCRIPTION:한남테니스장 · 한남테니스장 2번코트 금요일 
+ 야간 및 일요일\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261112135303832532\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112135303832532
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 2번코
+ 트 금요일 야간 및 일요일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112134844018699-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 2번코트 
+ 평일 주간
+DESCRIPTION:한남테니스장 · 한남테니스장 2번코트 평일 주
+ 간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261112134844018699\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112134844018699
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 2번코
+ 트 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112140247690393-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 3번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 3번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112140247690393\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112140247690393
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 3번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112140459041078-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 3번코트 
+ 평일 야간 및 주말
+DESCRIPTION:한남테니스장 · 한남테니스장 3번코트 평일 야
+ 간 및 주말\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법:
+  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
+ View.do?rsv_svc_id=S261112140459041078\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112140459041078
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 3번코
+ 트 평일 야간 및 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112140626787161-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 4번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 4번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112140626787161\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112140626787161
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 4번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112140910721145-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 4번코트 
+ 평일 야간 및 일요일
+DESCRIPTION:한남테니스장 · 한남테니스장 4번코트 평일 야
+ 간 및 일요일\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261112140910721145\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112140910721145
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 4번코
+ 트 평일 야간 및 일요일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112141358817432-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 5번코트 
+ 야간 월요일 및 주말
+DESCRIPTION:한남테니스장 · 한남테니스장 5번코트 야간 월
+ 요일 및 주말\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방
+ 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
+ servView.do?rsv_svc_id=S261112141358817432\n동네코트 구독 캘린더
+ 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
+ 인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112141358817432
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 5번코
+ 트 야간 월요일 및 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112141136297668-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 5번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 5번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112141136297668\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112141136297668
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 5번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112141747356279-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 6번코트 
+ 평일 새벽\,주간
+DESCRIPTION:한남테니스장 · 한남테니스장 6번코트 평일 새
+ 벽\,주간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261112141747356279\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112141747356279
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 6번코
+ 트 평일 새벽\,주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112143514618148-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 8번코트 
+ 평일 주간
+DESCRIPTION:한남테니스장 · 한남테니스장 8번코트 평일 주
+ 간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261112143514618148\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112143514618148
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 8번코
+ 트 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112143811008821-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090000
+DTEND;TZID=Asia/Seoul:20261215T093000
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 9번코트 
+ 평일 주간
+DESCRIPTION:한남테니스장 · 한남테니스장 9번코트 평일 주
+ 간\n접수 12/15(화) 09:00 ~ 12/29(화) 09:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261112143811008821\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112143811008821
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 9번코
+ 트 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261112142029005131-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T090300
+DTEND;TZID=Asia/Seoul:20261215T093300
+SUMMARY:[접수 시작] 한남테니스장 한남테니스장 6번코트 
+ 평일 야간 및 주말
+DESCRIPTION:한남테니스장 · 한남테니스장 6번코트 평일 야
+ 간 및 주말\n접수 12/15(화) 09:03 ~ 12/29(화) 09:01\n선정 방법:
+  선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReserv
+ View.do?rsv_svc_id=S261112142029005131\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:한남테니스장 · 서울특별시 용산구 다산로 8-12 (
+ 한남동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261112142029005131
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 한남테니스장 한남테니스장 6번코
+ 트 평일 야간 및 주말
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S190502151751379566-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
@@ -989,7 +1484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502160848522070-rcpt@dongne-court
-DTSTAMP:20261215T042207Z
+DTSTAMP:20261215T055948Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
@@ -1009,6 +1504,156 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 인재개발원 테니스장 인재개발원 
  테니스장(인조잔디 B면) 대관
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214104451094697-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 A면 (주말) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 A면 (주말) 이용 - 예약 12월15일(화) 13시\n접수 12/15(화)
+  13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://yeyak.
+ seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410445109
+ 4697\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있
+ 으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214104451094697
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 A면 (주말) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214103740318706-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 A면 (평일야간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 A면 (평일야간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 3740318706\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214103740318706
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 A면 (평일야간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214103015965791-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 A면 (평일주간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 A면 (평일주간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 3015965791\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214103015965791
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 A면 (평일주간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214105628528541-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 B면 (주말) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 B면 (주말) 이용 - 예약 12월15일(화) 13시\n접수 12/15(화)
+  13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://yeyak.
+ seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410562852
+ 8541\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있
+ 으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214105628528541
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 B면 (주말) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214105216115099-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 B면 (평일야간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 B면 (평일야간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 5216115099\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214105216115099
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 B면 (평일야간) 이용 - 예약 12월15일(화) 13시
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261214104823296025-rcpt@dongne-court
+DTSTAMP:20261215T055948Z
+DTSTART;TZID=Asia/Seoul:20261215T130000
+DTEND;TZID=Asia/Seoul:20261215T133000
+SUMMARY:[접수 시작] 월드컵공원 테니스장 1월 월드컵공원 
+ 테니스장 B면 (평일주간) 이용 - 예약 12월15일(화) 13시
+DESCRIPTION:월드컵공원 테니스장 · 1월 월드컵공원 테니스
+ 장 B면 (평일주간) 이용 - 예약 12월15일(화) 13시\n접수 12/1
+ 5(화) 13:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\n예약: https://
+ yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26121410
+ 4823296025\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
+ 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월드컵공원 테니스장 · 서울특별시 마포구 월드
+ 컵로 243-48 (성산동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261214104823296025
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월드컵공원 테니스장 1월 월드컵공
+ 원 테니스장 B면 (평일주간) 이용 - 예약 12월15일(화) 13시
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
