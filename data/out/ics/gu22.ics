@@ -17,233 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261124105201855709-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 1번 코트 저녁
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 1
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124105201855709\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105201855709
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 1번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124111545318126-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 1번 코트 주말.공휴일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 1
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124111545318126\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124111545318126
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 1번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110049168369-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 1번 코트 평일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 1
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124110049168369\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110049168369
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 1번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124104736694600-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 2번 코트 저녁
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 2
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124104736694600\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124104736694600
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 2번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110522229661-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 2번 코트 주말.공휴일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 2
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124110522229661\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110522229661
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 2번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124105832803829-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 2번 코트 평일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 2
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124105832803829\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105832803829
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 2번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124104517021851-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 3번 코트 저녁
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 3
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124104517021851\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124104517021851
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 3번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110326510210-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 3번 코트 주말.공휴일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 3
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124110326510210\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110326510210
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 3번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124105434977392-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 3번 코트 평일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 3
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124105434977392\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105434977392
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 3번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261123160113682760-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포 농구장(안내센터 앞) 농구장3(안
@@ -268,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123155210362406-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포한강공원 농구장1(상류)
@@ -289,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123155921663383-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포한강공원 농구장2(상류)
@@ -310,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124143010597902-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 반포한강공원 축구장
@@ -331,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154011797133-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장1
@@ -352,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154351820054-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장2
@@ -373,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154650778515-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장3
@@ -394,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261123154904805497-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 농구장4
@@ -415,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124145851063471-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261201T140000
 DTEND;TZID=Asia/Seoul:20261201T143000
 SUMMARY:[접수 시작] 잠원한강공원 축구장
@@ -436,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S151223153002877769-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 인재개발원 축구장 대관
@@ -459,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502151751379566-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
@@ -484,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502160848522070-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니

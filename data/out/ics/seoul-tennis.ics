@@ -17,1750 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261128081612524446-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 2번 코트 - 저녁
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 2번 코트 - 저녁\n접수 11/30(월) 20:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261128081612524446\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128081612524446
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 2번 코트 - 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128080339419457-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 2번 코트 - 주말\, 공휴일
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 2번 코트 - 주말\, 공휴일\n접수 11/30(월) 20:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261128080339419457\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128080339419457
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 2번 코트 - 주말\, 공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128082450507760-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 2번 코트 - 평일 주간
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 2번 코트 - 평일 주간\n접수 11/30(월) 20:00 ~ 12/31(목) 0
- 0:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
- rvation/selectReservView.do?rsv_svc_id=S261128082450507760\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128082450507760
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 2번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128081317792622-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 3번 코트 - 저녁
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 3번 코트 - 저녁\n접수 11/30(월) 20:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261128081317792622\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128081317792622
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 3번 코트 - 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128075933058921-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 3번 코트 - 주말\, 공휴일
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 3번 코트 - 주말\, 공휴일\n접수 11/30(월) 20:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261128075933058921\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128075933058921
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 3번 코트 - 주말\, 공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128082150724133-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 3번 코트 - 평일 주간
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 3번 코트 - 평일 주간\n접수 11/30(월) 20:00 ~ 12/31(목) 0
- 0:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
- rvation/selectReservView.do?rsv_svc_id=S261128082150724133\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128082150724133
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 3번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128080852781109-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 4번 코트 - 저녁
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 4번 코트 - 저녁\n접수 11/30(월) 20:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261128080852781109\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128080852781109
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 4번 코트 - 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128074949553327-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 4번 코트 - 주말\, 공휴일
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 4번 코트 - 주말\, 공휴일\n접수 11/30(월) 20:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261128074949553327\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128074949553327
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 4번 코트 - 주말\, 공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261128081901282221-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261130T200000
-DTEND;TZID=Asia/Seoul:20261130T203000
-SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
- 원 테니스장 4번 코트 - 평일 주간
-DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
- 스장 4번 코트 - 평일 주간\n접수 11/30(월) 20:00 ~ 12/31(목) 0
- 0:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
- rvation/selectReservView.do?rsv_svc_id=S261128081901282221\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
- 변북로 139 (자양동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261128081901282221
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
- 공원 테니스장 4번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129134152304407-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 3번 코트 - 주말\,공휴일
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 3번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/
- 31(목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr
- /web/reservation/selectReservView.do?rsv_svc_id=S261129134152304407\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129134152304407
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 3번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129132725569934-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 3번 코트 - 평일 저녁
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 3번 코트 - 평일 저녁\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129132725569934\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129132725569934
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 3번 코트 - 평일 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261123082950087389-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 3번 코트 - 평일 주간
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 3번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261123082950087389\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261123082950087389
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 3번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129134442640074-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 4번 코트 - 주말\,공휴일
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 4번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/
- 31(목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr
- /web/reservation/selectReservView.do?rsv_svc_id=S261129134442640074\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129134442640074
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 4번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129133100043207-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 4번 코트 - 평일 저녁
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 4번 코트 - 평일 저녁\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129133100043207\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129133100043207
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 4번 코트 - 평일 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129131557666326-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 4번 코트 - 평일 주간
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 4번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129131557666326\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129131557666326
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 4번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129134703671035-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 5번 코트 - 주말\,공휴일
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 5번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/
- 31(목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr
- /web/reservation/selectReservView.do?rsv_svc_id=S261129134703671035\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129134703671035
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 5번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129133340592739-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 5번 코트 - 평일 저녁
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 5번 코트 - 평일 저녁\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129133340592739\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129133340592739
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 5번 코트 - 평일 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129131917713623-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 5번 코트 - 평일 주간
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 5번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129131917713623\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129131917713623
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 5번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129134930428903-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 6번 코트 - 주말\,공휴일
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 6번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/
- 31(목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr
- /web/reservation/selectReservView.do?rsv_svc_id=S261129134930428903\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129134930428903
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 6번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129133624744006-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 6번 코트 - 평일 저녁
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 6번 코트 - 평일 저녁\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129133624744006\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129133624744006
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 6번 코트 - 평일 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129132206345040-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 6번 코트 - 평일 주간
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 6번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129132206345040\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129132206345040
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 6번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129135148740587-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 7번 코트 - 주말\,공휴일
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 7번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/
- 31(목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr
- /web/reservation/selectReservView.do?rsv_svc_id=S261129135148740587\n동
- 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
- 예약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129135148740587
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 7번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129133913505890-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 7번 코트 - 평일 저녁
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 7번 코트 - 평일 저녁\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129133913505890\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129133913505890
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 7번 코트 - 평일 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261129132444708277-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 광나루 한강공원 테니스장 광나루 한
- 강공원 테니스장 7번 코트 - 평일 주간
-DESCRIPTION:광나루 한강공원 테니스장 · 광나루 한강공원 
- 테니스장 7번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(
- 목) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261129132444708277\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:광나루 한강공원 테니스장 · 서울특별시 강동구 
- 암사동 637-6(광나루 한강공원 테니스장)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261129132444708277
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광나루 한강공원 테니스장 광나루 
- 한강공원 테니스장 7번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124082438458988-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
- 스장 2번 코트 저녁
-DESCRIPTION:난지한강테니스장 · 난지 한강공원 테니스장 2
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124082438458988\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:난지한강테니스장 · 서울특별시 마포구 한강난지
- 로 162(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124082438458988
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강테니스장 난지 한강공원 
- 테니스장 2번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124083535586191-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
- 스장 2번 코트 주말.공휴일
-DESCRIPTION:난지한강테니스장 · 난지 한강공원 테니스장 2
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124083535586191\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:난지한강테니스장 · 서울특별시 마포구 한강난지
- 로 162(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124083535586191
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강테니스장 난지 한강공원 
- 테니스장 2번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124084448905465-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
- 스장 2번 코트 평일
-DESCRIPTION:난지한강테니스장 · 난지 한강공원 테니스장 2
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124084448905465\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:난지한강테니스장 · 서울특별시 마포구 한강난지
- 로 162(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124084448905465
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강테니스장 난지 한강공원 
- 테니스장 2번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124083127314183-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
- 스장 3번 코트 저녁
-DESCRIPTION:난지한강테니스장 · 난지 한강공원 테니스장 3
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124083127314183\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:난지한강테니스장 · 서울특별시 마포구 한강난지
- 로 162(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124083127314183
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강테니스장 난지 한강공원 
- 테니스장 3번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124085140318389-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
- 스장 3번 코트 주말.공휴일
-DESCRIPTION:난지한강테니스장 · 난지 한강공원 테니스장 3
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124085140318389\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:난지한강테니스장 · 서울특별시 마포구 한강난지
- 로 162(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124085140318389
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강테니스장 난지 한강공원 
- 테니스장 3번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124081957247369-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 난지한강테니스장 난지 한강공원 테니
- 스장 3번 코트 평일
-DESCRIPTION:난지한강테니스장 · 난지 한강공원 테니스장 3
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124081957247369\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:난지한강테니스장 · 서울특별시 마포구 한강난지
- 로 162(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124081957247369
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지한강테니스장 난지 한강공원 
- 테니스장 3번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125193838106639-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 1번 코트 저녁
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 1
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125193838106639\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125193838106639
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 1번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125194845856930-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 1번 코트 주말.공휴일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 1
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261125194845856930\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125194845856930
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 1번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125192729971938-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 1번 코트 평일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 1
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125192729971938\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125192729971938
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 1번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125193613428478-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 2번 코트 저녁
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 2
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125193613428478\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125193613428478
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 2번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125194613253162-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 2번 코트 주말.공휴일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 2
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261125194613253162\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125194613253162
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 2번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125192410532561-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 2번 코트 평일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 2
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125192410532561\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125192410532561
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 2번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125193335146455-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 3번 코트 저녁
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 3
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125193335146455\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125193335146455
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 3번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125194339428809-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 3번 코트 주말.공휴일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 3
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261125194339428809\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125194339428809
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 3번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125192112383440-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 3번 코트 평일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 3
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125192112383440\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125192112383440
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 3번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125193008171700-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 4번 코트 저녁
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 4
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125193008171700\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125193008171700
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 4번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125194104071124-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 4번 코트 주말.공휴일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 4
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261125194104071124\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125194104071124
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 4번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261125191843566390-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 망원한강테니스장 망원 한강공원 테니
- 스장 4번 코트 평일
-DESCRIPTION:망원한강테니스장 · 망원 한강공원 테니스장 4
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261125191843566390\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:망원한강테니스장 · 서울특별시 마포구 마포나루
- 길 407(망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261125191843566390
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원한강테니스장 망원 한강공원 
- 테니스장 4번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124105201855709-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 1번 코트 저녁
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 1
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124105201855709\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105201855709
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 1번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124111545318126-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 1번 코트 주말.공휴일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 1
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124111545318126\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124111545318126
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 1번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110049168369-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 1번 코트 평일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 1
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124110049168369\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110049168369
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 1번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124104736694600-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 2번 코트 저녁
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 2
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124104736694600\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124104736694600
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 2번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110522229661-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 2번 코트 주말.공휴일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 2
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124110522229661\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110522229661
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 2번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124105832803829-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 2번 코트 평일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 2
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124105832803829\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105832803829
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 2번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124104517021851-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 3번 코트 저녁
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 3
- 번 코트 저녁\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124104517021851\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124104517021851
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 3번 코트 저녁
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124110326510210-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 3번 코트 주말.공휴일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 3
- 번 코트 주말.공휴일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261124110326510210\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124110326510210
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 3번 코트 주말.공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261124105434977392-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 잠원한강테니스장 잠원 한강공원 테니
- 스장 3번 코트 평일
-DESCRIPTION:잠원한강테니스장 · 잠원 한강공원 테니스장 3
- 번 코트 평일\n접수 12/1(화) 00:00 ~ 12/31(목) 00:01\n선정 방
- 법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectRe
- servView.do?rsv_svc_id=S261124105434977392\n동네코트 구독 캘린더
- 예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확
- 인하세요.
-LOCATION:잠원한강테니스장 · 서울특별시 서초구 잠원로 22
- 1-124(잠원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261124105434977392
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 잠원한강테니스장 잠원 한강공원 
- 테니스장 3번 코트 평일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261201104846095382-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 서울숲 서울숲 테니스장 평일 2027년
-DESCRIPTION:서울숲 · 서울숲 테니스장 평일 2027년\n접수 12/1
- (화) 00:00 ~ 12/31(금) 00:00\n선정 방법: 선착순\n예약: https://
- yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26120110
- 4846095382\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
- 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:서울숲 · 성수1가 1동685-20
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261201104846095382
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 서울숲 서울숲 테니스장 평일 2027년
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130111953534480-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 4번 코트 - 야간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 4번 코트 - 야간\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261130111953534480\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130111953534480
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 4번 코트 - 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130112649482344-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 4번 코트 - 주말\,공휴일
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 4번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/31(목
- ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
- eservation/selectReservView.do?rsv_svc_id=S261130112649482344\n동네코
- 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
- 사이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130112649482344
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 4번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261123105219546679-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 4번 코트 - 평일 주간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 4번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(목) 00
- :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
- vation/selectReservView.do?rsv_svc_id=S261123105219546679\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261123105219546679
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 4번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130111744916060-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 5번 코트 - 야간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 5번 코트 - 야간\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261130111744916060\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130111744916060
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 5번 코트 - 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130113005112404-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 5번 코트 - 주말\,공휴일
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 5번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/31(목
- ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
- eservation/selectReservView.do?rsv_svc_id=S261130113005112404\n동네코
- 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
- 사이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130113005112404
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 5번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130101109941672-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 5번 코트 - 평일 주간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 5번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/30(수) 00
- :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
- vation/selectReservView.do?rsv_svc_id=S261130101109941672\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130101109941672
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 5번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130111544661700-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 6번 코트 - 야간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 6번 코트 - 야간\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261130111544661700\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130111544661700
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 6번 코트 - 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130113330932121-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 6번 코트 - 주말\,공휴일
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 6번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/31(목
- ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
- eservation/selectReservView.do?rsv_svc_id=S261130113330932121\n동네코
- 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
- 사이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130113330932121
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 6번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130101749537784-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 6번 코트 - 평일 주간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 6번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(목) 00
- :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
- vation/selectReservView.do?rsv_svc_id=S261130101749537784\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130101749537784
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 6번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130110319590713-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 7번 코트 - 야간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 7번 코트 - 야간\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261130110319590713\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130110319590713
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 7번 코트 - 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130113810288838-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 7번 코트 - 주말\,공휴일
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 7번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/31(목
- ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
- eservation/selectReservView.do?rsv_svc_id=S261130113810288838\n동네코
- 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
- 사이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130113810288838
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 7번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130102044896593-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 7번 코트 - 평일 주간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 7번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(목) 00
- :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
- vation/selectReservView.do?rsv_svc_id=S261130102044896593\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130102044896593
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 7번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130105957288244-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 8번 코트 - 야간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 8번 코트 - 야간\n접수 12/1(화) 00:00 ~ 12/31(목) 00:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261130105957288244\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130105957288244
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 8번 코트 - 야간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130114107617575-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 8번 코트 - 주말\,공휴일
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 8번 코트 - 주말\,공휴일\n접수 12/1(화) 00:00 ~ 12/31(목
- ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
- eservation/selectReservView.do?rsv_svc_id=S261130114107617575\n동네코
- 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
- 사이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130114107617575
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 8번 코트 - 주말\,공휴일
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261130102259158183-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T000000
-DTEND;TZID=Asia/Seoul:20261201T003000
-SUMMARY:[접수 시작] 이촌 한강공원 테니스장 이촌 한강공
- 원 테니스장 8번 코트 - 평일 주간
-DESCRIPTION:이촌 한강공원 테니스장 · 이촌 한강공원 테니
- 스장 8번 코트 - 평일 주간\n접수 12/1(화) 00:00 ~ 12/31(목) 00
- :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
- vation/selectReservView.do?rsv_svc_id=S261130102259158183\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:이촌 한강공원 테니스장 · 서울특별시 용산구 용
- 산동6가 450-1
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261130102259158183
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 이촌 한강공원 테니스장 이촌 한강
- 공원 테니스장 8번 코트 - 평일 주간
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261026154937032676-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T090100
-DTEND;TZID=Asia/Seoul:20261201T093100
-SUMMARY:[접수 시작] 서울숲 서울숲 테니스장 주말 2027년
-DESCRIPTION:서울숲 · 서울숲 테니스장 주말 2027년\n접수 12/1
- (화) 09:01 ~ 12/31(금) 23:59\n선정 방법: 선착순\n예약: https://
- yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26102615
- 4937032676\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 
- 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:서울숲 · 성수1가 1동685-20
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261026154937032676
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 서울숲 서울숲 테니스장 주말 2027년
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261123093910516737-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T100000
-DTEND;TZID=Asia/Seoul:20261201T103000
-SUMMARY:[접수 시작] 망원나들목 테니스장 [주말-공휴일]12
- 월 망원나들목 2번 코트
-DESCRIPTION:망원나들목 테니스장 · [주말-공휴일]12월 망원
- 나들목 2번 코트\n접수 12/1(화) 10:00 ~ 12/31(목) 00:00\n선정 
- 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
- tReservView.do?rsv_svc_id=S261123093910516737\n동네코트 구독 캘린
- 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
- 확인하세요.
-LOCATION:망원나들목 테니스장 · 서울특별시 마포구 동교
- 로1길 53 (망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261123093910516737
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원나들목 테니스장 [주말-공휴일]
- 12월 망원나들목 2번 코트
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261123105408758256-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
-DTSTART;TZID=Asia/Seoul:20261201T100000
-DTEND;TZID=Asia/Seoul:20261201T103000
-SUMMARY:[접수 시작] 망원나들목 테니스장 [평일]12월 망원
- 나들목 2번 코트
-DESCRIPTION:망원나들목 테니스장 · [평일]12월 망원나들목 2
- 번 코트\n접수 12/1(화) 10:00 ~ 12/31(목) 00:00\n선정 방법: 선
- 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S261123105408758256\n동네코트 구독 캘린더예요. 
- 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:망원나들목 테니스장 · 서울특별시 마포구 동교
- 로1길 53 (망원동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261123105408758256
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 망원나들목 테니스장 [평일]12월 망
- 원나들목 2번 코트
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261124145841140299-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장1(토/일/공휴일)-2027
@@ -1785,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124142815528984-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장1(평일)-2027년 응봉
@@ -1810,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124151019781665-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장2(토/일/공휴일)-2027
@@ -1835,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261124144219321782-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261202T090000
 DTEND;TZID=Asia/Seoul:20261202T093000
 SUMMARY:[접수 시작] 응봉공원 테니스장2(평일)-2027년 응봉
@@ -1860,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230428115408736358-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261205T000000
 DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 1면 서
@@ -1885,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S230425174848455942-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261205T000000
 DTEND;TZID=Asia/Seoul:20261205T003000
 SUMMARY:[접수 시작] 서울에너지공사 목동 테니스장 2면 서
@@ -1910,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209114320063482-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -1935,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209113805666280-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -1960,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209113428581823-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 동부도로사업소 테니스장 동부 도로사
@@ -1985,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209112835449799-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
@@ -2009,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209112111674756-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
@@ -2033,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111926388896-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 야간
@@ -2057,7 +315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111433556358-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 주간
@@ -2081,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209111116163422-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
@@ -2106,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209104247346301-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
@@ -2131,7 +389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209105051151891-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 주말 및 
@@ -2156,7 +414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209104356909022-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 평일 주간
@@ -2181,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209115224554842-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -2206,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209115058182977-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -2231,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261209114853898214-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T000000
 DTEND;TZID=Asia/Seoul:20261210T003000
 SUMMARY:[접수 시작] 남부도로사업소 테니스장 남부 도로사
@@ -2256,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091044213488-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 2
@@ -2281,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090801225324-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 3
@@ -2306,7 +564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090529926456-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 4
@@ -2331,7 +589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130090300768940-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 7
@@ -2356,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130085901193914-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 8
@@ -2381,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130085455419805-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장 9
@@ -2406,7 +664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092558797180-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장2
@@ -2431,7 +689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092408123042-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장3
@@ -2456,7 +714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092156791491-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장4
@@ -2481,7 +739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091936223119-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장7
@@ -2506,7 +764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091712478582-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장8
@@ -2531,7 +789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130091333528093-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31 장충테니스장9
@@ -2556,7 +814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130094435967074-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 2
@@ -2581,7 +839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130094208034501-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 3
@@ -2606,7 +864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093915206949-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 4
@@ -2631,7 +889,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093618956063-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 7
@@ -2656,7 +914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130093317693434-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 8
@@ -2681,7 +939,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261130092817287437-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261210T100000
 DTEND;TZID=Asia/Seoul:20261210T103000
 SUMMARY:[접수 시작] 장충테니스장 12/16~12/31장충테니스장 9
@@ -2706,7 +964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502151751379566-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
@@ -2731,7 +989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190502160848522070-rcpt@dongne-court
-DTSTAMP:20261214T092807Z
+DTSTAMP:20261215T042207Z
 DTSTART;TZID=Asia/Seoul:20261215T100000
 DTEND;TZID=Asia/Seoul:20261215T103000
 SUMMARY:[접수 시작] 인재개발원 테니스장 인재개발원 테니
