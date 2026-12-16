@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T00:21",
+ "built": "2026-12-16T12:25",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -9,15 +9,15 @@
  },
  "stale": {
   "reservations": false,
-  "facilities": false,
-  "weather": true,
+  "facilities": true,
+  "weather": false,
   "air": false
  },
  "src_time": {
   "reservations": "2026-12-16T00:21",
   "facilities": "2026-12-14T17:42",
-  "weather": "2026-12-15T11:00",
-  "air": "2026-12-15T23:00"
+  "weather": "2026-12-16T11:00",
+  "air": "2026-12-16T11:00"
  },
  "sources": [
   {
@@ -156,8 +156,8 @@
    "송파구": "gu24",
    "강동구": "gu25"
   },
-  "events": 123,
+  "events": 118,
   "files": 182,
-  "nonempty": 45
+  "nonempty": 42
  }
 }
