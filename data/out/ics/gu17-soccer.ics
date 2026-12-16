@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261210145656358813-rcpt@dongne-court
-DTSTAMP:20261216T032507Z
+DTSTAMP:20261216T040215Z
 DTSTART;TZID=Asia/Seoul:20261215T130000
 DTEND;TZID=Asia/Seoul:20261215T133000
 SUMMARY:[접수 시작] 계남근린공원 (1월)계남근린공원 인조
@@ -38,6 +38,206 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 계남근린공원 (1월)계남근린공원 인
  조잔디 축구장(등록팀 추첨제)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215071537416161-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027년 
+ 고척스카이돔 야외 축구장(1분기)
+DESCRIPTION:고척스카이돔 · [평일새벽.야간] 2027년 고척스
+ 카이돔 야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 1
+ 8:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
+ rvation/selectReservView.do?rsv_svc_id=S261215071537416161\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215071537416161
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027
+ 년 고척스카이돔 야외 축구장(1분기)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S260622104623512626-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027년 
+ 고척스카이돔 풋살구장(공통) (1월)
+DESCRIPTION:고척스카이돔 · [평일새벽.야간] 2027년 고척스
+ 카이돔 풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일)
+  18:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/re
+ servation/selectReservView.do?rsv_svc_id=S260622104623512626\n동네코트
+  구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S260622104623512626
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027
+ 년 고척스카이돔 풋살구장(공통) (1월)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215065752969666-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [평일주간] 2027년 고척스
+ 카이돔 야외 축구장(1분기)
+DESCRIPTION:고척스카이돔 · [평일주간] 2027년 고척스카이돔
+  야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261215065752969666\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215065752969666
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [평일주간] 2027년 고
+ 척스카이돔 야외 축구장(1분기)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S260622103128958995-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [평일주간] 2027년 고척스
+ 카이돔 풋살구장(공통) (1월)
+DESCRIPTION:고척스카이돔 · [평일주간] 2027년 고척스카이돔
+  풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S260622103128958995\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S260622103128958995
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [평일주간] 2027년 고
+ 척스카이돔 풋살구장(공통) (1월)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215092812621923-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027년 
+ 고척스카이돔 야외 축구장(1분기)
+DESCRIPTION:고척스카이돔 · [휴일새벽.야간] 2027년 고척스
+ 카이돔 야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 1
+ 8:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
+ rvation/selectReservView.do?rsv_svc_id=S261215092812621923\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215092812621923
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027
+ 년 고척스카이돔 야외 축구장(1분기)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S260622131318569609-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027년 
+ 고척스카이돔 풋살구장(공통) (1월)
+DESCRIPTION:고척스카이돔 · [휴일새벽.야간] 2027년 고척스
+ 카이돔 풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일)
+  18:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/re
+ servation/selectReservView.do?rsv_svc_id=S260622131318569609\n동네코트
+  구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S260622131318569609
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027
+ 년 고척스카이돔 풋살구장(공통) (1월)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215085359363917-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고척스
+ 카이돔 야외 축구장(1분기)
+DESCRIPTION:고척스카이돔 · [휴일주간] 2027년 고척스카이돔
+  야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n선
+ 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
+ electReservView.do?rsv_svc_id=S261215085359363917\n동네코트 구독 캘
+ 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
+  확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215085359363917
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고
+ 척스카이돔 야외 축구장(1분기)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S260622130237257613-rcpt@dongne-court
+DTSTAMP:20261216T040215Z
+DTSTART;TZID=Asia/Seoul:20261216T100000
+DTEND;TZID=Asia/Seoul:20261216T103000
+SUMMARY:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고척스
+ 카이돔 풋살구장(공통) (1월)
+DESCRIPTION:고척스카이돔 · [휴일주간] 2027년 고척스카이돔
+  풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S260622130237257613\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
+ 척동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S260622130237257613
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고
+ 척스카이돔 풋살구장(공통) (1월)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
