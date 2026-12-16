@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T18:12",
+ "built": "2026-12-16T18:29",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -14,7 +14,7 @@
   "air": false
  },
  "src_time": {
-  "reservations": "2026-12-16T13:02",
+  "reservations": "2026-12-16T18:29",
   "facilities": "2026-12-14T17:42",
   "weather": "2026-12-16T11:00",
   "air": "2026-12-16T17:00"
