@@ -16,4 +16,29 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261218153114516651-rcpt@dongne-court
+DTSTAMP:20261218T153304Z
+DTSTART;TZID=Asia/Seoul:20261221T090000
+DTEND;TZID=Asia/Seoul:20261221T093000
+SUMMARY:[접수 시작] 신목동역사내 스크린파크골프 신목동
+ 역 레저로 스크린파크골프 이용예약
+DESCRIPTION:신목동역사내 스크린파크골프 · 신목동역 레저
+ 로 스크린파크골프 이용예약\n접수 12/21(월) 09:00 ~ 12/18(
+ 토) 21:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261218153114516651\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:신목동역사내 스크린파크골프 · 서울특별시 양천
+ 구 목동중앙로 지하217(목동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261218153114516651
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신목동역사내 스크린파크골프 신목
+ 동역 레저로 스크린파크골프 이용예약
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
