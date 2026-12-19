@@ -16,18 +16,18 @@
   "count": 661
  },
  "weather": {
-  "ok": false,
+  "ok": true,
   "mode": "online",
-  "tried": "2026-12-19T08:31",
-  "last_ok": "2026-12-18T23:35",
-  "note": "요청 실패: https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=***&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261219&base_time=0800&nx=56&ny=127 (<urlopen error timed",
+  "tried": "2026-12-19T22:51",
+  "last_ok": "2026-12-19T22:51",
+  "note": "",
   "count": 33
  },
  "air": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-19T08:33",
-  "last_ok": "2026-12-19T08:33",
+  "tried": "2026-12-19T22:51",
+  "last_ok": "2026-12-19T22:51",
   "note": "",
   "count": 25
  }
