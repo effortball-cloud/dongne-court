@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261210145656358813-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261215T130000
 DTEND;TZID=Asia/Seoul:20261215T133000
 SUMMARY:[접수 시작] 계남근린공원 (1월)계남근린공원 인조
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215071537416161-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027년 
@@ -68,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S260622104623512626-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027년 
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215065752969666-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [평일주간] 2027년 고척스
@@ -118,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S260622103128958995-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [평일주간] 2027년 고척스
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215092812621923-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027년 
@@ -168,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S260622131318569609-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027년 
@@ -193,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215085359363917-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고척스
@@ -218,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S260622130237257613-rcpt@dongne-court
-DTSTAMP:20261219T225908Z
+DTSTAMP:20261219T234943Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고척스
@@ -238,6 +238,578 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고
  척스카이돔 풋살구장(공통) (1월)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093951599585-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261220T070000
+DTEND;TZID=Asia/Seoul:20261220T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스실내C코트
+ (평일야간/주말)
+DESCRIPTION:계남근린공원 · 1월계남테니스실내C코트(평일
+ 야간/주말)\n접수 12/20(일) 07:00 ~ 1/31(일) 23:00\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261208093951599585\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093951599585
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스실내C
+ 코트(평일야간/주말)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093805517931-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261220T070000
+DTEND;TZID=Asia/Seoul:20261220T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스실내C코트
+ (평일주간)
+DESCRIPTION:계남근린공원 · 1월계남테니스실내C코트(평일
+ 주간)\n접수 12/20(일) 07:00 ~ 1/31(일) 23:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261208093805517931\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093805517931
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스실내C
+ 코트(평일주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208094329420496-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261220T070000
+DTEND;TZID=Asia/Seoul:20261220T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스야외코트(
+ 평일 06시~08시\,주말 08시~18시)
+DESCRIPTION:계남근린공원 · 1월계남테니스야외코트(평일 06
+ 시~08시\,주말 08시~18시)\n접수 12/20(일) 07:00 ~ 1/31(일) 23:00\
+ n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservati
+ on/selectReservView.do?rsv_svc_id=S261208094329420496\n동네코트 구독
+  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
+ 에서 확인하세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208094329420496
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스야외코
+ 트(평일 06시~08시\,주말 08시~18시)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093128157778-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스실내A코트
+ (평일야간/주말)
+DESCRIPTION:계남근린공원 · 1월계남테니스실내A코트(평일
+ 야간/주말)\n접수 12/25(금) 07:00 ~ 1/31(일) 23:00\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261208093128157778\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093128157778
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스실내A
+ 코트(평일야간/주말)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208092826136388-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스실내A코트
+ (평일주간)
+DESCRIPTION:계남근린공원 · 1월계남테니스실내A코트(평일
+ 주간)\n접수 12/25(금) 07:00 ~ 1/31(일) 23:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261208092826136388\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208092826136388
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스실내A
+ 코트(평일주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093554987185-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스실내B코트
+ (평일야간/주말)
+DESCRIPTION:계남근린공원 · 1월계남테니스실내B코트(평일
+ 야간/주말)\n접수 12/25(금) 07:00 ~ 1/31(일) 23:00\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261208093554987185\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093554987185
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스실내B
+ 코트(평일야간/주말)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093358688682-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스실내B코트
+ (평일주간)
+DESCRIPTION:계남근린공원 · 1월계남테니스실내B코트(평일
+ 주간)\n접수 12/25(금) 07:00 ~ 1/31(일) 23:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261208093358688682\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093358688682
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스실내B
+ 코트(평일주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208094521468418-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스야외코트(
+ 평일 08시~18시)
+DESCRIPTION:계남근린공원 · 1월계남테니스야외코트(평일 08
+ 시~18시)\n접수 12/25(금) 07:00 ~ 1/31(일) 23:00\n선정 방법: 선
+ 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
+ .do?rsv_svc_id=S261208094521468418\n동네코트 구독 캘린더예요. 
+ 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
+ 요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208094521468418
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스야외코
+ 트(평일 08시~18시)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208100715282965-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 계남근린공원 1월계남테니스야외코트(
+ 평일 18시~22시\, 주말 06시~08시\,18시~20시)
+DESCRIPTION:계남근린공원 · 1월계남테니스야외코트(평일 18
+ 시~22시\, 주말 06시~08시\,18시~20시)\n접수 12/25(금) 07:00 ~ 1/
+ 31(일) 23:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr
+ /web/reservation/selectReservView.do?rsv_svc_id=S261208100715282965\n동
+ 네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 
+ 예약 사이트에서 확인하세요.
+LOCATION:계남근린공원 · 서울 구로구 고척동 산6-1 계남근
+ 린공원
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208100715282965
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 계남근린공원 1월계남테니스야외코
+ 트(평일 18시~22시\, 주말 06시~08시\,18시~20시)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208122235375686-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 주말 B코트 야간 접수(17시~21시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 주말 B코
+ 트 야간 접수(17시~21시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208122235375686\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208122235375686
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 주말 B코트 야간 접수(17시~21시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208121604447934-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 주말 B코트 주간 접수(07시~09시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 주말 B코
+ 트 주간 접수(07시~09시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208121604447934\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208121604447934
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 주말 B코트 주간 접수(07시~09시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208121920658016-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 주말 B코트 주간 접수(09시~17시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 주말 B코
+ 트 주간 접수(09시~17시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208121920658016\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208121920658016
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 주말 B코트 주간 접수(09시~17시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208123727244926-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 주말 C코트 야간 접수(17시~21시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 주말 C코
+ 트 야간 접수(17시~21시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208123727244926\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208123727244926
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 주말 C코트 야간 접수(17시~21시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208122709891900-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 주말 C코트 주간 접수(07시~09시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 주말 C코
+ 트 주간 접수(07시~09시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208122709891900\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208122709891900
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 주말 C코트 주간 접수(07시~09시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208123333777048-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 주말 C코트 주간 접수(09시~17시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 주말 C코
+ 트 주간 접수(09시~17시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208123333777048\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208123333777048
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 주말 C코트 주간 접수(09시~17시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208092629940613-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 B코트 야간 접수(19시~21시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 B코
+ 트 야간 접수(19시~21시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208092629940613\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208092629940613
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 B코트 야간 접수(19시~21시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208085452178158-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 B코트 주간 접수(07시~09시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 B코
+ 트 주간 접수(07시~09시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208085452178158\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208085452178158
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 B코트 주간 접수(07시~09시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208090919738734-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 B코트 주간 접수(09시~17시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 B코
+ 트 주간 접수(09시~17시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208090919738734\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208090919738734
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 B코트 주간 접수(09시~17시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208091246684185-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 B코트 주간 접수(17시~19시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 B코
+ 트 주간 접수(17시~19시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208091246684185\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208091246684185
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 B코트 주간 접수(17시~19시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208094229758994-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 C코트 야간 접수(19시~21시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 C코
+ 트 야간 접수(19시~21시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208094229758994\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208094229758994
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 C코트 야간 접수(19시~21시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093109436963-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 C코트 주간 접수(07시~09시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 C코
+ 트 주간 접수(07시~09시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208093109436963\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093109436963
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 C코트 주간 접수(07시~09시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093430185310-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 C코트 주간 접수(09시~17시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 C코
+ 트 주간 접수(09시~17시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208093430185310\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093430185310
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 C코트 주간 접수(09시~17시 )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261208093847009193-rcpt@dongne-court
+DTSTAMP:20261219T234943Z
+DTSTART;TZID=Asia/Seoul:20261225T070000
+DTEND;TZID=Asia/Seoul:20261225T073000
+SUMMARY:[접수 시작] 신도림테니스장 신도림테니스장 1월 
+ 평일 C코트 주간 접수(17시~19시 )
+DESCRIPTION:신도림테니스장 · 신도림테니스장 1월 평일 C코
+ 트 주간 접수(17시~19시 )\n접수 12/25(금) 07:00 ~ 1/31(일) 21:00
+ \n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservat
+ ion/selectReservView.do?rsv_svc_id=S261208093847009193\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:신도림테니스장 · 서울특별시 구로구 경인로67길 
+ 149 (신도림동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261208093847009193
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 신도림테니스장 신도림테니스장 1
+ 월 평일 C코트 주간 접수(17시~19시 )
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
