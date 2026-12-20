@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-14T17:42",
+ "fetched": "2026-12-21T07:42",
  "mode": "online",
  "raw_counts": {
-  "kspo_faci": 22403,
+  "kspo_faci": 22405,
   "kspo_badminton": 9666
  },
  "rows": [
@@ -854,22 +854,6 @@
    "example": false
   },
   {
-   "id": "k_2baa108255",
-   "src": "kspo_faci",
-   "name": "한강공원이촌축구교육장",
-   "type": "축구장",
-   "sp": "soccer",
-   "io": null,
-   "addr": "한강공원 이촌 축구교육장",
-   "ll": null,
-   "gu": "용산구",
-   "tel": null,
-   "home": null,
-   "owner": "지자체",
-   "base": "20161231",
-   "example": false
-  },
-  {
    "id": "k_d1d10cc070",
    "src": "kspo_faci",
    "name": "내곡동체육시설",
@@ -924,6 +908,22 @@
    "home": "http://www.gssi.or.kr/",
    "owner": "지자체",
    "base": "20000929",
+   "example": false
+  },
+  {
+   "id": "k_2baa108255",
+   "src": "kspo_faci",
+   "name": "한강공원이촌축구교육장",
+   "type": "축구장",
+   "sp": "soccer",
+   "io": null,
+   "addr": "한강공원 이촌 축구교육장",
+   "ll": null,
+   "gu": "용산구",
+   "tel": null,
+   "home": null,
+   "owner": "지자체",
+   "base": "20161231",
    "example": false
   },
   {
@@ -1130,22 +1130,6 @@
    "example": false
   },
   {
-   "id": "k_4e3db8ca52",
-   "src": "kspo_faci",
-   "name": "현저동테니스장",
-   "type": "테니스장",
-   "sp": "tennis",
-   "io": null,
-   "addr": null,
-   "ll": null,
-   "gu": "서대문구",
-   "tel": null,
-   "home": null,
-   "owner": "지자체",
-   "base": "20161231",
-   "example": false
-  },
-  {
    "id": "k_748784a837",
    "src": "kspo_faci",
    "name": "서울곰두리체육센터",
@@ -1178,6 +1162,22 @@
    "home": null,
    "owner": "지자체",
    "base": "20040302",
+   "example": false
+  },
+  {
+   "id": "k_4e3db8ca52",
+   "src": "kspo_faci",
+   "name": "현저동테니스장",
+   "type": "테니스장",
+   "sp": "tennis",
+   "io": null,
+   "addr": null,
+   "ll": null,
+   "gu": "서대문구",
+   "tel": null,
+   "home": null,
+   "owner": "지자체",
+   "base": "20161231",
    "example": false
   },
   {
@@ -6078,22 +6078,22 @@
    "example": false
   },
   {
-   "id": "k_7a48064160",
+   "id": "k_374578d175",
    "src": "kspo_faci",
    "name": "당산 배드민턴장",
    "type": "간이운동장",
    "sp": "badminton",
    "io": null,
-   "addr": "서울특별시 영등포구 국회대로38길 8 (당산동3가)",
+   "addr": "서울특별시 영등포구 국회대로 584 (당산동3가)",
    "ll": [
-    37.535694,
-    126.90479
+    37.52697,
+    126.89886
    ],
    "gu": "영등포구",
-   "tel": null,
+   "tel": "02-2670-3522",
    "home": null,
    "owner": "지자체",
-   "base": "20170621",
+   "base": "19000101",
    "example": false
   },
   {
