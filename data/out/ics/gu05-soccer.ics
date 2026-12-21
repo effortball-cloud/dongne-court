@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261204130157320750-rcpt@dongne-court
-DTSTAMP:20261220T232132Z
+DTSTAMP:20261221T002038Z
 DTSTART;TZID=Asia/Seoul:20261216T100000
 DTEND;TZID=Asia/Seoul:20261216T103000
 SUMMARY:[접수 시작] 광장동 다목적구장(풋살장) 광장동 다
@@ -38,6 +38,108 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 광장동 다목적구장(풋살장) 광장동 
  다목적구장(풋살장) 대관(1월)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215142115214838-rcpt@dongne-court
+DTSTAMP:20261221T002038Z
+DTSTART;TZID=Asia/Seoul:20261221T100000
+DTEND;TZID=Asia/Seoul:20261221T103000
+SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
+ 린이대공원 인조잔디축구장 2027년 1월 토일공휴일(야간)
+DESCRIPTION:서울어린이대공원 잔디축구장 · 서울어린이대
+ 공원 인조잔디축구장 2027년 1월 토일공휴일(야간)\n접수 
+ 12/21(월) 10:00 ~ 1/29(금) 23:59\n선정 방법: 선착순\n예약: http
+ s://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2612
+ 15142115214838\n동네코트 구독 캘린더예요. 접수 시각은 바
+ 뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울어린이대공원 잔디축구장 · 서울 광진구 능
+ 동 18
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215142115214838
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울어린이대공원 잔디축구장 서울
+ 어린이대공원 인조잔디축구장 2027년 1월 토일공휴일(야
+ 간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215140057958367-rcpt@dongne-court
+DTSTAMP:20261221T002038Z
+DTSTART;TZID=Asia/Seoul:20261221T100000
+DTEND;TZID=Asia/Seoul:20261221T103000
+SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
+ 린이대공원 인조잔디축구장 2027년 1월 토일공휴일(주간)
+DESCRIPTION:서울어린이대공원 잔디축구장 · 서울어린이대
+ 공원 인조잔디축구장 2027년 1월 토일공휴일(주간)\n접수 
+ 12/21(월) 10:00 ~ 1/29(금) 23:59\n선정 방법: 선착순\n예약: http
+ s://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2612
+ 15140057958367\n동네코트 구독 캘린더예요. 접수 시각은 바
+ 뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울어린이대공원 잔디축구장 · 서울 광진구 능
+ 동 18
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215140057958367
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울어린이대공원 잔디축구장 서울
+ 어린이대공원 인조잔디축구장 2027년 1월 토일공휴일(주
+ 간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261215134844174585-rcpt@dongne-court
+DTSTAMP:20261221T002038Z
+DTSTART;TZID=Asia/Seoul:20261221T100000
+DTEND;TZID=Asia/Seoul:20261221T103000
+SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
+ 린이대공원 인조잔디축구장 2027년 1월 평일(야간)
+DESCRIPTION:서울어린이대공원 잔디축구장 · 서울어린이대
+ 공원 인조잔디축구장 2027년 1월 평일(야간)\n접수 12/21(월
+ ) 10:00 ~ 1/29(금) 23:59\n선정 방법: 선착순\n예약: https://yeyak
+ .seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2612151348441
+ 74585\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 
+ 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울어린이대공원 잔디축구장 · 서울 광진구 능
+ 동 18
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261215134844174585
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울어린이대공원 잔디축구장 서울
+ 어린이대공원 인조잔디축구장 2027년 1월 평일(야간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261211183008803431-rcpt@dongne-court
+DTSTAMP:20261221T002038Z
+DTSTART;TZID=Asia/Seoul:20261221T100000
+DTEND;TZID=Asia/Seoul:20261221T103000
+SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
+ 린이대공원 인조잔디축구장 2027년 1월 평일(주간)
+DESCRIPTION:서울어린이대공원 잔디축구장 · 서울어린이대
+ 공원 인조잔디축구장 2027년 1월 평일(주간)\n접수 12/21(월
+ ) 10:00 ~ 1/29(금) 23:59\n선정 방법: 선착순\n예약: https://yeyak
+ .seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S2612111830088
+ 03431\n동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 
+ 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울어린이대공원 잔디축구장 · 서울 광진구 능
+ 동 18
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261211183008803431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울어린이대공원 잔디축구장 서울
+ 어린이대공원 인조잔디축구장 2027년 1월 평일(주간)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
