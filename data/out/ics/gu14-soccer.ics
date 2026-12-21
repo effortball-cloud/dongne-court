@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S210409130727046749-rcpt@dongne-court
-DTSTAMP:20261221T172851Z
+DTSTAMP:20261221T183210Z
 DTSTART;TZID=Asia/Seoul:20261214T090000
 DTEND;TZID=Asia/Seoul:20261214T093000
 SUMMARY:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공휴일
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261214100345043488-rcpt@dongne-court
-DTSTAMP:20261221T172851Z
+DTSTAMP:20261221T183210Z
 DTSTART;TZID=Asia/Seoul:20261215T130000
 DTEND;TZID=Asia/Seoul:20261215T133000
 SUMMARY:[접수 시작] 서울특별시 산악문화체험센터 1월 [공
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261214093435711783-rcpt@dongne-court
-DTSTAMP:20261221T172851Z
+DTSTAMP:20261221T183210Z
 DTSTART;TZID=Asia/Seoul:20261215T130000
 DTEND;TZID=Asia/Seoul:20261215T133000
 SUMMARY:[접수 시작] 서울특별시 산악문화체험센터 1월 [평
@@ -92,6 +92,29 @@ ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 서울특별시 산악문화체험센터 1월 [
  평일]월드컵난지천공원 풋살장 대여 - 12월15일(화) 오후1
  시 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261221103412541339-rcpt@dongne-court
+DTSTAMP:20261221T183210Z
+DTSTART;TZID=Asia/Seoul:20261221T104000
+DTEND;TZID=Asia/Seoul:20261221T111000
+SUMMARY:[접수 시작] 서울월드컵경기장 test(예약금지)-보조
+ 추첨
+DESCRIPTION:서울월드컵경기장 · test(예약금지)-보조추첨\n
+ 접수 12/21(월) 10:40 ~ 12/31(목) 10:46\n선정 방법: 추첨\n예약:
+  https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=
+ S261221103412541339\n동네코트 구독 캘린더예요. 접수 시각은
+  바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:서울월드컵경기장 · 서울 마포구 성산동 499
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261221103412541339
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울월드컵경기장 test(예약금지)-보
+ 조추첨
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

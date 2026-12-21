@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:XML-무학봉2-rcpt@dongne-court
-DTSTAMP:20261221T172851Z
+DTSTAMP:20261221T183210Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(농구장)
@@ -41,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-대체육관(농구)-rcpt@dongne-court
-DTSTAMP:20261221T172851Z
+DTSTAMP:20261221T183210Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 충무스포츠센터 농구장 [서울 중구] 충
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원3-rcpt@dongne-court
-DTSTAMP:20261221T172851Z
+DTSTAMP:20261221T183210Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
@@ -84,6 +84,31 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 훈련원공원종합체육관 종합체육관 
  훈련원공원종합체육관 종합체육관(농구)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S250116161456124384-rcpt@dongne-court
+DTSTAMP:20261221T183210Z
+DTSTART;TZID=Asia/Seoul:20261222T100000
+DTEND;TZID=Asia/Seoul:20261222T103000
+SUMMARY:[접수 시작] 서울교육문화센터 실내체육관 서울교
+ 육문화센터 실내체육관(농구장)
+DESCRIPTION:서울교육문화센터 실내체육관 · 서울교육문화
+ 센터 실내체육관(농구장)\n접수 12/22(화) 10:00 ~ 1/31(일) 19:
+ 00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reserv
+ ation/selectReservView.do?rsv_svc_id=S250116161456124384\n동네코트 구
+ 독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이
+ 트에서 확인하세요.
+LOCATION:서울교육문화센터 실내체육관 · 서울특별시 성동
+ 구 천호대로78길 15-48(용답동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S250116161456124384
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 서울교육문화센터 실내체육관 서울
+ 교육문화센터 실내체육관(농구장)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

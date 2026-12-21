@@ -16,4 +16,28 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261221083111277456-rcpt@dongne-court
+DTSTAMP:20261221T183210Z
+DTSTART;TZID=Asia/Seoul:20261220T000000
+DTEND;TZID=Asia/Seoul:20261220T003000
+SUMMARY:[접수 시작] 보라매공원 보라매테니스장 2번코트 
+ 평일 주간
+DESCRIPTION:보라매공원 · 보라매테니스장 2번코트 평일 주
+ 간\n접수 12/20(일) 00:00 ~ 1/31(일) 00:00\n선정 방법: 선착순\n
+ 예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_
+ svc_id=S261221083111277456\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:보라매공원 · 서울특별시 동작구 여의대방로20길 
+ 25(신대방동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261221083111277456
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 보라매공원 보라매테니스장 2번코
+ 트 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
