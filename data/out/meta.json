@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T01:26",
+ "built": "2026-12-23T09:21",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -10,14 +10,14 @@
  "stale": {
   "reservations": false,
   "facilities": true,
-  "weather": true,
+  "weather": false,
   "air": false
  },
  "src_time": {
   "reservations": "2026-12-23T01:26",
   "facilities": "2026-12-21T07:42",
-  "weather": "2026-12-22T08:00",
-  "air": "2026-12-22T23:00"
+  "weather": "2026-12-23T08:00",
+  "air": "2026-12-23T08:00"
  },
  "sources": [
   {
@@ -81,14 +81,14 @@
   "geocode": {
    "master": {
     "missing": 99,
-    "cached": 46,
-    "called": 53,
+    "cached": 99,
+    "called": 0,
     "found": 41
    },
    "reservation": {
     "missing": 24,
-    "cached": 5,
-    "called": 19,
+    "cached": 24,
+    "called": 0,
     "found": 5
    },
    "rest": {
