@@ -270,7 +270,7 @@ function cardHTML(f, opts = {}) {
     ${tags(f)}
     ${opts.note ? `<p class="warnline">${opts.note}</p>` : ""}
     <div class="acts">${acts.join("")}</div>
-    ${curatedBox(f)}${res}${wxBox(f)}
+    ${liveBox(f)}${curatedBox(f)}${res}${wxBox(f)}
     ${kv.length ? `<div class="sec"><h4>시설 정보</h4><dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl></div>` : ""}
     <div class="foot">${f.mine ? `<div class="btns" style="margin:8px 0"><button class="btn sm" data-mine-edit="${esc(f.id)}">${ico("edit")}고치기</button><button class="btn sm" data-mine-del="${esc(f.id)}">${ico("trash")}지우기</button></div>`
         : `<button class="linkbtn" data-report="${esc(f.id)}">${ico("flag")}정보가 틀렸어요</button>`}
@@ -503,7 +503,7 @@ function makeMap() {
     map.addLayer(cluster);
     L.control.zoom({position: "bottomright"}).addTo(map);
     map.on("click", () => closeSheet());
-    map.fitBounds(SEOUL_VIEW, {paddingTopLeft: [8, 150], paddingBottomRight: [8, 210]});
+    map.fitBounds(SEOUL_VIEW, innerWidth >= 1000 ? {paddingTopLeft: [432, 16], paddingBottomRight: [16, 16]} : {paddingTopLeft: [8, 150], paddingBottomRight: [8, 210]});
   }
 }
 function initMap() {
@@ -594,6 +594,17 @@ function calItems() {
   else out.sort((a, b) => ((a.s.re || "9") < (b.s.re || "9") ? -1 : 1));
   return out;
 }
+// 같은 시설·같은 시각에 열리는(닫히는) 코트들은 한 줄로
+function calGroups(items) {
+  const by = new Map();
+  items.forEach(x => {
+    const k = x.f.id + "|" + (CF.mode === "soon" ? x.s.rb : x.s.re);
+    by.has(k) ? by.get(k).all.push(x.s) : by.set(k, {...x, all: [x.s]});
+  });
+  return [...by.values()];
+}
+// 예약 이름에서 시설 이름은 빼고, 괄호는 통째로 다음 줄로 넘어가게
+const svcName = (s, f) => esc(s.n.replace(f.n, "").replace(/^[\s\-·]+/, "") || s.n).replace(/\(/g, "<wbr>(");
 function weekLabel(d) {
   const today = kstNow().slice(0, 10), n = dayDiff(today, d);
   const toSun = (7 - dowOf(today)) % 7;          // 이번 주 = 오늘~일요일
@@ -601,14 +612,14 @@ function weekLabel(d) {
 }
 function renderCal() {
   if (!D) return;
-  const items = calItems();
+  const items = calItems(), groups = calGroups(items);
   $$("#calSeg button").forEach(b => b.classList.toggle("on", b.dataset.m === CF.mode));
   const allOn = Object.keys(SP).every(k => CF.sp.has(k));
   $$("#calChips .chip").forEach(ch => ch.classList.toggle("on", ch.dataset.all ? allOn : (!allOn && CF.sp.has(ch.dataset.k))));
-  $("#calCount").innerHTML = `<b>${num(items.length)}건</b>, ${CF.mode === "soon" ? "접수 시작이 빠른 순이에요" : "마감이 가까운 순이에요"}`;
+  $("#calCount").innerHTML = `<b>${num(new Set(groups.map(g => g.f.id)).size)}곳</b> 예약 ${num(items.length)}건, ${CF.mode === "soon" ? "접수 시작이 빠른 순이에요" : "마감이 가까운 순이에요"}`;
   // 접수 예정: 이번 주 / 다음 주 / 그 뒤 → 왼쪽 날짜 칸 + 오른쪽 그날 접수. 줄을 누르면 시설 카드
   let html = "", lastWk = "", lastDay = "", open = false;
-  items.slice(0, 300).forEach(({f, s, st}) => {
+  groups.slice(0, 150).forEach(({f, s, st, all}) => {
     if (CF.mode === "soon") {
       const day = s.rb.slice(0, 10), wk = weekLabel(day);
       if (day !== lastDay) {
@@ -623,15 +634,18 @@ function renderCal() {
     const top = CF.mode === "soon" ? `<div class="t"><b>${esc(s.rb.slice(11, 16))}</b> 접수 시작</div>`
       : `<div class="t"><b>마감 ${esc(when(s.re))}</b>${s.re ? `, ${Math.max(0, dayDiff(kstNow(), s.re))}일 남음` : ""}</div>`;
     const canCal = st === "soon" || (s.re && dayDiff(kstNow(), s.re) <= 45);
-    const sub = [s.n, guOf(f), s.pay, s.sel].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join("");
+    const one = all.length === 1;
+    const sub = [guOf(f), s.pay, s.sel].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join("");
     html += `<div class="crow" data-open="${esc(f.id)}" role="button" tabindex="0">${top}
       <div class="f c-${spKey(s.sp)}"><span class="sw" aria-hidden="true"></span>${esc(f.n)}</div>
-      <div class="s">${sub}</div>
-      <div class="btns">${url ? `<a class="btn sm" href="${esc(url)}" target="_blank" rel="noopener">예약 사이트${ico("ext", "s")}</a>` : ""}
+      <div class="s">${one ? `<span>${svcName(s, f)}</span>` : ""}${sub}</div>
+      ${one ? "" : `<details class="svcs"><summary>예약 ${num(all.length)}건 펼치기</summary><ul>${all.map(x => {
+        const u = safeUrl(x.url); return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${svcName(x, f)}</a>` : svcName(x, f)}</li>`; }).join("")}</ul></details>`}
+      <div class="btns">${one && url ? `<a class="btn sm" href="${esc(url)}" target="_blank" rel="noopener">예약 사이트${ico("ext", "s")}</a>` : ""}
         ${canCal ? `<button class="btn sm" data-ics="${esc(s.id)}" data-fid="${esc(f.id)}" ${st === "open" ? 'data-end="1"' : ""}>${ico("calplus")}${st === "open" ? "마감 알림" : "캘린더에 넣기"}</button>` : ""}</div></div>`;
   });
   if (open) html += `</div></div>`;
-  if (items.length > 300) html += `<p class="tiny">앞의 300건만 보여요. 종목이나 지역으로 좁혀 보세요.</p>`;
+  if (groups.length > 150) html += `<p class="tiny">앞의 150곳만 보여요. 종목이나 지역으로 좁혀 보세요.</p>`;
   $("#calList").innerHTML = html || emptyHTML(CF.mode === "soon" ? "앞으로 접수가 시작되는 예약이 없어요" : "지금 접수중인 예약이 없어요", "종목이나 지역을 바꿔 보세요.", "", "cal");
   const soonN = CF.mode === "soon" ? Math.min(items.length, 50) : 0;
   $("#calAllBox").innerHTML = soonN > 1 ? `<button class="btn p" data-ics-all="1">${ico("calplus")}이 목록 ${num(soonN)}건을 한꺼번에 캘린더에 넣기</button>` : "";
@@ -661,6 +675,98 @@ function subHTML() {
     <ol class="steps"><li>아이폰: 첫 버튼을 누르고 <b>구독</b>을 누르세요.</li>
       <li>안드로이드: 구글 캘린더 버튼이 안 열리면 주소를 복사해 컴퓨터의 구글 캘린더 <b>다른 캘린더 → URL로 추가</b>에 붙여 넣으세요. 폰에도 같이 들어와요.</li></ol>
     <p class="tiny">캘린더 앱이 몇 시간마다 다시 읽어서 새 일정이 늦게 보일 수 있어요. 그만 받으려면 캘린더 앱에서 이 캘린더를 지우면 돼요.</p></div>`;
+}
+// ── 자리·접수 알림(웹 푸시)과 지금 상태: live/ Worker ──
+const LIVE = cfg(CFG.LIVE_URL);
+let liveState = null, wants = store.get("wants", {}), quiet = store.get("quiet", true);
+const canPush = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+const standalone = () => navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+const isYeyak = f => !!(LIVE && f && !f.mine && (f.rs || []).length);
+const minAgo = t => { const m = Math.max(0, Math.round((Date.now() - t) / 60e3)); return m < 1 ? "방금" : m < 60 ? `${m}분 전` : `${Math.floor(m / 60)}시간 전`; };
+async function loadLive() {
+  if (!LIVE) return;
+  try {
+    const r = await fetch(LIVE + "/api/state"); if (!r.ok) return;
+    const s = await r.json(); if (!s.checked || Date.now() - s.checked > 3 * 3600e3) return;     // 멈춰 있으면 하루 두 번 자료만 쓴다
+    liveState = s;
+    if (sheetOpen && selId && byId[selId]) { const b = $("#liveBox"); if (b) b.outerHTML = liveBox(byId[selId]); }
+    if ($("#p-mine").classList.contains("on")) renderMine();
+  } catch (e) { /* 오프라인 */ }
+}
+function liveBox(f) {
+  if (!isYeyak(f)) return "";
+  const w = wants[f.id] || "", s = liveState && liveState.f[f.id];
+  const now = s ? `<p class="lv"><b>${s[0] ? `지금 접수중 ${num(s[0])}건` : "지금은 접수중인 예약이 없어요"}</b>${s[1] ? `<span>마감 ${num(s[1])}건</span>` : ""}<small>${minAgo(liveState.checked)} 확인</small></p>
+    ${s[2] >= 3 ? `<p class="lvh">${ico("refresh", "s")}최근 ${liveDays()} 동안 찼다가 다시 열린 적이 ${num(s[2])}번 있어요</p>` : ""}` : "";
+  const tg = (k, icon, t, d) => `<button class="tg" type="button" role="switch" aria-checked="${w.includes(k)}" data-want="${k}" data-fid="${esc(f.id)}">
+      ${ico(icon)}<span><b>${t}</b><small>${d}</small></span><i aria-hidden="true"></i></button>`;
+  return `<div class="live" id="liveBox">${now}
+    ${tg("o", "bell", "자리가 나면 알려 주기", "예약이 찼다가 다시 열릴 때")}
+    ${tg("s", "clock", "접수가 시작되면 알려 주기", "시작 10분 전")}</div>`;
+}
+const liveDays = () => { const d = Math.floor((Date.now() - (liveState.since || Date.now())) / 864e5); return d >= 30 ? "한 달" : `${Math.max(1, d)}일`; };
+function alertBox() {
+  if (!LIVE) return "";
+  const list = Object.keys(wants).map(id => byId[id]).filter(Boolean);
+  if (!list.length) return `<h3>알림</h3><div class="group">${emptyHTML("자리가 나면 알려 드려요", "예약이 꽉 찬 시설의 카드를 열고 알림을 켜세요.", hotHTML(), "bell")}</div>`;
+  return `<h3>알림<span class="n">${num(list.length)}곳</span></h3>
+    <div class="group alist">${list.map(f => `<div class="arow"><button type="button" class="an" data-open="${esc(f.id)}"><b>${esc(f.n)}</b><small>${[wants[f.id].includes("o") && "자리", wants[f.id].includes("s") && "접수 시작"].filter(Boolean).join(" · ")}</small></button>
+      <button type="button" class="btn sm" data-want-off="${esc(f.id)}">끄기</button></div>`).join("")}
+      <button class="tg" type="button" role="switch" aria-checked="${quiet}" data-quiet="1">${ico("moon")}<span><b>밤에는 조용히</b><small>밤 11시부터 아침 7시까지는 모아서 아침에 알려요</small></span><i aria-hidden="true"></i></button></div>
+    <div class="btns"><button class="btn" data-want-test="1">${ico("bell")}알림 시험해 보기</button></div>`;
+}
+// 다시 자주 열린 곳 세 곳: 처음 온 사람이 알림을 켤 만한 곳
+function hotHTML() {
+  if (!liveState) return "";
+  const top = Object.entries(liveState.f).filter(([id, s]) => s[2] >= 3 && byId[id]).sort((a, b) => b[1][2] - a[1][2]).slice(0, 3);
+  return top.length ? `<div class="hot"><p>자리가 자주 나는 곳</p>${top.map(([id, s]) => `<button type="button" class="btn sm" data-open="${esc(id)}">${esc(byId[id].n)} ${num(s[2])}번</button>`).join("")}</div>` : "";
+}
+const b64 = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+async function pushSub(make) {
+  const reg = await navigator.serviceWorker.ready, old = await reg.pushManager.getSubscription();
+  if (old || !make) return old;
+  const {key} = await (await fetch(LIVE + "/api/health")).json();
+  return reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: b64(key)});
+}
+async function syncWants(sub) {
+  const r = await fetch(LIVE + "/api/sub", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({endpoint: sub.endpoint, wants, quiet})});
+  if (!r.ok) throw new Error(r.status);
+  if (!Object.keys(wants).length) await sub.unsubscribe();
+}
+async function setWants(next, msg) {
+  const before = wants; wants = next;
+  const redraw = () => { const b = $("#liveBox"); if (b && selId && byId[selId]) b.outerHTML = liveBox(byId[selId]); renderMine(); };
+  redraw();
+  try {
+    if (Object.keys(next).length && Notification.permission !== "granted" && await Notification.requestPermission() !== "granted") throw new Error("denied");
+    const sub = await pushSub(Object.keys(next).length > 0);
+    if (sub) await syncWants(sub);
+    store.set("wants", wants); toast(msg);
+  } catch (e) {
+    wants = before; redraw();
+    toast(e.message === "denied" ? "알림이 막혀 있어요. 브라우저 설정에서 이 사이트의 알림을 허용해 주세요" : "알림을 켜지 못했어요. 인터넷 연결을 확인해 주세요");
+  }
+}
+function alertClick(e) {
+  const t = e.target.closest("[data-want],[data-want-off],[data-quiet],[data-want-test]"); if (!t) return false;
+  e.stopPropagation();
+  if (t.dataset.wantTest) {
+    pushSub().then(s => s ? fetch(LIVE + "/api/test", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({endpoint: s.endpoint})}) : Promise.reject())
+      .then(r => toast(r.ok ? "알림을 보냈어요. 몇 초 안에 떠요" : r.status === 429 ? "1분에 한 번만 시험할 수 있어요" : "알림을 보내지 못했어요")).catch(() => toast("알림을 보내지 못했어요"));
+    return true;
+  }
+  if (!canPush()) {
+    if (isIOS && !standalone() && window.A2SHEET) { toast("아이폰은 홈 화면에 추가한 앱에서 알림을 받을 수 있어요"); window.A2SHEET(); }
+    else toast("이 브라우저는 알림을 받을 수 없어요. 크롬이나 삼성 인터넷에서 열어 주세요");
+    return true;
+  }
+  if (t.dataset.quiet) { quiet = !quiet; store.set("quiet", quiet); setWants(wants, quiet ? "밤에는 모아서 아침에 알려요" : "밤에도 바로 알려요"); return true; }
+  const id = t.dataset.fid || t.dataset.wantOff, k = t.dataset.want, cur = wants[id] || "", next = {...wants};
+  const v = t.dataset.wantOff ? "" : cur.includes(k) ? cur.replace(k, "") : cur + k;
+  if (v) next[id] = v; else delete next[id];
+  if (Object.keys(next).length > 40) { toast("알림은 40곳까지 켤 수 있어요"); return true; }
+  setWants(next, v.length > cur.length ? "알림을 켰어요" : "알림을 껐어요");
+  return true;
 }
 // ── 공유 링크: ?f=시설 → 그 시설 카드, ?gu=&sp= #cal → 그 조건의 접수 달력 ──
 const shareBase = () => location.origin + location.pathname;
@@ -835,7 +941,7 @@ function renderMine() {
   const favList = F.filter(f => favs.has(f.id) && !f.mine);
   const mineList = F.filter(f => f.mine);
   const favSoonN = favSoon().length;
-  el.innerHTML = `<h3>찜한 곳<span class="n">${num(favList.length)}곳</span></h3>
+  el.innerHTML = `${alertBox()}<h3>찜한 곳<span class="n">${num(favList.length)}곳</span></h3>
     ${favList.length ? `<div class="btns favacts"><button class="btn" data-fav-map="1">${ico("map")}지도에서 모아 보기</button>
       ${favSoonN ? `<button class="btn" data-ics-fav="1">${ico("calplus")}접수일 ${num(favSoonN)}건 캘린더에</button>` : ""}</div>
       <div class="group">${favList.map(f => rowHTML(f, myPos)).join("")}</div>`
@@ -944,6 +1050,10 @@ function renderInfo() {
       <ul><li>사진은 사람 얼굴과 차량 번호가 안 보이게 찍어 주세요</li><li>보내 주신 사진은 동의한 범위에서만 써요</li></ul>
       <div class="btns"><button class="btn p" data-report="">${ico("plus")}새 코트 알리기</button></div>
       <p class="tiny" style="margin:8px 0 0">틀린 정보는 시설 카드 아래 <b>정보가 틀렸어요</b>로 알려 주세요.${rep ? "" : " 제보 창구는 공개 때 열려요."}</p></div></details>
+    <details class="acc"><summary>자리·접수 알림</summary><div><ul>
+      <li>서울 공공서비스예약 상태를 몇 분마다 확인해, 예약이 찼던 곳이 다시 열리면 알려 드려요</li>
+      <li>취소로 난 자리가 대부분이지만, 운영 기관이 새로 연 경우도 있어요. 알림을 받고 들어가도 먼저 예약한 사람이 있을 수 있어요</li>
+      <li>서버에는 알림 주소와 고른 시설만 남아요. 이름이나 전화번호는 받지 않고, 알림을 끄면 바로 지워요</li></ul></div></details>
     <details class="acc"><summary>공공시설 이용 예절</summary><div><ul>
       <li>예약한 시간은 지키고, 못 가면 미리 취소해 주세요. 다음 사람이 쓸 수 있어요</li>
       <li>무료 코트는 기다리는 사람이 있으면 돌아가며 써요</li>
@@ -989,6 +1099,8 @@ document.addEventListener("click", e => {
     if (MF.conds.has("fav")) renderMarkers();
     return;
   }
+  if (e.target.closest(".svcs")) return;                            // 달력의 '펼치기'는 카드를 열지 않는다
+  if (alertClick(e)) return;
   const ic = e.target.closest("[data-ics]");
   if (ic) { icsFor(ic.dataset.fid, ic.dataset.ics, !!ic.dataset.end); return; }
   if (e.target.closest("[data-ics-all]")) { icsAll(); return; }
@@ -1063,6 +1175,7 @@ function start(data) {
   renderNotice();
   initMap(); initCal(); renderInfo(); renderMine();
   $("#loadState").remove();
+  loadLive();
   const linked = applyLink();
   go((location.hash || "#map").slice(1));
   if (linked) showOnMap(linked);

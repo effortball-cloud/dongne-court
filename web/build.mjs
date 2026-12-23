@@ -42,7 +42,8 @@ for (const f of fs.readdirSync(PWA)) fs.copyFileSync(path.join(PWA, f), path.joi
 // 데이터 JSON (all.json · meta.json · gu/*.json)
 fs.cpSync(DATA, path.join(DIST, "data"), { recursive: true });
 // 오프라인 캐시 서비스워커 (빌드 시각이 버전 → 새로 배포하면 캐시가 갈아끼워짐)
-fs.writeFileSync(path.join(DIST, "sw.js"), fs.readFileSync(path.join(dir, "sw_offline_template.js"), "utf8").replace("__VERSION__", built));
+fs.writeFileSync(path.join(DIST, "sw.js"), fs.readFileSync(path.join(dir, "sw_offline_template.js"), "utf8").replace("__VERSION__", built)
+  .replace("__LIVE_URL__", (src("config.js").match(/LIVE_URL: "([^"]*)"/) || [])[1] || ""));
 const kb = f => (fs.statSync(f).size / 1024).toFixed(0) + "KB";
 console.log("web/dist/index.html", kb(path.join(DIST, "index.html")), "· data/all.json", kb(path.join(DIST, "data", "all.json")), "·", built,
   process.env.VWORLD_KEY ? "· 브이월드 지도" : "· OpenStreetMap 지도");

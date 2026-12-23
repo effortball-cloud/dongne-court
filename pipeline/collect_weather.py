@@ -58,6 +58,27 @@ def latest_base(now: datetime) -> datetime:
     return (t - timedelta(days=1)).replace(hour=23, minute=0, second=0, microsecond=0)
 
 
+def base_candidates(now: datetime, n: int = 3) -> list:
+    """가장 최근 발표부터 n개. 막 발표된 시각은 아직 비어 있을 수 있다(NO_DATA)."""
+    out, t = [], now
+    for _ in range(n):
+        b = latest_base(t)
+        out.append(b)
+        t = b + timedelta(minutes=14)      # 바로 앞 발표로
+    return out
+
+
+def fetch_with_fallback(grids: list, key: str, now: datetime) -> tuple:
+    err = None
+    for base in base_candidates(now):
+        try:
+            return base, fetch_kma(grids, key, base)
+        except Exception as e:              # NO_DATA·시간 초과 → 앞 발표로 물러선다
+            err = e
+            log(f"[날씨] {base:%m-%d %H:%M} 발표를 못 받아 앞 발표로: {str(e)[:80]}")
+    raise err
+
+
 def summarize(items: list) -> dict:
     """시간별 예보 → 날짜별 요약(낮 06~21시 기준): 강수확률 최고·그 시각, 강수형태, 하늘, 최저·최고기온."""
     by = {}
@@ -260,8 +281,8 @@ def main(argv=None) -> int:
     kkey = None if a.offline else env_key("DATA_GO_KR_KEY")
     try:
         if kkey:
-            base = latest_base(now)
-            res.update(mode="online", base=fmt_dt(base), grids=fetch_kma(grids, kkey, base))
+            base, got = fetch_with_fallback(grids, kkey, now)
+            res.update(mode="online", base=fmt_dt(base), grids=got)
         elif a.offline:
             res.update(mode="offline-example", base=fmt_dt(latest_base(now)), grids=example_weather(grids, now))
         else:

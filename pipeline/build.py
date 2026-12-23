@@ -107,6 +107,17 @@ def load_curated(include_example: bool) -> list:
     return items
 
 
+# 자료마다 받는 주기가 다르다: 시설 목록은 매주 월요일, 나머지는 하루 두 번
+STALE_AFTER = {"facilities": timedelta(days=9)}
+
+
+def is_stale(kind: str, ok, last, now) -> bool:
+    """'원천 점검 중' 띠를 띄울지. 한 번 실패해도 마지막 성공이 기준 안이면 띄우지 않는다."""
+    if last is None:
+        return not ok
+    return now - last > STALE_AFTER.get(kind, timedelta(hours=36))
+
+
 def build(include_example: bool) -> dict:
     now = now_kst()
     res = read_json(CACHE / "reservations.json", {}) or {}
@@ -233,7 +244,7 @@ def build(include_example: bool) -> dict:
     stale = {}
     for k, st in status.items():
         last = parse_dt(st.get("last_ok"))
-        stale[k] = (not st.get("ok")) or (last is not None and now - last > timedelta(hours=36))
+        stale[k] = is_stale(k, st.get("ok"), last, now)
     counts_sp = {k: sum(1 for o in out if k in o.get("sp", [])) for k in SPORTS}
     meta = {
         "built": fmt_dt(now), "offline": offline, "modes": modes, "stale": stale,
@@ -257,6 +268,9 @@ def build(include_example: bool) -> dict:
             "air": wx.get("air") or {}}
     write_json(OUT / "all.json", all_, compact=True)
     write_json(OUT / "meta.json", meta)
+    # 알림 Worker(live/)가 예약 서비스 → 시설 카드를 잇는 표
+    write_json(OUT / "svcmap.json", {"svc": {s["id"]: o["id"] for o in out for s in o.get("rs", [])},
+                                     "names": {o["id"]: o["n"] for o in out if o.get("rs")}}, compact=True)
     for g, fn in meta["gu_files"].items():
         write_json(OUT / fn, {"gu": g, "built": meta["built"], "facilities": [o for o in out if o.get("gu") == g]}, compact=True)
     log(f"[빌드] 시설 {len(out)}곳 · 예약 서비스 {meta['counts']['services']}건 · 매칭 {mstats} · 검토 {len(review)}행"

@@ -1,0 +1,21 @@
+# 동네코트 알림 Worker. 비밀값(SEOUL_API_KEY · VAPID_JWK)은 node live/deploy.mjs 가 .env 에서 읽어 넣는다.
+name = "dongne-court-live"
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+send_metrics = false
+
+[vars]
+SITE_ORIGIN = "https://effortball-cloud.github.io"
+SVCMAP_URL = "https://effortball-cloud.github.io/dongne-court/data/svcmap.json"
+VAPID_SUBJECT = "https://effortball-cloud.github.io/dongne-court/"
+
+[triggers]
+crons = ["17 */6 * * *"]
+
+[[durable_objects.bindings]]
+name = "LIVE"
+class_name = "Live"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Live"]

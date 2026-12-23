@@ -86,6 +86,7 @@ else if(ios)set("ios","",T.add);
 else if(android)set(samsung?"samsung":"android","",T.add);
 addEventListener("beforeinstallprompt",function(e){e.preventDefault();bip=e;if(!inapp)set("prompt",(ios||android)?"":T.pc,T.install)});
 addEventListener("appinstalled",function(){hide(true)});
+window.A2SHEET=function(){sheet("ios")};
 function sheet(kind){
  if(window.A2BAR_HOW){window.A2BAR_HOW();return}
  var st=T.steps[kind];if(!st)return;

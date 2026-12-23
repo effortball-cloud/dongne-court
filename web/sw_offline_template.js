@@ -41,6 +41,31 @@ self.addEventListener("activate", e => {
   })());
 });
 
+// 자리·접수 알림. 푸시는 내용 없이 오고, 글은 알림 Worker에서 받아 온다.
+const LIVE = "__LIVE_URL__";
+self.addEventListener("push", e => {
+  e.waitUntil((async () => {
+    let msgs = [];
+    try {
+      const s = await self.registration.pushManager.getSubscription();
+      const r = await fetch(LIVE + "/api/inbox", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ endpoint: s.endpoint }) });
+      msgs = (await r.json()).msgs || [];
+    } catch (err) { /* 신호가 약하면 아래 기본 글 */ }
+    if (!msgs.length) msgs = [{ title: "동네코트 알림", body: "고른 코트에 새 소식이 있어요. 눌러서 확인하세요.", fid: "" }];
+    await Promise.all(msgs.map(m => self.registration.showNotification(m.title, {
+      body: m.body, icon: "./icon-192.png", badge: "./icon-192.png", tag: (m.kind || "") + (m.fid || ""), renotify: true, data: { fid: m.fid || "" } })));
+  })());
+});
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  const url = new URL("./" + (e.notification.data.fid ? "?f=" + encodeURIComponent(e.notification.data.fid) : ""), self.registration.scope).href;
+  e.waitUntil((async () => {
+    const w = (await self.clients.matchAll({ type: "window" }))[0];
+    if (w) { await w.focus(); return w.navigate ? w.navigate(url) : undefined; }
+    return self.clients.openWindow(url);
+  })());
+});
+
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;

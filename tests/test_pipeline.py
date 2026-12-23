@@ -15,6 +15,8 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 from collect_facilities import seoul_ll  # noqa: E402
 from collect_reservations import clean_text, fee_note  # noqa: E402
 from geocode import clean_addr  # noqa: E402
+import build  # noqa: E402
+import collect_weather  # noqa: E402
 from collect_weather import summarize  # noqa: E402
 from common import KST, kma_grid, reservation_state, redact, sport_of_reservation, to_ll  # noqa: E402
 
@@ -117,6 +119,24 @@ class Parse(unittest.TestCase):
         self.assertNotIn("SECRET", redact("https://apis.data.go.kr/x?serviceKey=SECRET&a=1"))
 
 
+class Fresh(unittest.TestCase):
+    """'원천 점검 중' 띠와 날씨 물러서기 (2026-12-24: 주 1회 시설 목록에 36시간 기준을 써서 매주 거짓 띠가 떴다)"""
+    now = datetime(2026, 12, 24, 5, 0)
+
+    def test_weekly_facilities_not_stale_midweek(self):
+        self.assertFalse(build.is_stale("facilities", True, datetime(2026, 12, 21, 7, 42), self.now))
+        self.assertTrue(build.is_stale("facilities", True, datetime(2026, 12, 14, 7, 42), self.now))
+
+    def test_daily_sources(self):
+        self.assertFalse(build.is_stale("reservations", False, datetime(2026, 12, 23, 18, 0), self.now))   # 한 번 실패는 봐준다
+        self.assertTrue(build.is_stale("weather", True, datetime(2026, 12, 22, 5, 0), self.now))
+        self.assertTrue(build.is_stale("air", False, None, self.now))
+
+    def test_weather_steps_back(self):
+        got = [b.strftime("%d %H") for b in collect_weather.base_candidates(datetime(2026, 12, 24, 2, 20))]
+        self.assertEqual(got, ["24 02", "23 23", "23 20"])
+
+
 class OfflineBuild(unittest.TestCase):
     """키 없이 python pipeline/build.py --offline 이 끝까지 돌고 화면용 JSON이 맞는 모양인지"""
 
@@ -127,6 +147,7 @@ class OfflineBuild(unittest.TestCase):
         cls.out = Path(cls.tmp.name)
         env = {k: v for k, v in os.environ.items() if k not in ("SEOUL_API_KEY", "DATA_GO_KR_KEY")}
         env["DC_DATA_DIR"] = str(cls.out)
+        env["DC_NOW"] = "2026-11-22T18:00"        # 예시 자료(raw_samples)를 받은 날. 오늘로 두면 접수일이 지나 구독 일정이 0건이 된다
         cls.r = subprocess.run([sys.executable, str(ROOT / "pipeline" / "build.py"), "--offline"],
                                capture_output=True, env=env, cwd=str(ROOT))
         cls.d = json.loads((cls.out / "out" / "all.json").read_text(encoding="utf-8"))

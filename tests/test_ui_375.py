@@ -150,7 +150,7 @@ class Ui375(unittest.TestCase):
         self.assertIn("DTSTART;TZID=Asia/Seoul:", txt)
         self.assertIn("TZID:Asia/Seoul", txt)
         # 시설 카드에서도 캘린더 버튼이 보임
-        p.locator("#calList [data-open]").first.click()
+        p.locator("#calList [data-open] .f").first.click()          # 줄 가운데는 묶은 예약을 펼치는 단추라 이름을 누른다
         p.wait_for_selector("#sheet.on [data-ics]", timeout=5000)
         self.assertEqual(self.errors, [])
 

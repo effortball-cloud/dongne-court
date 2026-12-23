@@ -7,5 +7,7 @@ window.DC_CONFIG = {
   // 브이월드 배경지도 키 (VWORLD_KEY). 브라우저에 보이는 키라 브이월드에서 도메인 제한을 꼭 건다. 비어 있으면 OpenStreetMap.
   VWORLD_KEY: "__VWORLD_KEY__",
   DATA_URL: "data/all.json",
+  // 자리·접수 알림 Worker (live/). 비우면 알림과 지금 상태가 화면에서 사라진다.
+  LIVE_URL: "https://dongne-court-live.hwarang-app.workers.dev",
   BUILT: "__BUILT__",
 };
