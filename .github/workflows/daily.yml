@@ -5,7 +5,7 @@
 #   예약 정보  매일 06:00 · 18:00 KST  → 21:00 · 09:00 UTC
 #   날씨       매일 05:00 · 17:00 KST  → 20:00 · 08:00 UTC
 #   시설 마스터 매주 월 04:30 KST      → 일 19:30 UTC
-# 수집이 실패해도 마지막 성공 데이터로 빌드·배포하고, 마지막 단계에서 실패로 표시해 메일이 오게 한다.
+# 수집이 실패해도 마지막 성공 데이터로 빌드·배포하고, 자료가 정말 낡았을 때만 마지막 단계에서 실패로 표시한다.
 name: daily
 
 on:
@@ -96,12 +96,12 @@ jobs:
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
-      - name: 수집 실패 알림 (메일)
+      # 한 번 못 받은 것은 앞 자료로 버틴다. 자료가 정말 낡았을 때만(화면에 띠가 뜰 때) 실패로 표시해 메일이 오게 한다
+      - name: 자료가 낡으면 알림 (메일)
         run: |
           python - <<'EOF'
           import json, sys
-          st = json.load(open("data/cache/status.json", encoding="utf-8"))
-          bad = [k for k, v in st.items() if not v.get("ok")]
-          print("상태:", {k: v.get("ok") for k, v in st.items()})
-          sys.exit(1 if bad else 0)
+          stale = [k for k, v in json.load(open("data/out/meta.json", encoding="utf-8"))["stale"].items() if v]
+          print("낡은 자료:", stale or "없음")
+          sys.exit(1 if stale else 0)
           EOF
