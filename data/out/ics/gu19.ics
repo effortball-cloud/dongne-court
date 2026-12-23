@@ -16,4 +16,77 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261223103047519841-rcpt@dongne-court
+DTSTAMP:20261223T161414Z
+DTSTART;TZID=Asia/Seoul:20261224T170000
+DTEND;TZID=Asia/Seoul:20261224T173000
+SUMMARY:[접수 시작] 영등포공원 1월 영등포공원 풋살경기
+ 장(월-토 야간)
+DESCRIPTION:영등포공원 · 1월 영등포공원 풋살경기장(월-토
+  야간)\n접수 12/24(목) 17:00 ~ 1/25(월) 17:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261223103047519841\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:영등포공원 · 서울특별시 영등포구 신길로 275(영
+ 등포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261223103047519841
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 영등포공원 1월 영등포공원 풋살경
+ 기장(월-토 야간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261223103816795248-rcpt@dongne-court
+DTSTAMP:20261223T161414Z
+DTSTART;TZID=Asia/Seoul:20261224T170000
+DTEND;TZID=Asia/Seoul:20261224T173000
+SUMMARY:[접수 시작] 영등포공원 1월 영등포공원 풋살경기
+ 장(토\, 일\, 공휴일 주간)
+DESCRIPTION:영등포공원 · 1월 영등포공원 풋살경기장(토\, 
+ 일\, 공휴일 주간)\n접수 12/24(목) 17:00 ~ 1/25(월) 17:00\n선정
+  방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/sele
+ ctReservView.do?rsv_svc_id=S261223103816795248\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:영등포공원 · 서울특별시 영등포구 신길로 275(영
+ 등포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261223103816795248
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 영등포공원 1월 영등포공원 풋살경
+ 기장(토\, 일\, 공휴일 주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261223102246758048-rcpt@dongne-court
+DTSTAMP:20261223T161414Z
+DTSTART;TZID=Asia/Seoul:20261224T170000
+DTEND;TZID=Asia/Seoul:20261224T173000
+SUMMARY:[접수 시작] 영등포공원 1월 영등포공원 풋살경기
+ 장(평일주간)
+DESCRIPTION:영등포공원 · 1월 영등포공원 풋살경기장(평일
+ 주간)\n접수 12/24(목) 17:00 ~ 1/25(월) 17:00\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261223102246758048\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:영등포공원 · 서울특별시 영등포구 신길로 275(영
+ 등포동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261223102246758048
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 영등포공원 1월 영등포공원 풋살경
+ 기장(평일주간)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
