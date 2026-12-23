@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T05:18",
+ "built": "2026-12-24T06:04",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -14,10 +14,10 @@
   "air": false
  },
  "src_time": {
-  "reservations": "2026-12-24T05:10",
-  "facilities": "2026-12-21T07:42",
+  "reservations": "2026-12-24T05:55",
+  "facilities": "2026-12-24T05:58",
   "weather": "2026-12-23T23:00",
-  "air": "2026-12-24T04:00"
+  "air": "2026-12-24T05:00"
  },
  "sources": [
   {
@@ -58,26 +58,26 @@
   "info": "안내중"
  },
  "counts": {
-  "facilities": 673,
+  "facilities": 685,
   "services": 766,
   "reservations_reported": 766,
   "by_sport": {
    "basketball": 57,
-   "baseball": 23,
-   "soccer": 123,
-   "tennis": 109,
-   "badminton": 90,
-   "etc": 321
+   "baseball": 26,
+   "soccer": 127,
+   "tennis": 110,
+   "badminton": 92,
+   "etc": 323
   },
   "match": {
    "auto": 51,
    "confirmed": 0,
    "review": 15,
    "rejected": 0,
-   "alone": 507
+   "alone": 519
   },
   "review_rows": 18,
-  "master_dups_merged": 88,
+  "master_dups_merged": 87,
   "geocode": {
    "master": {
     "missing": 99,

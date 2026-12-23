@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-21T07:42",
+ "fetched": "2026-12-24T05:58",
  "mode": "online",
  "raw_counts": {
-  "kspo_faci": 22405,
+  "kspo_faci": 22417,
   "kspo_badminton": 9666
  },
  "rows": [
@@ -5623,7 +5623,7 @@
   {
    "id": "k_0ff611fb59",
    "src": "kspo_faci",
-   "name": "마들스타디움 테니스장",
+   "name": "마들스포츠타운 테니스장",
    "type": "테니스장",
    "sp": "tennis",
    "io": "out",
@@ -5633,10 +5633,10 @@
     127.059922
    ],
    "gu": "노원구",
-   "tel": null,
+   "tel": "02-2116-0843",
    "home": null,
    "owner": "지자체",
-   "base": "20170222",
+   "base": "20170101",
    "example": false
   },
   {
@@ -6818,7 +6818,7 @@
   {
    "id": "k_0db147850d",
    "src": "kspo_faci",
-   "name": "불암산종합스타디움 야구장",
+   "name": "불암산스포츠타운 야구장",
    "type": "야구장",
    "sp": "baseball",
    "io": "in",
@@ -6837,7 +6837,7 @@
   {
    "id": "k_934c912bfc",
    "src": "kspo_faci",
-   "name": "초안산근린공원 축구장",
+   "name": "초안산스포츠타운 축구장",
    "type": "축구장",
    "sp": "soccer",
    "io": "out",
@@ -6849,14 +6849,14 @@
    "gu": "노원구",
    "tel": "02-2289-6789",
    "home": null,
-   "owner": null,
+   "owner": "지자체",
    "base": "20070101",
    "example": false
   },
   {
    "id": "k_03805c3614",
    "src": "kspo_faci",
-   "name": "공릉배수지 축구장",
+   "name": "불암산스포츠타운 축구장",
    "type": "축구장",
    "sp": "soccer",
    "io": "in",
@@ -6894,7 +6894,7 @@
   {
    "id": "k_48dd53c5b4",
    "src": "kspo_faci",
-   "name": "초안산근린공원 테니스장",
+   "name": "초안산스포츠타운 테니스장",
    "type": "테니스장",
    "sp": "tennis",
    "io": "out",
@@ -6904,10 +6904,10 @@
     127.051741
    ],
    "gu": "노원구",
-   "tel": null,
+   "tel": "02-2116-0843",
    "home": null,
-   "owner": "지자체",
-   "base": "20170223",
+   "owner": null,
+   "base": "20210531",
    "example": false
   },
   {
@@ -6932,7 +6932,7 @@
   {
    "id": "k_8d8afd8410",
    "src": "kspo_faci",
-   "name": "마들스타디움 축구장",
+   "name": "마들스포츠타운 축구장",
    "type": "축구장",
    "sp": "soccer",
    "io": "in",
@@ -10702,6 +10702,215 @@
    "home": "https://www.e-junggu.or.kr/fmcs/301",
    "owner": null,
    "base": "20140530",
+   "example": false
+  },
+  {
+   "id": "k_2c183d2332",
+   "src": "kspo_faci",
+   "name": "육사화랑구장",
+   "type": "축구장",
+   "sp": "soccer",
+   "io": "out",
+   "addr": "서울 노원구 공릉동 25-5",
+   "ll": [
+    37.628969,
+    127.097845
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20200101",
+   "example": false
+  },
+  {
+   "id": "k_2c4cccac2b",
+   "src": "kspo_faci",
+   "name": "육사야구장",
+   "type": "야구장",
+   "sp": "baseball",
+   "io": "out",
+   "addr": "서울 노원구 공릉동 25-5",
+   "ll": [
+    37.628969,
+    127.097845
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20160101",
+   "example": false
+  },
+  {
+   "id": "k_37a90d5fa9",
+   "src": "kspo_faci",
+   "name": "불암산스포츠타운 풋살장",
+   "type": "풋살장",
+   "sp": "soccer",
+   "io": "out",
+   "addr": "서울특별시 노원구 중계로 36 (공릉동)",
+   "ll": [
+    37.638779,
+    127.08324
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20220101",
+   "example": false
+  },
+  {
+   "id": "k_668debcf99",
+   "src": "kspo_faci",
+   "name": "불암산스포츠타운 족구장",
+   "type": "기타시설",
+   "sp": "etc",
+   "io": "out",
+   "addr": "서울특별시 노원구 중계로 36 (공릉동)",
+   "ll": [
+    37.638779,
+    127.08324
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20261130",
+   "example": false
+  },
+  {
+   "id": "k_9bfa27aa29",
+   "src": "kspo_faci",
+   "name": "불암산실내배드민턴장",
+   "type": "구기체육관",
+   "sp": "badminton",
+   "io": "in",
+   "addr": "서울특별시 노원구 중계로 36 (공릉동)",
+   "ll": [
+    37.638779,
+    127.08324
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20101201",
+   "example": false
+  },
+  {
+   "id": "k_7b899ebe2a",
+   "src": "kspo_faci",
+   "name": "수락산스포츠타운 축구장",
+   "type": "축구장",
+   "sp": "soccer",
+   "io": "out",
+   "addr": "서울특별시 노원구 수락산로8길 39 (상계동)",
+   "ll": [
+    37.668595,
+    127.071988
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20220101",
+   "example": false
+  },
+  {
+   "id": "k_63c80fd54f",
+   "src": "kspo_faci",
+   "name": "수락산스포츠타운 야구장",
+   "type": "야구장",
+   "sp": "baseball",
+   "io": "out",
+   "addr": "서울특별시 노원구 수락산로8길 39 (상계동)",
+   "ll": [
+    37.668595,
+    127.071988
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20220101",
+   "example": false
+  },
+  {
+   "id": "k_e63f705b2a",
+   "src": "kspo_faci",
+   "name": "수락산스포츠타운 테니스장",
+   "type": "테니스장",
+   "sp": "tennis",
+   "io": "out",
+   "addr": "서울특별시 노원구 수락산로8길 39 (상계동)",
+   "ll": [
+    37.668595,
+    127.071988
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20220101",
+   "example": false
+  },
+  {
+   "id": "k_f567af09af",
+   "src": "kspo_faci",
+   "name": "육사체육관",
+   "type": "구기체육관",
+   "sp": "etc",
+   "io": "in",
+   "addr": "서울특별시 노원구 화랑로 621 (공릉동)",
+   "ll": [
+    37.628305,
+    127.096795
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": null,
+   "base": "20210101",
+   "example": false
+  },
+  {
+   "id": "k_36e789d4a1",
+   "src": "kspo_faci",
+   "name": "초안산스포츠타운 다목적구장(풋살장)",
+   "type": "풋살장",
+   "sp": "soccer",
+   "io": null,
+   "addr": "서울특별시 노원구 마들로5가길 113 (월계동)",
+   "ll": [
+    37.638363,
+    127.051739
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": "지자체",
+   "base": "20220531",
+   "example": false
+  },
+  {
+   "id": "k_bb01a4cefd",
+   "src": "kspo_faci",
+   "name": "월계실내배드민턴장",
+   "type": "구기체육관",
+   "sp": "badminton",
+   "io": "in",
+   "addr": "서울특별시 노원구 마들로5가길 113 (월계동)",
+   "ll": [
+    37.638363,
+    127.051739
+   ],
+   "gu": "노원구",
+   "tel": "02-2116-0843",
+   "home": null,
+   "owner": "지자체",
+   "base": "20210531",
    "example": false
   },
   {
