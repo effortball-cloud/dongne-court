@@ -8,7 +8,8 @@ const DAY = 864e5;
 
 export const json = (o, status = 200, extra = {}) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...extra } });
 
-export const makeLive = (Base) => class Live extends Base {
+/** past: 저장소에 쌓였던 기록 [시각, 예약 id, 시설 id][] (live/seed.py). 처음 한 번만 넣는다. */
+export const makeLive = (Base, past = []) => class Live extends Base {
   constructor(ctx, env) {
     super(ctx, env);
     this.sql = ctx.storage.sql; this.jwt = new Map();
@@ -88,11 +89,17 @@ export const makeLive = (Base) => class Live extends Base {
       if (r.ok) { const m = await r.json(); map = { t: now, svc: m.svc, names: m.names }; this.set("map", map); }
     }
     if (!this.get("since")) this.set("since", now);
+    if (past.length && !this.get("seeded")) {
+      const first = this.get("since");
+      for (const [t, id, fid] of past) if (t < first) this.sql.exec("INSERT INTO ev VALUES(?,?,?,'예약마감','접수중')", t, id, fid);
+      this.set("since", Math.min(first, past[0][0])); this.set("seeded", 1);
+    }
     const cur = this.get("cursor", { p: 0, seen: 0, total: PAGE });
     for (let i = 0; i < PAGES_PER_TICK; i++) {
       const from = cur.p * PAGE + 1;
-      const d = await (await fetch(`${API}/${this.env.SEOUL_API_KEY}/json/ListPublicReservationSport/${from}/${from + PAGE - 1}/`)).json();
-      const box = d.ListPublicReservationSport; if (!box) throw new Error("API " + ((d.RESULT || {}).CODE || "?"));
+      const t = await (await fetch(`${API}/${this.env.SEOUL_API_KEY}/json/ListPublicReservationSport/${from}/${from + PAGE - 1}/`)).text();
+      const box = t[0] === "{" ? JSON.parse(t).ListPublicReservationSport : null;
+      if (!box) throw new Error("API " + ((/[A-Z]+-\d+/.exec(t) || [])[0] || t.slice(0, 60)));      // 오류는 XML로도 온다
       cur.total = box.list_total_count;
       this.apply(box.row || [], (map || {}).svc || {}, now);
       cur.p++;

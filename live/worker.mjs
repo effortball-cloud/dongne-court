@@ -1,6 +1,7 @@
 // 동네코트 알림 Worker: 서울 공공서비스예약(체육) 상태를 1분마다 일부씩 읽어, 바뀐 것을 구독자에게 웹 푸시로 알린다.
 // 저장하는 것: 푸시 주소와 고른 시설 id뿐. 이름·전화번호·위치는 받지 않는다. 알림을 끄면 바로 지운다.
 import { DurableObject } from "cloudflare:workers";
+import past from "./seed.json";
 import { json, makeLive } from "./store.mjs";
 
 export default {
@@ -20,4 +21,4 @@ export default {
   async scheduled(_e, env) { await env.LIVE.get(env.LIVE.idFromName("seoul")).fetch("https://x/api/health"); },
 };
 
-export class Live extends makeLive(DurableObject) {}
+export class Live extends makeLive(DurableObject, past) {}

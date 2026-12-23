@@ -60,6 +60,16 @@ gh workflow run daily -R effortball-cloud/dongne-court
 
 Actions가 데이터를 저장소에 커밋하므로 PC에서 고치기 전에 `git pull`을 먼저 한다. 예전 `web/deploy_pages.py`(화면만 올리기)는 저장소를 덮으므로 막아 두었다. 공개 저장소에 안 올리는 것: `.env`, `docs/사용자_할일.md`, `docs/ui/`(사진), 로그.
 
+## 자리·접수 알림 (2026-12-24)
+
+- `live/` 는 따로 도는 Cloudflare Worker(dongne-court-live)다. 서울 공공서비스예약 상태를 1분마다 200건씩 읽어(한 바퀴 약 4분) 마감됐던 예약이 다시 열리거나 접수가 시작되면 고른 시설의 구독자에게 웹 푸시를 보낸다.
+- 저장하는 것은 푸시 주소와 고른 시설 id뿐이다. 알림을 끄거나 주소가 죽으면 지운다.
+- 푸시에는 내용을 싣지 않는다. 서비스워커가 `/api/inbox` 에서 글을 받아 띄운다.
+- 배포는 `node live/deploy.mjs`. 서명 키(VAPID_JWK)는 `.env` 에 한 번만 만들어지고, 바꾸면 기존 구독이 모두 끊긴다.
+- 상태 확인은 https://dongne-court-live.hwarang-app.workers.dev/api/health . `ok` 가 false 면 20분 넘게 한 바퀴를 못 돈 것이다.
+- `live/seed.json` 은 11-30부터 쌓인 갱신 기록에서 뽑은 '다시 열린 예약' 363건이다(`live/seed.py`, 한 번만).
+- 시험은 `node --test tests/live.test.mjs`.
+
 ## 구조
 
 | 경로 | 내용 |

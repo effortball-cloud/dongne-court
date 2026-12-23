@@ -139,7 +139,7 @@ class UiMvp(unittest.TestCase):
         p.click("#condChips .chip[data-k=weekend]")
         want = sum(1 for f in F if is_in(f) or not has_grid(f))
         self.assertEqual(self.count(p), want)
-        self.assertIn("비 예보 없는", p.inner_text("#mapcount .wn"))
+        self.assertIn("비나 눈 예보 없는", p.inner_text("#mapcount .wn"))
         # 오늘 저녁을 누르면 이번 주말은 꺼진다(하나만)
         p.click("#condChips .chip[data-k=tonight]")
         self.assertEqual(p.evaluate("[...document.querySelectorAll('#condChips .chip.on')].map(c => c.dataset.k)"), ["tonight"])

@@ -116,7 +116,9 @@ function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.ad
 // ── 날씨·미세먼지 ──
 const SKY_IC = {"맑음": "sun", "구름많음": "part", "흐림": "cloud"};
 const isRainy = x => !!(x.pty || (x.pop != null && x.pop >= 50));
-const wIc = x => `<svg class="i" aria-hidden="true"><use href="#w-${isRainy(x) ? (/눈/.test(x.pty || "") ? "snow" : "rain") : (SKY_IC[x.sky] || "part")}"/></svg>`;
+// 강수 형태가 없으면 낮 최고기온으로 가른다. 1도 이하면 눈
+const wetWord = x => x.pty ? (/눈/.test(x.pty) ? "눈" : "비") : x.tmx != null && x.tmx <= 1 ? "눈" : "비";
+const wIc = x => `<svg class="i" aria-hidden="true"><use href="#w-${isRainy(x) ? (wetWord(x) === "눈" ? "snow" : "rain") : (SKY_IC[x.sky] || "part")}"/></svg>`;
 // 날짜별 예보: 시설 격자의 단기예보(오늘~3일 뒤) + 그 뒤는 중기예보(서울·인천·경기 한 구역, 있으면)
 function gridDays(key) {
   const W = D && D.weather; if (!W) return null;
@@ -139,12 +141,12 @@ function wxDays(key) {
 function wxDayHTML([d, x]) {
   const rain = isRainy(x);
   const when = x.popH != null ? `, ${x.popH}시부터` : "";   // 강수확률이 가장 높아지는 첫 시각
-  const w = (rain ? `<span class="rain">비 ${x.pop}%</span>${when}` : `${esc(x.sky || "")}${x.pop != null ? `, 강수 ${x.pop}%` : ""}`)
+  const w = (rain ? `<span class="rain">${wetWord(x)} ${x.pop}%</span>${when}` : `${esc(x.sky || "")}${x.pop != null ? `, 강수 ${x.pop}%` : ""}`)
     + (x.mid ? ` <span class="tiny">서울 전체 예보</span>` : "");   // 4일 뒤부터는 구역 하나짜리 중기예보
   const t = x.tmn != null && x.tmx != null ? `<span class="lo">${x.tmn}°</span> / ${x.tmx}°` : "";
   return `<div class="wxd"><span class="d">${DOW[dowOf(d)]}</span>${wIc(x)}<span class="w">${w}</span><span class="t">${t}</span></div>`;
 }
-const rainRisk = key => { const w = wxDays(key); return !!(w && w.list.some(([, x]) => (x.pop || 0) >= 60)); };
+const rainRisk = key => { const w = wxDays(key), d = w && w.list.find(([, x]) => (x.pop || 0) >= 60); return d ? wetWord(d[1]) : ""; };
 // ── 언제 칠 수 있나: 오늘 저녁 / 이번 주말 ──
 const wet = x => !!(x && (x.pty || (x.pop || 0) >= 60));
 const roofed = f => isIn(f);                                     // 실내·실내외 겸용은 비와 상관없이
@@ -158,14 +160,14 @@ const hasForecast = d => !!(D && D.weather && ((D.weather.mid && D.weather.mid.d
 function whenNote() {
   if (MF.conds.has("weekend")) {
     const ds = weekendDays();
-    return ds.some(hasForecast) ? `${ds.map(d => DOW[dowOf(d)]).join("·")} 중 비 예보 없는 날이 있는 곳` : "주말 예보 전이라 날씨는 빼고 골랐어요";
+    return ds.some(hasForecast) ? `${ds.map(d => DOW[dowOf(d)]).join("·")} 중 비나 눈 예보 없는 날이 있는 곳` : "주말 예보 전이라 날씨는 빼고 골랐어요";
   }
-  if (MF.conds.has("tonight")) return hasForecast(todayStr()) ? "조명·야간 이용 되고 오늘 비 예보 없는 곳" : "조명·야간 이용 되는 곳";
+  if (MF.conds.has("tonight")) return hasForecast(todayStr()) ? "조명·야간 이용 되고 오늘 비나 눈 예보 없는 곳" : "조명·야간 이용 되는 곳";
   return "";
 }
 function whenRow(f) {          // 이번 주말을 고르면 목록 줄에 요일별 하늘을 붙인다
   if (!MF.conds.has("weekend") || roofed(f)) return "";
-  const parts = weekendDays().map(d => { const x = dayOf(f, d); return x ? `${DOW[dowOf(d)]} ${wet(x) ? "비" : esc(x.sky || "비 없음")}` : ""; }).filter(Boolean);
+  const parts = weekendDays().map(d => { const x = dayOf(f, d); return x ? `${DOW[dowOf(d)]} ${wet(x) ? wetWord(x) : esc(x.sky || "비 없음")}` : ""; }).filter(Boolean);
   return parts.join(", ");
 }
 function airTxt(gu) {
@@ -190,7 +192,7 @@ function tags(f) {
   if (f.io) b.push(esc(IO_TXT[f.io] + (f.ioG ? "(추정)" : "")));
   if (f.night) b.push(f.cur && f.cur.light ? "조명 있음" : "야간 이용");
   if (f.cur) b.push(`<span class="cur">${ico("check")}확인한 코트</span>`);
-  if (f.wx && isOut(f) && rainRisk(f.wx)) b.push(`<span class="rain">비 예보</span>`);
+  if (f.wx && isOut(f) && rainRisk(f.wx)) b.push(`<span class="rain">${rainRisk(f.wx)} 예보</span>`);
   if (f.ex) b.push(`<span class="ex">예시 데이터</span>`);
   return b.length ? `<p class="tags">${b.map(x => x.startsWith("<") ? x : `<span>${x}</span>`).join("")}</p>` : "";
 }
@@ -295,7 +297,7 @@ function rowHTML(f, origin) {
   if (f.cur) meta.push(`<span class="cur">${ico("check")}확인한 코트</span>`);
   const wr = whenRow(f);
   if (wr) meta.push(`<span>${wr}</span>`);
-  else if (f.wx && isOut(f) && rainRisk(f.wx)) meta.push(`<span class="rain">비 예보</span>`);
+  else if (f.wx && isOut(f) && rainRisk(f.wx)) meta.push(`<span class="rain">${rainRisk(f.wx)} 예보</span>`);
   const nx = nextTxt(f);
   return `<div class="row" data-open="${esc(f.id)}" role="button" tabindex="0">
     <div class="ric ${f.mine ? "mine" : cOf(f) + (isFree(f) ? " free" : "")}" aria-hidden="true">${spIc(f)}</div>
@@ -399,7 +401,7 @@ function renderWxBar() {
   const a = D.air && D.air.gu && D.air.gu[MF.gu !== "all" && MF.gu !== "out" ? MF.gu : "중구"];
   if (!w && !a) { el.hidden = true; return; }
   el.hidden = listMode;
-  const day = ([d, x]) => `<span class="wdy">${wIc(x)}<b>${DOW[dowOf(d)]}</b>${isRainy(x) ? `<span class="rain">비 ${x.pop}%</span>` : esc(x.sky || "")}${x.tmn != null && x.tmx != null ? ` ${x.tmn}°/${x.tmx}°` : ""}</span>`;
+  const day = ([d, x]) => `<span class="wdy">${wIc(x)}<b>${DOW[dowOf(d)]}</b>${isRainy(x) ? `<span class="rain">${wetWord(x)} ${x.pop}%</span>` : esc(x.sky || "")}${x.tmn != null && x.tmx != null ? ` ${x.tmn}°/${x.tmx}°` : ""}</span>`;
   el.innerHTML = (w ? `<span class="wl">${esc(where + w.label)}</span>${w.list.map(day).join("")}` : "")
     + (a && a.g10 ? `<span class="wdy">미세먼지 <b>${esc(a.g10)}</b></span>` : "");
 }

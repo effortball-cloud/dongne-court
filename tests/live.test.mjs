@@ -35,7 +35,7 @@ test("VAPID 서명이 맞다", async () => {
 // ── 흐름 ──
 const rows = [];
 const svc = (id, st, o = {}) => ({ SVCID: id, SVCSTATNM: st, PLACENM: "장충테니스장", SVCNM: `${id}번 코트`, RCPTBGNDT: "2026-12-01 09:00:00.0", RCPTENDDT: "2027-01-31 18:00:00.0", ...o });
-function world() {
+function world({ past = [] } = {}) {
   const db = new DatabaseSync(":memory:"), sent = []; let gone = false;
   const sql = { exec: (q, ...a) => { if (/;\s*\S/.test(q)) { db.exec(q); return { toArray: () => [] }; } const s = db.prepare(q); const r = /^\s*(SELECT)/i.test(q) ? s.all(...a) : (s.run(...a), []); return { toArray: () => r }; } };
   let init; const ctx = { storage: { sql, getAlarm: async () => 1, setAlarm: async () => {} }, blockConcurrencyWhile: (f) => (init = f()) };
@@ -45,7 +45,7 @@ function world() {
     if (u.includes("ListPublicReservationSport")) return Response.json({ ListPublicReservationSport: { list_total_count: rows.length, row: rows.map((r) => ({ ...r })) } });
     sent.push({ u, auth: o.headers.authorization }); return new Response(null, { status: gone ? 410 : 201 });
   };
-  const L = makeLive(class { constructor(c, e) { this.ctx = c; this.env = e; } });
+  const L = makeLive(class { constructor(c, e) { this.ctx = c; this.env = e; } }, past);
   const live = new L(ctx, { SEOUL_API_KEY: "k", VAPID_JWK: JSON.stringify(jwk.jwk), VAPID_SUBJECT: "https://x/", SVCMAP_URL: "https://x/svcmap.json" });
   const at = async (s) => { const real = Date.now; Date.now = () => kst(s); try { await live.alarm(); } finally { Date.now = real; } };
   const post = async (p, b) => (await live.fetch(new Request("https://x" + p, { method: "POST", body: JSON.stringify(b) }))).json();
@@ -66,6 +66,12 @@ test("자리가 나면 한 번만 알리고, 앱이 글을 받아 간다", async
   rows[0].SVCSTATNM = "예약마감"; await w.at(D + "10:08"); rows[0].SVCSTATNM = "접수중"; await w.at(D + "10:12");
   assert.equal(w.sent.length, 1);                                  // 30분 안에는 다시 안 보냄
   const s = w.live.state(); assert.deepEqual(s.f.s_jc, [2, 0, 3]);
+});
+test("지난 기록은 한 번만 넣고, 다시 열린 횟수에 더한다", async () => {
+  const w = world({ past: [[kst("2026-12-10T10:00"), "A", "s_jc"], [kst("2026-12-20T10:00"), "B", "s_jc"]] }); await w.ready();
+  rows.splice(0, 9, svc("A", "접수중")); await w.at(D + "10:00"); await w.at(D + "10:04");
+  assert.equal(w.live.state().f.s_jc[2], 2);
+  assert.equal(w.live.state().since, kst("2026-12-10T10:00"));
 });
 test("밤에 난 자리는 아침 7시에, 그새 찼으면 안 보낸다", async () => {
   for (const [still, n] of [[true, 1], [false, 0]]) {
