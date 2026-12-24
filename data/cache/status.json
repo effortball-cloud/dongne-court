@@ -2,32 +2,32 @@
  "reservations": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-25T01:03",
-  "last_ok": "2026-12-25T01:03",
+  "tried": "2026-12-25T04:03",
+  "last_ok": "2026-12-25T04:03",
   "note": "",
   "count": 789
  },
  "facilities": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-24T05:58",
-  "last_ok": "2026-12-24T05:58",
+  "tried": "2026-12-25T04:07",
+  "last_ok": "2026-12-25T04:07",
   "note": "",
   "count": 672
  },
  "weather": {
-  "ok": false,
+  "ok": true,
   "mode": "online",
-  "tried": "2026-12-25T00:21",
-  "last_ok": "2026-12-24T06:04",
-  "note": "요청 실패: https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=***&pageNo=2&numOfRows=1000&dataType=JSON&base_date=20261224&base_time=1700&nx=57&ny=127 (Remote end closed co",
+  "tried": "2026-12-25T04:09",
+  "last_ok": "2026-12-25T04:09",
+  "note": "",
   "count": 33
  },
  "air": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-25T00:21",
-  "last_ok": "2026-12-25T00:21",
+  "tried": "2026-12-25T04:09",
+  "last_ok": "2026-12-25T04:09",
   "note": "",
   "count": 25
  }
