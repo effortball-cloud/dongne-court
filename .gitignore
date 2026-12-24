@@ -11,4 +11,4 @@ tests/out/
 docs/ui/
 docs/사용자_할일.md
 *.log
-live/.wrangler/
+.wrangler/
