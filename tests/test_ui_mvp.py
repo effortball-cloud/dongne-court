@@ -167,6 +167,60 @@ class UiMvp(unittest.TestCase):
         p.wait_for_selector("#sheet.on .card")
         self.assertIn("서울 전체 예보", p.inner_text("#sheet .card"))
 
+    # ── 말로 찾기 (받아쓰기는 가짜로 넣는다. 문장별 뜻풀이는 voice.test.mjs) ──
+    FAKE_SR = """window.webkitSpeechRecognition = window.SpeechRecognition = class {
+      start() { window.__rec = this; }
+      stop() { this.onend(); }
+      hear(...parts) { this.onresult({results: parts.map(t => [{transcript: t}])}); }
+      fail(error) { this.onerror({error}); this.onend(); } }"""
+
+    def say(self, p, *parts):
+        p.click("#searchBtn")
+        self.assertIn("rec", p.get_attribute("#searchBtn", "class"))
+        p.evaluate("a => { __rec.hear(...a); __rec.stop(); }", list(parts))
+
+    def test_say(self):
+        F = self.data["facilities"]
+        has_grid = lambda f: f.get("wx") in self.data["weather"]["grids"]
+        lit = lambda f: bool(f.get("night")) or (is_in(f) and late_open(f))
+        on = lambda p, box: p.evaluate(f"[...document.querySelectorAll('#{box} .chip.on')].map(c => c.dataset.k)")
+        tmr = (kst_today() + timedelta(days=1)).isoformat()
+        RAIN = {"pop": 80, "pty": "비", "sky": "흐림", "tmn": 3, "tmx": 7}
+        p = self.open(self.with_weather({tmr: RAIN}), init=self.FAKE_SR)
+        self.assertTrue(p.is_hidden("#condChips .chip[data-k=day]"))
+
+        self.say(p, "내일 저녁", "성동구 농구장")
+        ball = [f for f in F if "basketball" in f["sp"] and f.get("gu") == "성동구" and lit(f)]
+        self.assertEqual(self.count(p), sum(1 for f in ball if is_in(f) or not has_grid(f)))
+        self.assertEqual((on(p, "spChips"), on(p, "condChips"), p.input_value("#guSel")), (["basketball"], ["day"], "성동구"))
+        self.assertIn("성동구에서", p.inner_text("#mapcount .cap"))
+        self.assertEqual(p.locator("#mapcount .said").count(), 0)
+        # 하루 칩을 끄면 칩도 사라진다
+        p.click("#condChips .chip[data-k=day]")
+        self.assertTrue(p.is_hidden("#condChips .chip[data-k=day]"))
+
+        # 못 거른 말은 알려 주고, 장소는 검색어로
+        self.say(p, "내일 아침 장충 테니스장")
+        self.assertIn("‘아침’ 빼고", p.inner_text("#mapcount .said"))
+        self.assertEqual((p.input_value("#mapQ"), p.input_value("#guSel")), ("장충", "all"))
+        self.assertGreater(self.count(p), 0)
+        self.assertIn("중 ‘장충’", p.inner_text("#mapcount .cap"))
+
+        # 조건이 하나도 없으면 고른 것을 건드리지 않는다. 마이크를 막았을 때도
+        p.click("#searchBtn")                       # 검색어 지우기
+        before = p.inner_text("#mapcount")
+        self.say(p, "안녕하세요")
+        self.assertIn("조건을 못 찾았어요", p.inner_text("#toast"))
+        p.click("#searchBtn"); p.evaluate("__rec.fail('not-allowed')")
+        self.assertIn("허용", p.inner_text("#toast"))
+        self.assertEqual(p.inner_text("#mapcount"), before)
+        self.assertFalse(p.evaluate("document.querySelector('#mapQ').readOnly"))
+        self.assertEqual(p.evaluate(TOUCH_AUDIT), [])
+
+        # 받아쓰기가 없는 브라우저는 예전처럼 돋보기
+        p = self.open(init="delete window.webkitSpeechRecognition; delete window.SpeechRecognition")
+        self.assertEqual(p.get_attribute("#searchBtn", "aria-label"), "찾기")
+
     # ── 구독 캘린더 ──
     def test_subscribe_feed(self):
         p = self.open()

@@ -94,6 +94,7 @@ h3 .n{font-size:var(--fs-sm);color:var(--tx2);font-weight:500;margin-left:6px}
 .chip:after{content:"";position:absolute;left:0;right:0;top:-3px;bottom:-3px}     /* 겉모습 38px + 위아래 3px → 누르는 영역 44px */
 .chip .sw{width:10px;height:10px;border-radius:3px;background:var(--c);flex:none}
 .chip .i{width:16px;height:16px}
+.chip[hidden]{display:none}
 .chip.on{color:var(--on-ac);background:var(--ac);box-shadow:none}
 .chip.on .sw{box-shadow:0 0 0 1.5px var(--on-ac)}
 .chips .sep{flex:0 0 1px;align-self:stretch;margin:10px 3px;background:var(--line2)}
@@ -122,6 +123,8 @@ body.has-notice .map-top{top:10px}
 .sbox input::-webkit-search-cancel-button{display:none}
 .sbtn{flex:none;width:var(--tap);height:var(--tap);border:0;background:none;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--tx)}
 .sbtn.on{background:var(--soft)}
+.sbtn.rec{background:var(--tx);color:var(--bg);animation:rec 1.2s ease-in-out infinite}   /* 듣는 중 */
+@keyframes rec{50%{opacity:.6}}
 .map-top .gubox select{height:48px;box-shadow:var(--sh-float)}
 /* 브랜드 표식: 위에서 본 코트(가운데 줄 + 가운데 원) */
 .mark{position:relative;flex:none;width:24px;height:24px;border-radius:7px;background:var(--tx)}
@@ -154,6 +157,7 @@ body.has-notice .map-top{top:10px}
 .sum .cap{display:block;font-weight:500;margin-top:2px}
 .sum .ex{display:block;font-size:var(--fs-sm);color:var(--tx2);margin-top:2px}
 .sum .wn{display:block;font-size:var(--fs-sm);color:var(--tx2);margin-top:2px}
+.sum .said{display:block;font-size:var(--fs-sm);color:var(--tx2);margin-top:2px;overflow-wrap:anywhere}
 .sum .linkbtn{padding:0;min-height:var(--tap)}
 .wxstrip{flex:none;display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;margin-top:12px;padding-top:11px;border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--tx2)}
 .wxstrip[hidden]{display:none}
@@ -352,7 +356,7 @@ input,select,textarea{font-size:16px!important}
   display:inline-flex;align-items:center;gap:6px}
 .linkbtn .i{width:16px;height:16px}
 .toast{position:fixed;left:50%;bottom:calc(var(--tab-h) + 22px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--tx);color:var(--bg);font-weight:600;
-  padding:11px 18px;border-radius:999px;z-index:3000;opacity:0;transition:.2s;pointer-events:none;font-size:var(--fs-sm);max-width:90vw;text-align:center}
+  padding:11px 18px;border-radius:22px;z-index:3000;opacity:0;transition:.2s;pointer-events:none;font-size:var(--fs-sm);width:max-content;max-width:90vw;text-align:center}
 .toast.on{opacity:1}
 
 /* 빈 화면 · 불러오는 중 · 오류 */

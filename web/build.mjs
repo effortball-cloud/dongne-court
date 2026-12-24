@@ -30,6 +30,7 @@ const html = src("index.html")
   .replace("/*STYLE*/", () => src("style.css"))
   .replace("/*CONFIG*/", () => safe(config))
   .replace("/*ICS*/", () => safe(src("ics.js")))
+  .replace("/*VOICE*/", () => safe(src("voice.js")))
   .replace("/*APP*/", () => safe(src("app.js")));
 
 const DIST = path.join(dir, "dist");

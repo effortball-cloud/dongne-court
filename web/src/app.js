@@ -153,7 +153,10 @@ const roofed = f => isIn(f);                                     // 실내·실�
 const dayOf = (f, d) => { const all = f.wx && gridDays(f.wx); return all ? all[d] || null : null; };
 const dryOn = (f, d) => roofed(f) || !wet(dayOf(f, d));         // 예보가 아직 없으면 거르지 않는다
 const lateOpen = f => { const m = /~\s*(\d{1,2})/.exec(f.hrs || ""); return !!m && (+m[1] >= 20 || +m[1] <= 3); };
-const tonightOK = f => !!(f.night || (roofed(f) && lateOpen(f))) && dryOn(f, todayStr());
+const eveOK = f => !!(f.night || (roofed(f) && lateOpen(f)));
+const tonightOK = f => eveOK(f) && dryOn(f, todayStr());
+const dayOK = f => (!MF.day.eve || eveOK(f)) && dryOn(f, MF.day.d);          // 말로 고른 하루
+const dayName = () => MF.day ? md(MF.day.d) + (MF.day.eve ? " 저녁" : "") : "";
 const weekendOK = f => weekendDays().some(d => dryOn(f, d));
 const hasForecast = d => !!(D && D.weather && ((D.weather.mid && D.weather.mid.days && D.weather.mid.days[d])
   || Object.values(D.weather.grids || {}).some(g => g.days && g.days[d])));
@@ -162,12 +165,14 @@ function whenNote() {
     const ds = weekendDays();
     return ds.some(hasForecast) ? `${ds.map(d => DOW[dowOf(d)]).join("·")} 중 비나 눈 예보 없는 날이 있는 곳` : "주말 예보 전이라 날씨는 빼고 골랐어요";
   }
+  if (MF.conds.has("day")) return (MF.day.eve ? "조명·야간 이용 되는 곳" : "") + (hasForecast(MF.day.d) ? `${MF.day.eve ? " 중 " : ""}그날 비나 눈 예보 없는 곳` : `${MF.day.eve ? ", " : ""}예보 전이라 날씨는 빼고 골랐어요`);
   if (MF.conds.has("tonight")) return hasForecast(todayStr()) ? "조명·야간 이용 되고 오늘 비나 눈 예보 없는 곳" : "조명·야간 이용 되는 곳";
   return "";
 }
-function whenRow(f) {          // 이번 주말을 고르면 목록 줄에 요일별 하늘을 붙인다
-  if (!MF.conds.has("weekend") || roofed(f)) return "";
-  const parts = weekendDays().map(d => { const x = dayOf(f, d); return x ? `${DOW[dowOf(d)]} ${wet(x) ? wetWord(x) : esc(x.sky || "비 없음")}` : ""; }).filter(Boolean);
+function whenRow(f) {          // 이번 주말이나 하루를 고르면 목록 줄에 요일별 하늘을 붙인다
+  const ds = MF.conds.has("weekend") ? weekendDays() : MF.conds.has("day") ? [MF.day.d] : [];
+  if (roofed(f)) return "";
+  const parts = ds.map(d => { const x = dayOf(f, d); return x ? `${DOW[dowOf(d)]} ${wet(x) ? wetWord(x) : esc(x.sky || "비 없음")}` : ""; }).filter(Boolean);
   return parts.join(", ");
 }
 function airTxt(gu) {
@@ -322,11 +327,14 @@ function go(tab, fromPop) {
 }
 
 // ── 지도 탭: 구(1개) + 종목(여러 개, OR) + 조건(여러 개, AND) ──
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;      // 없는 브라우저에서는 마이크 대신 돋보기
+let rec = null;
 let map, cluster, markers = {}, meMarker = null, mapViewSet = false, listMode = false, myPos = null;
-const MF = {gu: store.get("gu", "all"), sp: null, conds: new Set(), q: ""};
+const MF = {gu: store.get("gu", "all"), sp: null, conds: new Set(), q: "", day: null};     // day: {d, eve} 말로 고른 하루
 const COND = {
   tonight: {n: "오늘 저녁", g: "when", f: tonightOK},
   weekend: {n: "이번 주말", g: "when", f: weekendOK},
+  day: {get n() { return dayName(); }, g: "when", f: dayOK},          // 말로 찾기에서만 켜진다. 끄면 칩도 사라진다
   free: {n: "무료", f: isFree},
   out: {n: "실외", f: isOut, off: "in"},
   in: {n: "실내", f: isIn, off: "out"},
@@ -361,13 +369,14 @@ const DO = {basketball: "농구할", baseball: "야구할", tennis: "테니스 �
 function summary(n) {
   const keys = Object.keys(SP), on = keys.filter(k => MF.sp.has(k)), all = on.length === keys.length;
   const place = MF.gu === "all" ? "서울에서" : MF.gu === "out" ? "서울 밖에서" : `${MF.gu}에서`;
-  const time = MF.conds.has("tonight") ? "오늘 저녁 " : MF.conds.has("weekend") ? "이번 주말 " : "";
+  const time = MF.conds.has("tonight") ? "오늘 저녁 " : MF.conds.has("weekend") ? "이번 주말 " : MF.conds.has("day") ? dayName() + " " : "";
   const act = all ? "운동할" : on.length === 1 ? DO[on[0]] || `${SP[on[0]].n} 할` : `${on.map(k => SP[k].n).join("·")} 할`;
-  const cap = MF.q ? `${place} ‘${MF.q}’로 찾은 곳` : `${place} ${time}${act} 수 있는 곳`;
+  const can = `${place} ${time}${act} 수 있는 곳`;
+  const cap = !MF.q ? can : time || !all ? `${can} 중 ‘${MF.q}’` : `${place} ‘${MF.q}’로 찾은 곳`;
   const extra = [...MF.conds].filter(k => !COND[k].g).map(k => COND[k].n);
   return `<b>${num(n)}<small>곳</small></b><span class="cap">${esc(cap)}</span>${extra.length ? `<span class="ex">${esc(extra.join(", "))}만 골랐어요</span>` : ""}`;
 }
-function renderMarkers() {
+function renderMarkers(said) {          // said: 말로 찾은 직후, 못 거른 말이 있으면 한 줄
   if (!NOMAP) F.forEach(f => {
     const m = markers[f.id], show = matchMap(f, true);
     if (show && !m) { const mk = L.marker(f.ll, {icon: pinIcon(f, selId === f.id), keyboard: true, title: f.n, sp: mainSport(f)}).on("click", () => openSheet(f.id)); markers[f.id] = mk; cluster.addLayer(mk); }
@@ -375,6 +384,7 @@ function renderMarkers() {
   });
   const all = F.filter(f => matchMap(f, false));
   $("#mapcount").innerHTML = summary(all.length)
+    + (said ? `<span class="said">${esc(said)}</span>` : "")
     + (whenNote() ? `<span class="wn">${esc(whenNote())}</span>` : "")
     + (all.length ? "" : `<button class="linkbtn" data-reset="map">조건 지우기</button>`);
   if (listMode) { renderMapList(all); placeList(); }
@@ -438,7 +448,8 @@ function showOnMap(id) {
 function syncChips() {
   const allOn = Object.keys(SP).every(k => MF.sp.has(k));
   $$("#spChips .chip").forEach(ch => ch.classList.toggle("on", ch.dataset.all ? allOn : (!allOn && MF.sp.has(ch.dataset.k))));
-  $$("#condChips .chip").forEach(ch => { const on = MF.conds.has(ch.dataset.k); ch.classList.toggle("on", on); ch.setAttribute("aria-pressed", on); });
+  $$("#condChips .chip").forEach(ch => { const on = MF.conds.has(ch.dataset.k); ch.classList.toggle("on", on); ch.setAttribute("aria-pressed", on);
+    if (ch.dataset.k === "day") { ch.hidden = !on; ch.innerHTML = ico("cal") + esc(dayName()); } });
 }
 function resetMap() {
   MF.sp = new Set(Object.keys(SP)); MF.conds.clear(); MF.q = ""; $("#mapQ").value = ""; syncSearchBtn();
@@ -462,8 +473,8 @@ function setListMode(on, how) {
 }
 function syncSearchBtn() {
   const has = !!MF.q;
-  $("#searchBtn").innerHTML = ico(has ? "x" : "search");
-  $("#searchBtn").setAttribute("aria-label", has ? "검색어 지우기" : "찾기");
+  $("#searchBtn").innerHTML = ico(has ? "x" : SR ? "mic" : "search");
+  $("#searchBtn").setAttribute("aria-label", has ? "검색어 지우기" : SR ? "말로 찾기" : "찾기");
 }
 function placeList() {
   const dr = $("#drawer"), wrap = $(".map-wrap");
@@ -480,8 +491,11 @@ const fitSeoul = () => { if (map) map.fitBounds(SEOUL_VIEW, viewPad()); };
 function fitGu() {
   if (!map) return;
   if (MF.gu === "all") { fitSeoul(); return; }
-  const lls = F.filter(f => f.ll && (MF.gu === "out" ? !f.gu : f.gu === MF.gu)).map(f => f.ll);
-  if (lls.length) map.fitBounds(L.latLngBounds(lls).pad(0.15), viewPad({maxZoom: 15}));
+  fitTo(F.filter(f => MF.gu === "out" ? !f.gu : f.gu === MF.gu));
+}
+function fitTo(list) {
+  const lls = list.filter(f => f.ll).map(f => f.ll);
+  if (map && lls.length) map.fitBounds(L.latLngBounds(lls).pad(0.15), viewPad({maxZoom: 15}));
 }
 function guOptions(sel, withOut) {
   const used = new Set(F.map(f => f.gu).filter(Boolean));
@@ -553,10 +567,43 @@ function initMap() {
   $("#nearBtn").addEventListener("click", nearMe);
   $("#listBtn").addEventListener("click", () => setListMode(!listMode));
   $("#searchBtn").addEventListener("click", () => {
-    if (MF.q) { MF.q = ""; $("#mapQ").value = ""; renderMarkers(); syncSearchBtn(); } else $("#mapQ").focus();
+    if (rec) rec.stop();
+    else if (MF.q) { MF.q = ""; $("#mapQ").value = ""; renderMarkers(); syncSearchBtn(); }
+    else if (SR) listen();
+    else $("#mapQ").focus();
   });
+  syncSearchBtn();
   syncChips(); renderMarkers();
   if (MF.gu !== "all") { mapViewSet = true; setTimeout(fitGu, 80); }
+}
+// ── 말로 찾기: 소리 → 글자는 브라우저 받아쓰기, 글자 → 조건은 voice.js ──
+const SAY_EX = "토요일 저녁 성동구 농구장";
+const SAY_ERR = {"not-allowed": "마이크를 쓸 수 있게 허용해 주세요", "audio-capture": "마이크를 찾지 못했어요", "no-speech": "소리가 안 들렸어요. 다시 눌러 말해 주세요",
+  network: "지금은 받아쓰기에 연결할 수 없어요", "service-not-allowed": "이 브라우저는 받아쓰기를 막아 두었어요. 크롬이나 사파리에서 열어 주세요"};
+function listen() {
+  const q = $("#mapQ"), btn = $("#searchBtn"), hint = q.placeholder;
+  let said = "", err = "";
+  const done = () => {
+    rec = null; btn.classList.remove("rec"); q.readOnly = false; q.placeholder = hint; q.value = MF.q; syncSearchBtn();
+    if (said) applySaid(said); else if (err !== "aborted") toast(SAY_ERR[err] || SAY_ERR["no-speech"]);
+  };
+  rec = new SR(); rec.lang = "ko-KR"; rec.interimResults = true;
+  rec.onresult = e => { said = [...e.results].map(r => r[0].transcript.trim()).join(" ").trim(); q.value = said; };
+  rec.onerror = e => { err = e.error; };
+  rec.onend = done;
+  btn.classList.add("rec"); btn.setAttribute("aria-label", "그만 듣기"); q.readOnly = true; q.placeholder = `예: ${SAY_EX}`;
+  try { rec.start(); } catch (e) { done(); }
+}
+function applySaid(text) {
+  const place = f => [f.n, f.gu, f.area, f.ad, ...(f.subs || [])].join(" ").toLowerCase();
+  const r = window.DCVOICE.parse(text, {today: todayStr(), gus: SEOUL_GU, hit: w => F.some(f => place(f).includes(w.toLowerCase()))});
+  if (!r.any) return toast(`조건을 못 찾았어요. ‘${SAY_EX}’처럼 말해 보세요`);
+  MF.sp = new Set(r.sp.length ? r.sp : Object.keys(SP)); MF.conds = new Set(r.conds); MF.day = r.day; MF.q = $("#mapQ").value = r.q;
+  if (r.gu) { MF.gu = $("#guSel").value = r.gu; store.set("gu", r.gu); }
+  syncSearchBtn(); syncChips();
+  ["#spChips", "#condChips"].forEach(b => { const c = $(b + " .chip.on"); if (c) c.scrollIntoView({block: "nearest", inline: "center"}); });   // 고른 칩이 옆으로 숨어 있지 않게
+  renderMarkers(r.dropped.length ? `‘${r.dropped.join("’, ‘")}’ 빼고 찾았어요` : "");
+  if (r.near) nearMe(); else if (r.gu || r.q) { const found = F.filter(f => matchMap(f, true)); found.length ? fitTo(found) : fitGu(); }
 }
 // 첫 화면 주 행동: 목록을 열고 내 위치에서 가까운 순으로 (위치를 못 받으면 지도 가운데 기준 그대로)
 function nearMe() {
@@ -1052,6 +1099,10 @@ function renderInfo() {
       <ul><li>사진은 사람 얼굴과 차량 번호가 안 보이게 찍어 주세요</li><li>보내 주신 사진은 동의한 범위에서만 써요</li></ul>
       <div class="btns"><button class="btn p" data-report="">${ico("plus")}새 코트 알리기</button></div>
       <p class="tiny" style="margin:8px 0 0">틀린 정보는 시설 카드 아래 <b>정보가 틀렸어요</b>로 알려 주세요.${rep ? "" : " 제보 창구는 공개 때 열려요."}</p></div></details>
+    <details class="acc"><summary>말로 찾기</summary><div><ul>
+      <li>검색창의 마이크를 누르고 ‘토요일 저녁 성동구 농구장’처럼 말하면 조건을 대신 골라 드려요</li>
+      <li>아침이나 낮처럼 저녁이 아닌 시간은 아직 거르지 못해요</li>
+      <li>받아쓰기는 쓰는 브라우저(구글, 애플 등)가 해요. 동네코트는 목소리를 받거나 저장하지 않아요</li></ul></div></details>
     <details class="acc"><summary>자리·접수 알림</summary><div><ul>
       <li>서울 공공서비스예약 상태를 몇 분마다 확인해, 예약이 찼던 곳이 다시 열리면 알려 드려요</li>
       <li>취소로 난 자리가 대부분이지만, 운영 기관이 새로 연 경우도 있어요. 알림을 받고 들어가도 먼저 예약한 사람이 있을 수 있어요</li>
