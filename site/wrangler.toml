@@ -1,0 +1,7 @@
+# 동네코트 주소 Worker. 올리기: cd site && npx wrangler deploy (비밀값 없음)
+name = "dongne-court"
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+send_metrics = false
+workers_dev = true
+preview_urls = false

@@ -7,7 +7,7 @@ import { json, makeLive } from "./store.mjs";
 export default {
   async fetch(req, env) {
     const origin = req.headers.get("origin") || "";
-    const ok = origin === env.SITE_ORIGIN || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
+    const ok = env.SITE_ORIGIN.split(" ").includes(origin) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
     const cors = ok ? { "access-control-allow-origin": origin, "access-control-allow-headers": "content-type", "access-control-allow-methods": "GET,POST", "access-control-max-age": "86400", vary: "origin" } : {};
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
     const { pathname } = new URL(req.url);

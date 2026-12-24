@@ -5,7 +5,7 @@ compatibility_date = "2026-11-01"
 send_metrics = false
 
 [vars]
-SITE_ORIGIN = "https://effortball-cloud.github.io"
+SITE_ORIGIN = "https://dongne-court.hwarang-app.workers.dev https://effortball-cloud.github.io"
 SVCMAP_URL = "https://effortball-cloud.github.io/dongne-court/data/svcmap.json"
 VAPID_SUBJECT = "https://effortball-cloud.github.io/dongne-court/"
 

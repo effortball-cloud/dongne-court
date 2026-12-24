@@ -6,7 +6,7 @@ A map of **public sports courts in Seoul** that answers one question: *"Where ca
 Free court locations, the booking status from Seoul's public reservation system, and this weekend's weather, on one screen.
 It never takes bookings or payments itself. It always sends you to the official reservation page.
 
-**Live preview:** https://effortball-cloud.github.io/dongne-court/ (UI in Korean, not indexed until the public launch)
+**Live preview:** https://dongne-court.hwarang-app.workers.dev/ (UI in Korean, not indexed until the public launch)
 
 ## Why this exists
 

@@ -52,7 +52,7 @@ SEOUL_API_KEY=... DATA_GO_KR_KEY=... python pipeline/build.py --collect
 
 ## 공개 링크·자동 갱신 (2026-11-29)
 
-https://effortball-cloud.github.io/dongne-court/ — 저장소 `effortball-cloud/dongne-court`(공개)에 수집 코드가 올라가 있고, GitHub Actions(`.github/workflows/daily.yml`)가 수집 → 빌드 → GitHub Pages 배포를 한다. 키는 저장소 Secrets(SEOUL_API_KEY·DATA_GO_KR_KEY·VWORLD_KEY)에만 있다. 화면에는 브이월드 키를 넣지 않고(OSM 지도), 정식 공개(2027-02-14) 전이라 noindex.
+https://dongne-court.hwarang-app.workers.dev/ (2026-12-25부터. `site/worker.mjs`가 GitHub Pages 내용을 그대로 전달, 옛 주소 https://effortball-cloud.github.io/dongne-court/ 도 같은 내용으로 열려 있음) — 저장소 `effortball-cloud/dongne-court`(공개)에 수집 코드가 올라가 있고, GitHub Actions(`.github/workflows/daily.yml`)가 수집 → 빌드 → GitHub Pages 배포를 한다. 키는 저장소 Secrets(SEOUL_API_KEY·DATA_GO_KR_KEY·VWORLD_KEY)에만 있다. 화면에는 브이월드 키를 넣지 않고(OSM 지도), 정식 공개(2027-02-14) 전이라 noindex.
 
 | 무엇 | 언제(한국 시간) |
 |---|---|
