@@ -17,8 +17,104 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:S261222233033209264-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T100000
+DTEND;TZID=Asia/Seoul:20261225T103000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 1번 코
+ 트(주말)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 1번 코트(주
+ 말)\n접수 12/25(금) 10:00 ~ 1/31(일) 10:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222233033209264\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222233033209264
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 1번
+  코트(주말)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222232345839893-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T100000
+DTEND;TZID=Asia/Seoul:20261225T103000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 2번 코
+ 트(주말)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 2번 코트(주
+ 말)\n접수 12/25(금) 10:00 ~ 1/31(일) 10:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222232345839893\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222232345839893
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 2번
+  코트(주말)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222233418590688-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T100000
+DTEND;TZID=Asia/Seoul:20261225T103000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번 코
+ 트(주말)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 3번 코트(주
+ 말)\n접수 12/25(금) 10:00 ~ 1/31(일) 10:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222233418590688\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222233418590688
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번
+  코트(주말)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222233653478455-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T100000
+DTEND;TZID=Asia/Seoul:20261225T103000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번 코
+ 트(휴일)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 3번 코트(휴
+ 일)\n접수 12/25(금) 10:00 ~ 1/31(일) 10:01\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222233653478455\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222233653478455
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번
+  코트(휴일)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S261224211145130811-rcpt@dongne-court
-DTSTAMP:20261225T152846Z
+DTSTAMP:20261225T161155Z
 DTSTART;TZID=Asia/Seoul:20261225T100000
 DTEND;TZID=Asia/Seoul:20261225T103000
 SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 C코트 
@@ -42,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261224210804820635-rcpt@dongne-court
-DTSTAMP:20261225T152846Z
+DTSTAMP:20261225T161155Z
 DTSTART;TZID=Asia/Seoul:20261225T100000
 DTEND;TZID=Asia/Seoul:20261225T103000
 SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 C코트 
@@ -65,8 +161,200 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:S261222225509982634-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 1번 코
+ 트(라이트)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 1번 코트(라
+ 이트)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261222225509982634\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222225509982634
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 1번
+  코트(라이트)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222221932013886-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 1번 코
+ 트(평일)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 1번 코트(평
+ 일)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222221932013886\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222221932013886
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 1번
+  코트(평일)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222230031354902-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 2번 코
+ 트(라이트)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 2번 코트(라
+ 이트)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261222230031354902\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222230031354902
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 2번
+  코트(라이트)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222222555996432-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 2번 코
+ 트(평일)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 2번 코트(평
+ 일)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222222555996432\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222222555996432
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 2번
+  코트(평일)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222230449903917-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번 코
+ 트(라이트)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 3번 코트(라
+ 이트)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261222230449903917\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222230449903917
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번
+  코트(라이트)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222223215294780-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번 코
+ 트(평일)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 3번 코트(평
+ 일)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222223215294780\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222223215294780
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 3번
+  코트(평일)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222231452655848-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 4번 코
+ 트(라이트)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 4번 코트(라
+ 이트)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261222231452655848\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222231452655848
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 4번
+  코트(라이트)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261222225201590384-rcpt@dongne-court
+DTSTAMP:20261225T161155Z
+DTSTART;TZID=Asia/Seoul:20261225T103000
+DTEND;TZID=Asia/Seoul:20261225T110000
+SUMMARY:[접수 시작] 월곡테니스장 1월_월곡테니스장 4번 코
+ 트(평일)
+DESCRIPTION:월곡테니스장 · 1월_월곡테니스장 4번 코트(평
+ 일)\n접수 12/25(금) 10:30 ~ 1/31(일) 10:31\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261222225201590384\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:월곡테니스장 · 서울특별시 성북구 화랑로13길 144
+  (하월곡동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261222225201590384
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 월곡테니스장 1월_월곡테니스장 4번
+  코트(평일)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:S261224205753299349-rcpt@dongne-court
-DTSTAMP:20261225T152846Z
+DTSTAMP:20261225T161155Z
 DTSTART;TZID=Asia/Seoul:20261225T120000
 DTEND;TZID=Asia/Seoul:20261225T123000
 SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 A코트
@@ -89,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261224213509459136-rcpt@dongne-court
-DTSTAMP:20261225T152846Z
+DTSTAMP:20261225T161155Z
 DTSTART;TZID=Asia/Seoul:20261225T120000
 DTEND;TZID=Asia/Seoul:20261225T123000
 SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 A코트(
@@ -113,7 +401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261224212253383613-rcpt@dongne-court
-DTSTAMP:20261225T152846Z
+DTSTAMP:20261225T161155Z
 DTSTART;TZID=Asia/Seoul:20261225T120000
 DTEND;TZID=Asia/Seoul:20261225T123000
 SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 B코트
