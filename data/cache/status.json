@@ -16,18 +16,18 @@
   "count": 672
  },
  "weather": {
-  "ok": false,
+  "ok": true,
   "mode": "online",
-  "tried": "2026-12-25T04:35",
-  "last_ok": "2026-12-25T04:09",
-  "note": "요청 실패: https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst?serviceKey=***&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261224&base_time=2000&nx=58&ny=126 (Remote end closed co",
+  "tried": "2026-12-25T09:04",
+  "last_ok": "2026-12-25T09:04",
+  "note": "",
   "count": 33
  },
  "air": {
   "ok": true,
   "mode": "online",
-  "tried": "2026-12-25T04:35",
-  "last_ok": "2026-12-25T04:35",
+  "tried": "2026-12-25T09:04",
+  "last_ok": "2026-12-25T09:04",
   "note": "",
   "count": 25
  }
