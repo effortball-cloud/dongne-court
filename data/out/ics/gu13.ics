@@ -16,4 +16,199 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261224142456534171-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
+ 공휴일 야간 B코트 1월1일~15일
+DESCRIPTION:가좌테니스장 · 가좌테니스장 주말 및 공휴일 
+ 야간 B코트 1월1일~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S261224142456534171\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224142456534171
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 주말 
+ 및 공휴일 야간 B코트 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224142325298134-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 주말 및 
+ 공휴일 주간 1월1일~15일
+DESCRIPTION:가좌테니스장 · 가좌테니스장 주말 및 공휴일 
+ 주간 1월1일~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261224142325298134\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224142325298134
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 주말 
+ 및 공휴일 주간 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224142057366431-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 야간
+  B코트 12월16일~31일
+DESCRIPTION:가좌테니스장 · 가좌테니스장 평일 야간 B코트 
+ 12월16일~31일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 방법
+ : 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReser
+ vView.do?rsv_svc_id=S261224142057366431\n동네코트 구독 캘린더예
+ 요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인
+ 하세요.
+LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224142057366431
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 평일 
+ 야간 B코트 12월16일~31일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224141854890078-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 가좌테니스장 가좌테니스장 평일 주간
+  B코트 1월1일~15일
+DESCRIPTION:가좌테니스장 · 가좌테니스장 평일 주간 B코트 
+ 1월1일~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 방법: 
+ 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservV
+ iew.do?rsv_svc_id=S261224141854890078\n동네코트 구독 캘린더예요
+ . 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하
+ 세요.
+LOCATION:가좌테니스장 · 서울 서대문구 홍은동 산 26-170
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224141854890078
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 가좌테니스장 가좌테니스장 평일 
+ 주간 B코트 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224142905532611-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
+ 공휴일 야간 1월1일~15일
+DESCRIPTION:현저테니스장 · 현저테니스장 주말 및 공휴일 
+ 야간 1월1일~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261224142905532611\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:현저테니스장 · 서울특별시 서대문구 통일로 279-3
+ 7 (현저동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224142905532611
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현저테니스장 현저테니스장 주말 
+ 및 공휴일 야간 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224142715280228-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 현저테니스장 현저테니스장 주말 및 
+ 공휴일 주간 1월1일~15일
+DESCRIPTION:현저테니스장 · 현저테니스장 주말 및 공휴일 
+ 주간 1월1일~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261224142715280228\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:현저테니스장 · 서울특별시 서대문구 통일로 279-3
+ 7 (현저동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224142715280228
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현저테니스장 현저테니스장 주말 
+ 및 공휴일 주간 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224143151262350-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 주말 및 
+ 공휴일 야간 1월1일~15일
+DESCRIPTION:홍은테니스장 · 홍은테니스장 주말 및 공휴일 
+ 야간 1월1일~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 
+ 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selec
+ tReservView.do?rsv_svc_id=S261224143151262350\n동네코트 구독 캘린
+ 더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서 
+ 확인하세요.
+LOCATION:홍은테니스장 · 서울특별시 서대문구 통일로48나
+ 길 33 (홍은동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224143151262350
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 홍은테니스장 홍은테니스장 주말 
+ 및 공휴일 야간 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224143029405148-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T000000
+DTEND;TZID=Asia/Seoul:20261225T003000
+SUMMARY:[접수 시작] 홍은테니스장 홍은테니스장 평일 주간
+  1월1일~15일
+DESCRIPTION:홍은테니스장 · 홍은테니스장 평일 주간 1월1일
+ ~15일\n접수 12/25(금) 00:00 ~ 1/15(금) 00:01\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S261224143029405148\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:홍은테니스장 · 서울특별시 서대문구 통일로48나
+ 길 33 (홍은동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224143029405148
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 홍은테니스장 홍은테니스장 평일 
+ 주간 1월1일~15일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -16,4 +16,122 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:S261224211145130811-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T100000
+DTEND;TZID=Asia/Seoul:20261225T103000
+SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 C코트 
+ 주말(일)
+DESCRIPTION:정릉테니스장 · 1월 정릉테니스장 C코트 주말(
+ 일)\n접수 12/25(금) 10:00 ~ 1/31(일) 17:00\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261224211145130811\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:정릉테니스장 · 서울특별시 성북구 정릉로6가길 3
+ 0(정릉동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224211145130811
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 정릉테니스장 1월 정릉테니스장 C코
+ 트 주말(일)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224210804820635-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T100000
+DTEND;TZID=Asia/Seoul:20261225T103000
+SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 C코트 
+ 주말(토)
+DESCRIPTION:정릉테니스장 · 1월 정릉테니스장 C코트 주말(
+ 토)\n접수 12/25(금) 10:00 ~ 1/30(토) 17:00\n선정 방법: 선착순\
+ n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
+ _svc_id=S261224210804820635\n동네코트 구독 캘린더예요. 접수 
+ 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:정릉테니스장 · 서울특별시 성북구 정릉로6가길 3
+ 0(정릉동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224210804820635
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 정릉테니스장 1월 정릉테니스장 C코
+ 트 주말(토)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224205753299349-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T120000
+DTEND;TZID=Asia/Seoul:20261225T123000
+SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 A코트
+DESCRIPTION:정릉테니스장 · 1월 정릉테니스장 A코트\n접수 1
+ 2/25(금) 12:00 ~ 1/29(금) 16:00\n선정 방법: 선착순\n예약: https
+ ://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26122
+ 4205753299349\n동네코트 구독 캘린더예요. 접수 시각은 바
+ 뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:정릉테니스장 · 서울특별시 성북구 정릉로6가길 3
+ 0(정릉동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224205753299349
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 정릉테니스장 1월 정릉테니스장 A코
+ 트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224213509459136-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T120000
+DTEND;TZID=Asia/Seoul:20261225T123000
+SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 A코트(
+ 조명)
+DESCRIPTION:정릉테니스장 · 1월 정릉테니스장 A코트(조명)\n
+ 접수 12/25(금) 12:00 ~ 1/29(금) 17:00\n선정 방법: 선착순\n예
+ 약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc
+ _id=S261224213509459136\n동네코트 구독 캘린더예요. 접수 시
+ 각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:정릉테니스장 · 서울특별시 성북구 정릉로6가길 3
+ 0(정릉동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224213509459136
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 정릉테니스장 1월 정릉테니스장 A코
+ 트(조명)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224212253383613-rcpt@dongne-court
+DTSTAMP:20261225T011319Z
+DTSTART;TZID=Asia/Seoul:20261225T120000
+DTEND;TZID=Asia/Seoul:20261225T123000
+SUMMARY:[접수 시작] 정릉테니스장 1월 정릉테니스장 B코트
+DESCRIPTION:정릉테니스장 · 1월 정릉테니스장 B코트\n접수 1
+ 2/25(금) 12:00 ~ 1/29(금) 14:00\n선정 방법: 선착순\n예약: https
+ ://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S26122
+ 4212253383613\n동네코트 구독 캘린더예요. 접수 시각은 바
+ 뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:정릉테니스장 · 서울특별시 성북구 정릉로6가길 3
+ 0(정릉동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224212253383613
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 정릉테니스장 1월 정릉테니스장 B코
+ 트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
