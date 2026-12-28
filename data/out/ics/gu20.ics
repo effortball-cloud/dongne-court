@@ -17,163 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261211185629935960-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.23~1
- 2.27) / 동작구민 3인이상 (월\,화)우선 접수
-DESCRIPTION:동작파크골프장 · 동작파크골프장(12.23~12.27) / 
- 동작구민 3인이상 (월\,화)우선 접수\n접수 12/14(월) 09:00 ~
-  12/25(금) 23:55\n선정 방법: 선착순\n예약: https://yeyak.seoul.g
- o.kr/web/reservation/selectReservView.do?rsv_svc_id=S261211185629935960\n
- 동네코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니
-  예약 사이트에서 확인하세요.
-LOCATION:동작파크골프장 · 서울특별시 동작구 현충로 257(
- 동작동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261211185629935960
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 동작파크골프장 동작파크골프장(12.
- 23~12.27) / 동작구민 3인이상 (월\,화)우선 접수
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261209125216719214-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
- 린파크골프장 / 시범운영(12.22~12.27) / 동작구민 (월\,화)
- 우선 접수
-DESCRIPTION:사당동 스크린파크골프장 · 사당동 스크린파크
- 골프장 / 시범운영(12.22~12.27) / 동작구민 (월\,화)우선 접
- 수\n접수 12/14(월) 09:00 ~ 12/27(일) 00:00\n선정 방법: 선착순\
- n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv
- _svc_id=S261209125216719214\n동네코트 구독 캘린더예요. 접수 
- 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
-LOCATION:사당동 스크린파크골프장 · 서울특별시 동작구 
- 사당로16아길 6(사당동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261209125216719214
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 사당동 스크린파크골프장 사당동 
- 스크린파크골프장 / 시범운영(12.22~12.27) / 동작구민 (월\,
- 화)우선 접수
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261209124702431989-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
- 린파크골프 스테이션(12.22~12.27) / 동작구민 3인이상 (월\,
- 화)우선 접수
-DESCRIPTION:상도역 스크린파크골프장 · 상도역 스크린파크
- 골프 스테이션(12.22~12.27) / 동작구민 3인이상 (월\,화)우
- 선 접수\n접수 12/14(월) 09:00 ~ 12/27(일) 00:00\n선정 방법: 선
- 착순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView
- .do?rsv_svc_id=S261209124702431989\n동네코트 구독 캘린더예요. 
- 접수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세
- 요.
-LOCATION:상도역 스크린파크골프장 · 서울특별시 동작구 
- 상도로 지하272(상도1동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261209124702431989
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 상도역 스크린파크골프장 상도역 
- 스크린파크골프 스테이션(12.22~12.27) / 동작구민 3인이상 
- (월\,화)우선 접수
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261208183003191451-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/26~27) 일일이용 [4번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/26~27) 일일이용 [4번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261208183003191451\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261208183003191451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/26~27) 일일이용 [4번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261208183349136899-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/26~27) 일일이용 [5번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/26~27) 일일이용 [5번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261208183349136899\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261208183349136899
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/26~27) 일일이용 [5번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261208183531845377-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/26~27) 일일이용 [6번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/26~27) 일일이용 [6번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261208183531845377\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261208183531845377
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/26~27) 일일이용 [6번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S251209131904970635-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -198,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209133301887008-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -223,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209100846015400-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261214T100000
 DTEND;TZID=Asia/Seoul:20261214T103000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 1월 보라매공
@@ -248,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261212161856435246-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말-전국)27.1
@@ -273,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261214180630552587-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (주말야간)27.1
@@ -298,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261212163320053443-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일-전국)27.1
@@ -323,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261214171547353276-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일야간\,주
@@ -348,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261214163353821884-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T090000
 DTEND;TZID=Asia/Seoul:20261215T093000
 SUMMARY:[접수 시작] 노량진 축구장\, 야구장 (평일주간)27.1
@@ -373,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261221083111277456-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261220T000000
 DTEND;TZID=Asia/Seoul:20261220T003000
 SUMMARY:[접수 시작] 보라매공원 보라매테니스장 2번코트 
@@ -397,7 +242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261218132011733949-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(12.30~1
@@ -422,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261216104935312520-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -449,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261216103837659562-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -476,7 +321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261216102959147966-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -503,7 +348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261217162348018560-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -528,7 +373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261217162719312809-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -553,7 +398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261217162900924768-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -578,7 +423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209095024061685-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261225T090000
 DTEND;TZID=Asia/Seoul:20261225T093000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 보라매공원 
@@ -603,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261224104926177053-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261226T090000
 DTEND;TZID=Asia/Seoul:20261226T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (27.1월)
@@ -628,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223172744239316-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261226T090000
 DTEND;TZID=Asia/Seoul:20261226T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (27.1월)
@@ -653,7 +498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223174712549877-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261226T090000
 DTEND;TZID=Asia/Seoul:20261226T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (27.1월)
@@ -678,7 +523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261224143223902084-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261228T090000
 DTEND;TZID=Asia/Seoul:20261228T093000
 SUMMARY:[접수 시작] 동작파크골프장 동작파크골프장(1.6~1.1
@@ -703,7 +548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223171435039623-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261228T090000
 DTEND;TZID=Asia/Seoul:20261228T093000
 SUMMARY:[접수 시작] 사당동 스크린파크골프장 사당동 스크
@@ -730,7 +575,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223170253714130-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261228T090000
 DTEND;TZID=Asia/Seoul:20261228T093000
 SUMMARY:[접수 시작] 상도역 스크린파크골프장 상도역 스크
@@ -752,6 +597,81 @@ ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 상도역 스크린파크골프장 상도역 
  스크린파크골프 스테이션(1.5~1.10) / 동작구민 3인이상 (
  월\,화)우선 접수
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224131118455306-rcpt@dongne-court
+DTSTAMP:20261228T005257Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(1/9~10) 일일이용 [4번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(1/9~10) 일일이용 [4번 코트]\n접수 12/28(월) 09:00 ~ 1/10(일
+ ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
+ eservation/selectReservView.do?rsv_svc_id=S261224131118455306\n동네코
+ 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
+ 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224131118455306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(1/9~10) 일일이용 [4번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224131543177847-rcpt@dongne-court
+DTSTAMP:20261228T005257Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(1/9~10) 일일이용 [5번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(1/9~10) 일일이용 [5번 코트]\n접수 12/28(월) 09:00 ~ 1/10(일
+ ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
+ eservation/selectReservView.do?rsv_svc_id=S261224131543177847\n동네코
+ 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
+ 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224131543177847
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(1/9~10) 일일이용 [5번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224131923705973-rcpt@dongne-court
+DTSTAMP:20261228T005257Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(1/9~10) 일일이용 [6번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(1/9~10) 일일이용 [6번 코트]\n접수 12/28(월) 09:00 ~ 1/10(일
+ ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
+ eservation/selectReservView.do?rsv_svc_id=S261224131923705973\n동네코
+ 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
+ 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224131923705973
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(1/9~10) 일일이용 [6번 코트]
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

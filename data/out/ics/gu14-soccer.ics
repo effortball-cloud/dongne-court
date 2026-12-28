@@ -17,33 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S210409130727046749-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공휴일
- ] 마포 난지천 인조잔디 축구장
-DESCRIPTION:난지천 인조잔디 축구장 · ■ [토/공휴일] 마포 
- 난지천 인조잔디 축구장\n접수 12/14(월) 09:00 ~ 12/15(화) 18:
- 00\n선정 방법: 추첨\n예약: https://yeyak.seoul.go.kr/web/reservati
- on/selectReservView.do?rsv_svc_id=S210409130727046749\n동네코트 구독
-  캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트
- 에서 확인하세요.
-LOCATION:난지천 인조잔디 축구장 · 서울특별시 마포구 월
- 드컵로 365(상암동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S210409130727046749
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 난지천 인조잔디 축구장 ■ [토/공
- 휴일] 마포 난지천 인조잔디 축구장
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261214100345043488-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T130000
 DTEND;TZID=Asia/Seoul:20261215T133000
 SUMMARY:[접수 시작] 서울특별시 산악문화체험센터 1월 [공
@@ -70,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261214093435711783-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261215T130000
 DTEND;TZID=Asia/Seoul:20261215T133000
 SUMMARY:[접수 시작] 서울특별시 산악문화체험센터 1월 [평
@@ -97,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261221103412541339-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T104000
 DTEND;TZID=Asia/Seoul:20261221T111000
 SUMMARY:[접수 시작] 서울월드컵경기장 test(예약금지)-보조

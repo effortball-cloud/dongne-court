@@ -17,83 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261208183003191451-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/26~27) 일일이용 [4번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/26~27) 일일이용 [4번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261208183003191451\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261208183003191451
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/26~27) 일일이용 [4번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261208183349136899-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/26~27) 일일이용 [5번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/26~27) 일일이용 [5번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261208183349136899\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261208183349136899
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/26~27) 일일이용 [5번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261208183531845377-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
-DTSTART;TZID=Asia/Seoul:20261214T090000
-DTEND;TZID=Asia/Seoul:20261214T093000
-SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
- 턴장 주말(12/26~27) 일일이용 [6번 코트]
-DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
- 말(12/26~27) 일일이용 [6번 코트]\n접수 12/14(월) 09:00 ~ 12/27(
- 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
- b/reservation/selectReservView.do?rsv_svc_id=S261208183531845377\n동네
- 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
- 약 사이트에서 확인하세요.
-LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
-  50-26 (흑석동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261208183531845377
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
- 민턴장 주말(12/26~27) 일일이용 [6번 코트]
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:XML-무학봉4-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 무학봉체육관 무학봉체육관(배드민턴
@@ -117,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-배드민턴-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 충무스포츠센터 배드민턴장(중구) [서
@@ -141,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원2-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 다목적체육관 
@@ -165,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원4-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
@@ -189,7 +114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261217162348018560-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -214,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261217162719312809-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -239,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261217162900924768-rcpt@dongne-court
-DTSTAMP:20261227T234113Z
+DTSTAMP:20261228T005257Z
 DTSTART;TZID=Asia/Seoul:20261221T090000
 DTEND;TZID=Asia/Seoul:20261221T093000
 SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
@@ -259,6 +184,81 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
  민턴장 주말(1/2~3) 일일이용 [6번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224131118455306-rcpt@dongne-court
+DTSTAMP:20261228T005257Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(1/9~10) 일일이용 [4번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(1/9~10) 일일이용 [4번 코트]\n접수 12/28(월) 09:00 ~ 1/10(일
+ ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
+ eservation/selectReservView.do?rsv_svc_id=S261224131118455306\n동네코
+ 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
+ 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224131118455306
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(1/9~10) 일일이용 [4번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224131543177847-rcpt@dongne-court
+DTSTAMP:20261228T005257Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(1/9~10) 일일이용 [5번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(1/9~10) 일일이용 [5번 코트]\n접수 12/28(월) 09:00 ~ 1/10(일
+ ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
+ eservation/selectReservView.do?rsv_svc_id=S261224131543177847\n동네코
+ 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
+ 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224131543177847
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(1/9~10) 일일이용 [5번 코트]
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261224131923705973-rcpt@dongne-court
+DTSTAMP:20261228T005257Z
+DTSTART;TZID=Asia/Seoul:20261228T090000
+DTEND;TZID=Asia/Seoul:20261228T093000
+SUMMARY:[접수 시작] 현충실내배드민턴장 현충실내배드민
+ 턴장 주말(1/9~10) 일일이용 [6번 코트]
+DESCRIPTION:현충실내배드민턴장 · 현충실내배드민턴장 주
+ 말(1/9~10) 일일이용 [6번 코트]\n접수 12/28(월) 09:00 ~ 1/10(일
+ ) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/r
+ eservation/selectReservView.do?rsv_svc_id=S261224131923705973\n동네코
+ 트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 
+ 사이트에서 확인하세요.
+LOCATION:현충실내배드민턴장 · 서울특별시 동작구 서달로
+  50-26 (흑석동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261224131923705973
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 현충실내배드민턴장 현충실내배드
+ 민턴장 주말(1/9~10) 일일이용 [6번 코트]
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
