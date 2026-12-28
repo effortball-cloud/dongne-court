@@ -1,10 +1,10 @@
 {
  "reservations": {
-  "ok": true,
+  "ok": false,
   "mode": "online",
-  "tried": "2026-12-28T09:52",
+  "tried": "2026-12-29T04:40",
   "last_ok": "2026-12-28T09:52",
-  "note": "",
+  "note": "JSON이 아닌 응답: http://openapi.seoul.go.kr:8088/***/json/ListPublicReservationSport/1/1000/ → <RESULT><CODE>ERROR-500</CODE><MESSAGE><![CDATA[서버 오류입니다.\n지속적으로 발생시 열린 데이터 광장으로 문의(Q&A) 바랍니다.(HTTP operation ",
   "count": 806
  },
  "facilities": {
