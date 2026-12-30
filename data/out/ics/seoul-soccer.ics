@@ -17,233 +17,8 @@ TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:S261204130157320750-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 광장동 다목적구장(풋살장) 광장동 다
- 목적구장(풋살장) 대관(1월)
-DESCRIPTION:광장동 다목적구장(풋살장) · 광장동 다목적구
- 장(풋살장) 대관(1월)\n접수 12/16(수) 10:00 ~ 1/30(토) 23:59\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S261204130157320750\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:광장동 다목적구장(풋살장) · 서울특별시 광진구 
- 천호대로140길 60(광장동 582-3)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261204130157320750
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 광장동 다목적구장(풋살장) 광장동 
- 다목적구장(풋살장) 대관(1월)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261215071537416161-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027년 
- 고척스카이돔 야외 축구장(1분기)
-DESCRIPTION:고척스카이돔 · [평일새벽.야간] 2027년 고척스
- 카이돔 야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 1
- 8:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
- rvation/selectReservView.do?rsv_svc_id=S261215071537416161\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261215071537416161
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027
- 년 고척스카이돔 야외 축구장(1분기)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S260622104623512626-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027년 
- 고척스카이돔 풋살구장(공통) (1월)
-DESCRIPTION:고척스카이돔 · [평일새벽.야간] 2027년 고척스
- 카이돔 풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일)
-  18:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/re
- servation/selectReservView.do?rsv_svc_id=S260622104623512626\n동네코트
-  구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S260622104623512626
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [평일새벽.야간] 2027
- 년 고척스카이돔 풋살구장(공통) (1월)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261215065752969666-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [평일주간] 2027년 고척스
- 카이돔 야외 축구장(1분기)
-DESCRIPTION:고척스카이돔 · [평일주간] 2027년 고척스카이돔
-  야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S261215065752969666\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261215065752969666
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [평일주간] 2027년 고
- 척스카이돔 야외 축구장(1분기)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S260622103128958995-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [평일주간] 2027년 고척스
- 카이돔 풋살구장(공통) (1월)
-DESCRIPTION:고척스카이돔 · [평일주간] 2027년 고척스카이돔
-  풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S260622103128958995\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S260622103128958995
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [평일주간] 2027년 고
- 척스카이돔 풋살구장(공통) (1월)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261215092812621923-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027년 
- 고척스카이돔 야외 축구장(1분기)
-DESCRIPTION:고척스카이돔 · [휴일새벽.야간] 2027년 고척스
- 카이돔 야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 1
- 8:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/rese
- rvation/selectReservView.do?rsv_svc_id=S261215092812621923\n동네코트 
- 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261215092812621923
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027
- 년 고척스카이돔 야외 축구장(1분기)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S260622131318569609-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027년 
- 고척스카이돔 풋살구장(공통) (1월)
-DESCRIPTION:고척스카이돔 · [휴일새벽.야간] 2027년 고척스
- 카이돔 풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일)
-  18:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/re
- servation/selectReservView.do?rsv_svc_id=S260622131318569609\n동네코트
-  구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
- 이트에서 확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S260622131318569609
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [휴일새벽.야간] 2027
- 년 고척스카이돔 풋살구장(공통) (1월)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S261215085359363917-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고척스
- 카이돔 야외 축구장(1분기)
-DESCRIPTION:고척스카이돔 · [휴일주간] 2027년 고척스카이돔
-  야외 축구장(1분기)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n선
- 정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservation/s
- electReservView.do?rsv_svc_id=S261215085359363917\n동네코트 구독 캘
- 린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에서
-  확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S261215085359363917
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고
- 척스카이돔 야외 축구장(1분기)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:S260622130237257613-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
-DTSTART;TZID=Asia/Seoul:20261216T100000
-DTEND;TZID=Asia/Seoul:20261216T103000
-SUMMARY:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고척스
- 카이돔 풋살구장(공통) (1월)
-DESCRIPTION:고척스카이돔 · [휴일주간] 2027년 고척스카이돔
-  풋살구장(공통) (1월)\n접수 12/16(수) 10:00 ~ 1/31(일) 18:00\n
- 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
- n/selectReservView.do?rsv_svc_id=S260622130237257613\n동네코트 구독 
- 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
- 서 확인하세요.
-LOCATION:고척스카이돔 · 서울특별시 구로구 경인로 430(고
- 척동)
-URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
- d=S260622130237257613
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] 고척스카이돔 [휴일주간] 2027년 고
- 척스카이돔 풋살구장(공통) (1월)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:S261215104750095710-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261220T000100
 DTEND;TZID=Asia/Seoul:20261220T003100
 SUMMARY:[접수 시작] 난지물재생센터 난지물재생센터 축구
@@ -267,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261218144733723176-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261220T100000
 DTEND;TZID=Asia/Seoul:20261220T103000
 SUMMARY:[접수 시작] 효창운동장(축구장\,육상트랙) 효창\,
@@ -294,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:XML-훈련원6-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T000000
 DTEND;TZID=Asia/Seoul:20261221T003000
 SUMMARY:[접수 시작] 훈련원공원종합체육관 종합체육관 훈
@@ -318,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215142115214838-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -344,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215140057958367-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -370,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215134844174585-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -395,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261211183008803431-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -420,7 +195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261221134248504863-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T150000
 DTEND;TZID=Asia/Seoul:20261221T153000
 SUMMARY:[접수 시작] 오금공원 1월 오금공원 다목적경기장 
@@ -446,7 +221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261221134645287434-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261221T150000
 DTEND;TZID=Asia/Seoul:20261221T153000
 SUMMARY:[접수 시작] 오금공원 1월 오금공원 다목적경기장 
@@ -473,7 +248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S250521110752802541-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261224T000000
 DTEND;TZID=Asia/Seoul:20261224T003000
 SUMMARY:[접수 시작] 구일역 하부 풋살장 풋살경기장B(구일
@@ -497,7 +272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223103047519841-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261224T170000
 DTEND;TZID=Asia/Seoul:20261224T173000
 SUMMARY:[접수 시작] 영등포공원 1월 영등포공원 풋살경기
@@ -521,7 +296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223103816795248-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261224T170000
 DTEND;TZID=Asia/Seoul:20261224T173000
 SUMMARY:[접수 시작] 영등포공원 1월 영등포공원 풋살경기
@@ -546,7 +321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223102246758048-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261224T170000
 DTEND;TZID=Asia/Seoul:20261224T173000
 SUMMARY:[접수 시작] 영등포공원 1월 영등포공원 풋살경기
@@ -570,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251209095024061685-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261225T090000
 DTEND;TZID=Asia/Seoul:20261225T093000
 SUMMARY:[접수 시작] 보라매공원 관리사무소. 보라매공원 
@@ -595,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223172744239316-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T090000
 DTEND;TZID=Asia/Seoul:20261226T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (27.1월)
@@ -620,7 +395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261223174712549877-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T090000
 DTEND;TZID=Asia/Seoul:20261226T093000
 SUMMARY:[접수 시작] 노들나루공원(노들배수지공원) (27.1월)
@@ -645,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173044238768-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -669,7 +444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222172711865629-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -693,7 +468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222172448404643-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -717,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222171835404371-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -741,7 +516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173833856382-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -765,7 +540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173631647517-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -789,7 +564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173429449117-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -813,7 +588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173224142867-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -837,7 +612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S190522144836251426-rcpt@dongne-court
-DTSTAMP:20261229T165525Z
+DTSTAMP:20261230T012039Z
 DTSTART;TZID=Asia/Seoul:20261228T100000
 DTEND;TZID=Asia/Seoul:20261228T103000
 SUMMARY:[접수 시작] 구일역 하부 풋살장 풋살경기장A(구일
