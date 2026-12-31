@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261215142115214838-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -44,7 +44,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215140057958367-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -70,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261215134844174585-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -95,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S261211183008803431-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261221T100000
 DTEND;TZID=Asia/Seoul:20261221T103000
 SUMMARY:[접수 시작] 서울어린이대공원 잔디축구장 서울어
@@ -120,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222165235004651-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
@@ -145,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222164920499343-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
@@ -170,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222163418035568-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
@@ -195,7 +195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251219191019422002-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 A코트 어린이대공원 테니스
@@ -220,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222170809140220-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
@@ -245,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222170525357408-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
@@ -270,7 +270,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222170328865396-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
@@ -295,7 +295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222165836988933-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 테니스장 B코트 어린이대공원 테니스
@@ -320,7 +320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173044238768-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -344,7 +344,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222172711865629-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -368,7 +368,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222172448404643-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -392,7 +392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222171835404371-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 3:3 어린이대공원 풋살경기장(3:
@@ -416,7 +416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173833856382-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -440,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173631647517-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -464,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173429449117-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -488,7 +488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251222173224142867-rcpt@dongne-court
-DTSTAMP:20261231T010120Z
+DTSTAMP:20261231T013703Z
 DTSTART;TZID=Asia/Seoul:20261226T100000
 DTEND;TZID=Asia/Seoul:20261226T103000
 SUMMARY:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기장(5:
@@ -507,6 +507,231 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 풋살장 5:5 어린이대공원 풋살경기
  장(5:5) - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230070218424127-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 2번 코트 - 저녁
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 2번 코트 - 저녁\n접수 12/31(목) 20:00 ~ 1/31(일) 00:00\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S261230070218424127\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230070218424127
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 2번 코트 - 저녁
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230065330702361-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 2번 코트 - 주말\, 공휴일
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 2번 코트 - 주말\, 공휴일\n접수 12/31(목) 20:00 ~ 1/31(
+ 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261230065330702361\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230065330702361
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 2번 코트 - 주말\, 공휴일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230071034680854-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 2번 코트 - 평일 주간
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 2번 코트 - 평일 주간\n접수 12/31(목) 20:00 ~ 1/31(일) 00
+ :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
+ vation/selectReservView.do?rsv_svc_id=S261230071034680854\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230071034680854
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 2번 코트 - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230065921833810-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 3번 코트 - 저녁
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 3번 코트 - 저녁\n접수 12/31(목) 20:00 ~ 1/31(일) 00:00\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S261230065921833810\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230065921833810
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 3번 코트 - 저녁
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230064922793959-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 3번 코트 - 주말\, 공휴일
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 3번 코트 - 주말\, 공휴일\n접수 12/31(목) 20:00 ~ 1/31(
+ 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261230064922793959\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230064922793959
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 3번 코트 - 주말\, 공휴일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230070752598340-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 3번 코트 - 평일 주간
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 3번 코트 - 평일 주간\n접수 12/31(목) 20:00 ~ 1/31(일) 00
+ :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
+ vation/selectReservView.do?rsv_svc_id=S261230070752598340\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230070752598340
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 3번 코트 - 평일 주간
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230065623147623-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 4번 코트 - 저녁
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 4번 코트 - 저녁\n접수 12/31(목) 20:00 ~ 1/31(일) 00:00\n
+ 선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reservatio
+ n/selectReservView.do?rsv_svc_id=S261230065623147623\n동네코트 구독 
+ 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사이트에
+ 서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230065623147623
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 4번 코트 - 저녁
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230064434499537-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 4번 코트 - 주말\, 공휴일
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 4번 코트 - 주말\, 공휴일\n접수 12/31(목) 20:00 ~ 1/31(
+ 일) 00:00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/we
+ b/reservation/selectReservView.do?rsv_svc_id=S261230064434499537\n동네
+ 코트 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예
+ 약 사이트에서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230064434499537
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 4번 코트 - 주말\, 공휴일
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S261230070454192126-rcpt@dongne-court
+DTSTAMP:20261231T013703Z
+DTSTART;TZID=Asia/Seoul:20261231T200000
+DTEND;TZID=Asia/Seoul:20261231T203000
+SUMMARY:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강공
+ 원 테니스장 4번 코트 - 평일 주간
+DESCRIPTION:뚝섬 한강공원 테니스장 · 뚝섬 한강공원 테니
+ 스장 4번 코트 - 평일 주간\n접수 12/31(목) 20:00 ~ 1/31(일) 00
+ :00\n선정 방법: 선착순\n예약: https://yeyak.seoul.go.kr/web/reser
+ vation/selectReservView.do?rsv_svc_id=S261230070454192126\n동네코트 
+ 구독 캘린더예요. 접수 시각은 바뀔 수 있으니 예약 사
+ 이트에서 확인하세요.
+LOCATION:뚝섬 한강공원 테니스장 · 서울특별시 광진구 강
+ 변북로 139 (자양동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S261230070454192126
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 뚝섬 한강공원 테니스장 뚝섬 한강
+ 공원 테니스장 4번 코트 - 평일 주간
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
