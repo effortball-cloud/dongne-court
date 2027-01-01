@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T10:26",
+ "built": "2027-01-01T10:52",
  "offline": false,
  "modes": {
   "reservations": "online",
@@ -14,7 +14,7 @@
   "air": false
  },
  "src_time": {
-  "reservations": "2027-01-01T01:56",
+  "reservations": "2027-01-01T10:52",
   "facilities": "2026-12-28T08:04",
   "weather": "2026-12-31T23:00",
   "air": null
@@ -58,25 +58,25 @@
   "info": "안내중"
  },
  "counts": {
-  "facilities": 684,
-  "services": 823,
-  "reservations_reported": 823,
+  "facilities": 676,
+  "services": 524,
+  "reservations_reported": 524,
   "by_sport": {
-   "basketball": 57,
+   "basketball": 56,
    "baseball": 26,
-   "soccer": 127,
-   "tennis": 110,
+   "soccer": 126,
+   "tennis": 108,
    "badminton": 92,
-   "etc": 321
+   "etc": 312
   },
   "match": {
-   "auto": 49,
+   "auto": 38,
    "confirmed": 0,
-   "review": 15,
+   "review": 13,
    "rejected": 0,
-   "alone": 521
+   "alone": 534
   },
-  "review_rows": 18,
+  "review_rows": 16,
   "master_dups_merged": 87,
   "geocode": {
    "master": {
@@ -86,14 +86,14 @@
     "found": 41
    },
    "reservation": {
-    "missing": 24,
-    "cached": 24,
+    "missing": 14,
+    "cached": 14,
     "called": 0,
-    "found": 5
+    "found": 3
    },
    "rest": {
-    "missing": 77,
-    "cached": 77,
+    "missing": 69,
+    "cached": 69,
     "called": 0,
     "found": 0
    }
@@ -156,8 +156,8 @@
    "송파구": "gu24",
    "강동구": "gu25"
   },
-  "events": 209,
+  "events": 268,
   "files": 182,
-  "nonempty": 60
+  "nonempty": 65
  }
 }
