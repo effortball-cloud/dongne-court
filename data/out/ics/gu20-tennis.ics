@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:S261221083111277456-rcpt@dongne-court
-DTSTAMP:20270101T161726Z
+DTSTAMP:20270101T170257Z
 DTSTART;TZID=Asia/Seoul:20261220T000000
 DTEND;TZID=Asia/Seoul:20261220T003000
 SUMMARY:[접수 시작] 보라매공원 보라매테니스장 2번코트 
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251213202943513088-rcpt@dongne-court
-DTSTAMP:20270101T161726Z
+DTSTAMP:20270101T170257Z
 DTSTART;TZID=Asia/Seoul:20261231T181000
 DTEND;TZID=Asia/Seoul:20261231T184000
 SUMMARY:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매테
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:S251213203511671185-rcpt@dongne-court
-DTSTAMP:20270101T161726Z
+DTSTAMP:20270101T170257Z
 DTSTART;TZID=Asia/Seoul:20261231T181000
 DTEND;TZID=Asia/Seoul:20261231T184000
 SUMMARY:[접수 시작] 보라매공원 (주말\,공휴일) 보라매테니
@@ -87,6 +87,126 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[접수 시작] 보라매공원 (주말\,공휴일) 보라매
  테니스장 7번 코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251210164330679226-rcpt@dongne-court
+DTSTAMP:20270101T170257Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매테
+ 니스장 1번코트
+DESCRIPTION:보라매공원 · (주말\, 공휴일) 보라매테니스장 1
+ 번코트\n접수 1/1(금) 09:00 ~ 12/31(금) 20:01\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S251210164330679226\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:보라매공원 · 서울특별시 동작구 여의대방로20길 
+ 25(신대방동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251210164330679226
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매
+ 테니스장 1번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251210165740292529-rcpt@dongne-court
+DTSTAMP:20270101T170257Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매테
+ 니스장 2번코트
+DESCRIPTION:보라매공원 · (주말\, 공휴일) 보라매테니스장 2
+ 번코트\n접수 1/1(금) 09:00 ~ 12/31(금) 20:01\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S251210165740292529\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:보라매공원 · 서울특별시 동작구 여의대방로20길 
+ 25(신대방동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251210165740292529
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매
+ 테니스장 2번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251210170950603753-rcpt@dongne-court
+DTSTAMP:20270101T170257Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매테
+ 니스장 3번코트
+DESCRIPTION:보라매공원 · (주말\, 공휴일) 보라매테니스장 3
+ 번코트\n접수 1/1(금) 09:00 ~ 12/31(금) 20:01\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S251210170950603753\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:보라매공원 · 서울특별시 동작구 여의대방로20길 
+ 25(신대방동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251210170950603753
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매
+ 테니스장 3번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251210171312214396-rcpt@dongne-court
+DTSTAMP:20270101T170257Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매테
+ 니스장 4번코트
+DESCRIPTION:보라매공원 · (주말\, 공휴일) 보라매테니스장 4
+ 번코트\n접수 1/1(금) 09:00 ~ 12/31(금) 20:01\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S251210171312214396\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:보라매공원 · 서울특별시 동작구 여의대방로20길 
+ 25(신대방동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251210171312214396
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매
+ 테니스장 4번코트
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:S251210171627633917-rcpt@dongne-court
+DTSTAMP:20270101T170257Z
+DTSTART;TZID=Asia/Seoul:20270101T090000
+DTEND;TZID=Asia/Seoul:20270101T093000
+SUMMARY:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매테
+ 니스장 5번코트
+DESCRIPTION:보라매공원 · (주말\, 공휴일) 보라매테니스장 5
+ 번코트\n접수 1/1(금) 09:00 ~ 12/31(금) 20:01\n선정 방법: 선착
+ 순\n예약: https://yeyak.seoul.go.kr/web/reservation/selectReservView.do
+ ?rsv_svc_id=S251210171627633917\n동네코트 구독 캘린더예요. 접
+ 수 시각은 바뀔 수 있으니 예약 사이트에서 확인하세요.
+LOCATION:보라매공원 · 서울특별시 동작구 여의대방로20길 
+ 25(신대방동)
+URL:https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_i
+ d=S251210171627633917
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[접수 시작] 보라매공원 (주말\, 공휴일) 보라매
+ 테니스장 5번코트
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
